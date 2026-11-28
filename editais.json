@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-27T23:48:28",
- "total": 57,
+ "gerado_em": "2026-11-28T18:01:32",
+ "total": 60,
  "editais": [
   {
    "id": "76282656000106-1-000893/2026",
@@ -2489,6 +2489,32 @@
    "lon": -51.6536
   },
   {
+   "id": "68703834000105-1-000023/2026",
+   "orgao": "MUNICIPIO DE TUNAS DO PARANA",
+   "municipio": "Tunas do Paraná",
+   "ibge": "4127882",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "82-2026/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENRTO DE EQUIPAMENTOS DE INFORMÁTICA E MOBILIÁRIO PARA MODERNIZAÇAO E APRIMORAMENTO DA CENTRAL/SISTEMA DE SEGURANÇA MUNICIPAL",
+   "valor": 567.52,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 50050.19,
+   "encerramento": "2026-12-10T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/68703834000105/2026/23",
+   "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104823",
+   "itens": [
+    {
+     "unidade": "Item 90001",
+     "desc": "Mesa em MDP 15mm preta fosca (1.63m x 0.60m x 0.745m);",
+     "qtd": 1.0,
+     "valor": 567.52,
+     "mdf": true
+    }
+   ],
+   "lat": -24.9731,
+   "lon": -49.0879
+  },
+  {
    "id": "75730994000109-1-000436/2026",
    "orgao": "MUNICIPIO DE NOVA ESPERANCA",
    "municipio": "Nova Esperança",
@@ -2612,6 +2638,72 @@
    ],
    "lat": -23.4555,
    "lon": -52.046
+  },
+  {
+   "id": "77001311000108-1-000698/2026",
+   "orgao": "MUNICIPIO DE CASTRO",
+   "municipio": "Castro",
+   "ibge": "4104907",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "181/2026",
+   "objeto": "AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS À EXECUÇÃO DAS AÇÕES DOS SERVIÇOS DA POLÍTICA DE ASSISTÊNCIA SOCIAL - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL.",
+   "valor": 2095.84,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 42465.15,
+   "encerramento": "2026-12-11T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/698",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]LSlrbTEAT9RTSYxJGoijWAe1gHvay0Cr9936eWFSFyTNb/1kMlFVMqVr4nUWWL7DtUeVEvyEv3y006SYHKBpDfWmQlcUFdiO1dx3MoiI1pA=",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "ESTANTE PARA PARTITURA MUSICAL, PORTÁTIL E REGULÁVEL, CONFECCIONADA EM MATERIAL RESISTENTE, COM SUPORTE PARA ACOMODAÇÃO DE PARTITURAS, ALTUR…",
+     "qtd": 5.0,
+     "valor": 699.5,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "MESA PARA JOGOS DE DAMAS, DOMINÓ E XADREZ - MESA PARA JOGOS RECREATIVOS, COM DIMENSÕES APROXIMADAS DE 1,20 M DE COMPRIMENTO, 0,60 M DE LARGU…",
+     "qtd": 2.0,
+     "valor": 1396.34,
+     "mdf": true
+    }
+   ],
+   "lat": -24.7891,
+   "lon": -50.0108
+  },
+  {
+   "id": "77001311000108-1-000699/2026",
+   "orgao": "MUNICIPIO DE CASTRO",
+   "municipio": "Castro",
+   "ibge": "4104907",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PCE 181/2026",
+   "objeto": "AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS À EXECUÇÃO DAS AÇÕES DOS SERVIÇOS DA POLÍTICA DE ASSISTÊNCIA SOCIAL - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL.",
+   "valor": 2095.84,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 42465.15,
+   "encerramento": "2026-12-11T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/699",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "ESTANTE PARA PARTITURA MUSICAL, PORTÁTIL E REGULÁVEL, CONFECCIONADA EM MATERIAL RESISTENTE, COM SUPORTE PARA ACOMODAÇÃO DE PARTITURAS, ALTUR…",
+     "qtd": 5.0,
+     "valor": 699.5,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "MESA PARA JOGOS DE DAMAS, DOMINÓ E XADREZ - MESA PARA JOGOS RECREATIVOS, COM DIMENSÕES APROXIMADAS DE 1,20 M DE COMPRIMENTO, 0,60 M DE LARGU…",
+     "qtd": 2.0,
+     "valor": 1396.34,
+     "mdf": true
+    }
+   ],
+   "lat": -24.7891,
+   "lon": -50.0108
   },
   {
    "id": "76975259000110-1-000079/2026",
