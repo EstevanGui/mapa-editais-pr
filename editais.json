@@ -1,295 +1,7 @@
 {
- "gerado_em": "2026-11-29T18:20:03",
- "total": 60,
+ "gerado_em": "2026-11-30T20:35:46",
+ "total": 58,
  "editais": [
-  {
-   "id": "76282656000106-1-000893/2026",
-   "orgao": "MUNICIPIO DE MARINGA",
-   "municipio": "Maringá",
-   "ibge": "4115200",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "422/2026",
-   "objeto": "Registro de Preços para aquisição de Mobiliário para as Secretarias e órgãos vinculados ao município de Maringá visando atender às necessidades da Administração Pública, garantindo condições adequadas de trabalho aos servidores e maior eficiência na prestação dos serviços à população. A demanda deco…",
-   "valor": 4422936.15,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 11136585.78,
-   "encerramento": "2026-11-30T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76282656000106/2026/893",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105004222026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armário Escritório material: madeira mdf, quantidade portas: 2, material porta: madeira mdf, quantidade prateleiras: 4, material prateleiras…",
-     "qtd": 408.0,
-     "valor": 322601.52,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Armário Escritório material: madeira mdf, quantidade portas: 2, material porta: madeira mdf, quantidade prateleiras: 4, material prateleiras…",
-     "qtd": 101.0,
-     "valor": 79859.69,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Armário Escritório material: mdf, quantidade portas: 4, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras: 2, materi…",
-     "qtd": 339.0,
-     "valor": 353478.69,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "Armário Escritório material: mdf, quantidade portas: 4, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras: 2, materi…",
-     "qtd": 76.0,
-     "valor": 79245.96,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "Mesa Escritório material estrutura: madeira, material tampo: madeira, cor tampo: ovo, quantidade gavetas: 3, largura: 1,56, profundidade: 0,…",
-     "qtd": 424.0,
-     "valor": 274709.6,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "Mesa Escritório material estrutura: madeira, material tampo: madeira, cor tampo: ovo, quantidade gavetas: 3, largura: 1,56, profundidade: 0,…",
-     "qtd": 123.0,
-     "valor": 79691.7,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 17",
-     "desc": "Estante material: madeira aglomerada, tipo: chão, altura: 1,90, largura: 0,90, profundidade: 0,40, acabamento superficial: laminado melamíni…",
-     "qtd": 330.0,
-     "valor": 200653.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "Estante material: madeira aglomerada, tipo: chão, altura: 1,90, largura: 0,90, profundidade: 0,40, acabamento superficial: laminado melamíni…",
-     "qtd": 109.0,
-     "valor": 66276.36,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "Mesa Reunião Oval - Semi Oval tipo revestimento: post forming, comprimento: 300, largura: 120, altura: 74, material estrutura base: chapa de…",
-     "qtd": 212.0,
-     "valor": 263227.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 26",
-     "desc": "Mesa Reunião Oval - Semi Oval tipo revestimento: post forming, comprimento: 300, largura: 120, altura: 74, material estrutura base: chapa de…",
-     "qtd": 64.0,
-     "valor": 79464.96,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 29",
-     "desc": "Mesa Refeitório material tampo: mdp, revestimento tampo: formica post-forming, espessura: 30, altura: 0,78, material estrutura: aço, comprim…",
-     "qtd": 382.0,
-     "valor": 1131285.36,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 30",
-     "desc": "Mesa Refeitório material tampo: mdp, revestimento tampo: formica post-forming, espessura: 30, altura: 0,78, material estrutura: aço, comprim…",
-     "qtd": 27.0,
-     "valor": 79959.96,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 33",
-     "desc": "Armário Escritório material: aglomerado mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras…",
-     "qtd": 313.0,
-     "valor": 185878.18,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 34",
-     "desc": "Armário Escritório material: aglomerado mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras…",
-     "qtd": 104.0,
-     "valor": 61738.56,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 35",
-     "desc": "Armário Copa/Cozinha material: mdf, tipo: de parede, revestimento: laminado melamínico, cor: branca, quantidade portas: 3, quantidade pratel…",
-     "qtd": 181.0,
-     "valor": 94903.73,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 36",
-     "desc": "Armário Copa/Cozinha material: mdf, tipo: de parede, revestimento: laminado melamínico, cor: branca, quantidade portas: 3, quantidade pratel…",
-     "qtd": 60.0,
-     "valor": 31459.8,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 37",
-     "desc": "Armário Escritório material: madeira mdf, quantidade portas: 2, quantidade prateleiras: 4, revestimento: laminado melamínico, largura: 800, …",
-     "qtd": 186.0,
-     "valor": 141317.22,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 38",
-     "desc": "Armário Escritório material: madeira mdf, quantidade portas: 2, quantidade prateleiras: 4, revestimento: laminado melamínico, largura: 800, …",
-     "qtd": 62.0,
-     "valor": 47105.74,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 41",
-     "desc": "Gaveteiro Móvel material: madeira mdf, tipo revestimento: laminado melamínico, quantidade gavetas: 5, altura: 630, largura: 460, profundidad…",
-     "qtd": 393.0,
-     "valor": 246037.65,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 42",
-     "desc": "Gaveteiro Móvel material: madeira mdf, tipo revestimento: laminado melamínico, quantidade gavetas: 5, altura: 630, largura: 460, profundidad…",
-     "qtd": 127.0,
-     "valor": 79508.35,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 43",
-     "desc": "Gaveteiro Móvel material: madeira mdp, quantidade gavetas: 3, altura: 0,62, largura: 0,43, profundidade: 0,61, cor: cinza cristal, caracterí…",
-     "qtd": 201.0,
-     "valor": 99635.7,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 44",
-     "desc": "Gaveteiro Móvel material: madeira mdp, quantidade gavetas: 3, altura: 0,62, largura: 0,43, profundidade: 0,61, cor: cinza cristal, caracterí…",
-     "qtd": 67.0,
-     "valor": 33211.9,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 45",
-     "desc": "Mesa Reunião Redonda material: madeira, tipo madeira: mdf, acabamento superficial: laminado melamínico, diâmetro: 1,20, altura: 76, quantida…",
-     "qtd": 157.0,
-     "valor": 67039.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 46",
-     "desc": "Mesa Reunião Redonda material: madeira, tipo madeira: mdf, acabamento superficial: laminado melamínico, diâmetro: 1,20, altura: 76, quantida…",
-     "qtd": 52.0,
-     "valor": 22204.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 51",
-     "desc": "Cama material: madeira compensada, tipo: unibox, solteiro, comprimento: 1,88, largura: 0,88, características adicionais: 0,50m altura colchã…",
-     "qtd": 68.0,
-     "valor": 36756.04,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 53",
-     "desc": "Armário material: mdf, tipo: baixo, quantidade portas: 1, acabamento superficial: laminado melamínico, cor: bege, altura: 870, largura: 45, …",
-     "qtd": 98.0,
-     "valor": 77962.92,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 54",
-     "desc": "Bancada Com Pia E Armário componentes: bancada em granito/cuba em inox/armário em madeira, comprimento bancada: 1,20, profundidade bancada: …",
-     "qtd": 85.0,
-     "valor": 71029.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 55",
-     "desc": "Mobiliário Piscina / Jardim material: alumínio, formato: retangular, características adicionais: assento e encosto em fita slim de corda, al…",
-     "qtd": 222.0,
-     "valor": 39755.76,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 58",
-     "desc": "Mesa Reunião Retangular material: madeira mdf, comprimento: 2,50, largura: 1,10, altura: 0,75, cor: casca de ovo, revestimento: laminado mel…",
-     "qtd": 45.0,
-     "valor": 35550.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 59",
-     "desc": "Mesa Impressora Microcomputador acabamento estrutura: pintado, revestimento tampo: folheado madeira, largura: 0,60, altura: 0,80, cor tampo:…",
-     "qtd": 192.0,
-     "valor": 41387.52,
-     "mdf": true
-    }
-   ],
-   "lat": -23.4205,
-   "lon": -51.9333
-  },
-  {
-   "id": "76950039000131-1-000211/2026",
-   "orgao": "MUNICIPIO DE ENGENHEIRO BELTRAO",
-   "municipio": "Engenheiro Beltrão",
-   "ibge": "4107504",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "4/2026",
-   "objeto": "Contratação de empresa especializada para fornecimento e montagem de móveis planejados em MDF para a recepção e gabinete do Prefeito, conforme projeto anexo.",
-   "valor": 183855.9,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 183855.9,
-   "encerramento": "2026-11-30T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76950039000131/2026/211",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98754705000042026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Confecção de móvel de madeira com ou sem revestimento LOTE UNICO - Contratação de empresa especializada para fornecimento e montagem de móve…",
-     "qtd": 1.0,
-     "valor": 183855.9,
-     "mdf": true
-    }
-   ],
-   "lat": -23.797,
-   "lon": -52.2659
-  },
-  {
-   "id": "76950039000131-1-000212/2026",
-   "orgao": "MUNICIPIO DE ENGENHEIRO BELTRAO",
-   "municipio": "Engenheiro Beltrão",
-   "ibge": "4107504",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "64/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO E MONTAGEM DE MÓVEIS PLANEJADOS EM MDF PARA A RECEPÇÃO E GABINETE DO PREFEITO, CONFORME PROJETO ANEXO.",
-   "valor": 183855.9,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 183855.9,
-   "encerramento": "2026-11-30T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76950039000131/2026/212",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "MOVEIS PLANEJADOS PARA RECEPÇÃO - SENDO ELES: 2 - PILAR EM MDF - Painel em MDF 2700x250x100, MDF 18mm Savana – Guararapes, Friso 10 mm entre…",
-     "qtd": 1.0,
-     "valor": 83345.9,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "MOVEIS PLANEJADOS PARA GABINETE - SENDO ELES: 4 PAINEL em MDF 2770x1100, MDF 18mm Savana – Guararapes, seguir frisos e recortes de acordo co…",
-     "qtd": 1.0,
-     "valor": 100510.0,
-     "mdf": true
-    }
-   ],
-   "lat": -23.797,
-   "lon": -52.2659
-  },
   {
    "id": "01619104000141-1-000197/2026",
    "orgao": "MUNICIPIO DE QUARTO CENTENARIO",
@@ -1544,6 +1256,32 @@
    ],
    "lat": -24.1548,
    "lon": -49.8285
+  },
+  {
+   "id": "76919083000189-1-000203/2026",
+   "orgao": "MUNICIPIO DE SIQUEIRA CAMPOS",
+   "municipio": "Siqueira Campos",
+   "ibge": "4126603",
+   "modalidade": "Dispensa",
+   "numero": "DE 79/2026",
+   "objeto": "Dispensa de Licitação para a aquisição de mobiliário e eletrodomésticos, em atendimento às demandas das escolas e Centros Municipais de Educação Infantil (CMEIs) da Rede Municipal de Ensino, pelo período de 12 (doze) meses.",
+   "valor": 2472.67,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 57078.91,
+   "encerramento": "2026-12-07T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76919083000189/2026/203",
+   "link_sistema": "",
+   "itens": [
+    {
+     "unidade": "Item 3",
+     "desc": "Balcão com tampo: em MDF/MDP, estrutura com portas, prateleiras internas para armazenamento. Medidas aproximadas: comprimento de 160 cm a 19…",
+     "qtd": 2.0,
+     "valor": 2472.67,
+     "mdf": true
+    }
+   ],
+   "lat": -23.6875,
+   "lon": -49.8304
   },
   {
    "id": "75771238000110-1-000130/2026",
