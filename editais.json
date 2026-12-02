@@ -1,212 +1,7 @@
 {
- "gerado_em": "2026-11-30T20:35:46",
+ "gerado_em": "2026-12-02T05:18:37",
  "total": 58,
  "editais": [
-  {
-   "id": "01619104000141-1-000197/2026",
-   "orgao": "MUNICIPIO DE QUARTO CENTENARIO",
-   "municipio": "Quarto Centenário",
-   "ibge": "4120655",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "106/2026",
-   "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE ELETRODOMÉSTICOS, ELETROELETRÔNICOS, EQUIPAMENTOS DE UTILIDADE DOMÉSTICA E MOBILIÁRIOS EM GERAL PARA ATENDIMENTO DAS DEMANDAS DE ÓRGÃOS INTEGRANTES DESTA MUNICIPALIDADE.",
-   "valor": 10604.75,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 176625.19,
-   "encerramento": "2026-12-01T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/01619104000141/2026/197",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 13",
-     "desc": "BALCÃO BAIXO FECHADO – PRODUZIDO EM MDP; REVESTIMENTO LAMINADO MELAMÍNICO BAIXA PRESSÃO; DUAS PORTAS COM PUXADORES ALÇA, DOBRADIÇAS 90°; QUA…",
-     "qtd": 1.0,
-     "valor": 449.75,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "MESA ESCRIVANINHA – COM AS SEGUINTES ESPECIFICAÇÕES MÍNIMAS: MEDINDO 1,20 X 0,60 X 0,75 M, COM 2 GAVETAS EM MADEIRA, TAMPO EM MDP DE 15 MM C…",
-     "qtd": 25.0,
-     "valor": 10155.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.2775,
-   "lon": -53.0759
-  },
-  {
-   "id": "75771287000152-1-000102/2026",
-   "orgao": "MUNICIPIO DE CAMBIRA",
-   "municipio": "Cambira",
-   "ibge": "4103800",
-   "modalidade": "Dispensa",
-   "numero": "56/2026",
-   "objeto": "AQUISIÇÃO DE MÓVEIS DE ESCRITÓRIO, DESTINADOS A SECRETARIA MUNICIPALDA MULHER E ASSISTÊNCIA SOCIAL",
-   "valor": 17196.690000000002,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 30600.04,
-   "encerramento": "2026-12-01T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75771287000152/2026/102",
-   "link_sistema": "https://transparencia.agilicloud.com.br/cambirapr/licitacoes/licitacao?id=10107",
-   "itens": [
-    {
-     "unidade": "Item 195385",
-     "desc": "Gaveteiro horizontal confeccionado em MDP, com 4 gavetas equipadas com corrediças metálicas, proporcionando abertura e fechamento adequados.…",
-     "qtd": 1.0,
-     "valor": 1166.67,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 195390",
-     "desc": "Mesa de reunião para 10 lugares, com dimensões aproximadas de 320 cm de largura, 110 cm de profundidade e 73,5 cm de altura, confeccionada e…",
-     "qtd": 1.0,
-     "valor": 3610.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 195391",
-     "desc": "Mesa de Escritório em “L”. Mesa Principal medindo 120cm de largura, 60cm de profundidade, com tampo em MDF, altura de 75cm ±2cm, pés de Meta…",
-     "qtd": 2.0,
-     "valor": 3153.34,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 195392",
-     "desc": "Armário Multiuso de Escritório – 2 portas; Estrutura em MDF ou MDP, com acabamento em melamina ou BP (baixa pressão), de alta durabilidade e…",
-     "qtd": 4.0,
-     "valor": 9266.68,
-     "mdf": true
-    }
-   ],
-   "lat": -23.589,
-   "lon": -51.5792
-  },
-  {
-   "id": "95684536000180-1-000055/2026",
-   "orgao": "MUNICIPIO DE LARANJAL",
-   "municipio": "Laranjal",
-   "ibge": "4113254",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "27/2026",
-   "objeto": "AQUISIÇÃO CONJUNTA DE MOBILIÁRIOS, EQUIPAMENTOS E MATERIAIS PERMANENTES DESTINADOS À IMPLANTAÇÃO DE SALA MULTISSENSORIAL, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE LARANJAL/PR",
-   "valor": 1600.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 200000.0,
-   "encerramento": "2026-12-01T08:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/95684536000180/2026/55",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]WkUm841DhGUe34rueVO118eKxOImwkuHCWK4NnR8aPGMUyEN_sguJoBQu5wwv4ScEwejWRahD/CsssksvA1aTA9p5hvrxAz2uT6Pqq9egYo=",
-   "itens": [
-    {
-     "unidade": "Item 27",
-     "desc": "Mesa de luz pedagógica tamanho A2 área útil 60 x 42 cm, LED, fonte bivolt e estrutura MDF",
-     "qtd": 1.0,
-     "valor": 1600.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.8862,
-   "lon": -52.47
-  },
-  {
-   "id": "76178037000176-1-000181/2026",
-   "orgao": "MUNICIPIO DE GUARAPUAVA",
-   "municipio": "Guarapuava",
-   "ibge": "4109401",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 81/2026",
-   "objeto": "AQUISIÇÃO DE MOBILIÁRIO, MATERIAIS E EQUIPAMENTOS PARA ATENDER AS UNIDADES DE URGÊNCIA EMERGÊNCIA CONFORME RESOLUÇÃO SESA Nº 1220/2025",
-   "valor": 3946.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 1362989.0,
-   "encerramento": "2026-12-01T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76178037000176/2026/181",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 45",
-     "desc": "MESA PARA COMPUTADOR SIMPLES  CATMAT 321. Mesa para escritório em formato em &#8220;L&#8221;, desenvolvida para proporcionar melhor aproveit…",
-     "qtd": 8.0,
-     "valor": 2720.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 54",
-     "desc": "MESA DE REUNIÃO REDONDA  CATMAT 342. MESA DE REUNIÃO REDONDA, EM MDP 120 mm diâmetro. (similar, equivalente ou superior)&nbsp;",
-     "qtd": 1.0,
-     "valor": 584.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 58",
-     "desc": "MESA PARA IMPRESSORA. MATERIAL: ESTRUTURA EM AÇO E TAMPO EM MDP/MDF/MADEIRA OU SIMILAR. MEDIDAS APROXIMADAS: ALTURA: 0,76 CM, LARGURA: 60CM,…",
-     "qtd": 3.0,
-     "valor": 642.0,
-     "mdf": true
-    }
-   ],
-   "lat": -25.3902,
-   "lon": -51.4623
-  },
-  {
-   "id": "76161181000108-1-000189/2026",
-   "orgao": "MUNICIPIO DE PALMAS",
-   "municipio": "Palmas",
-   "ibge": "4117602",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "39/2026",
-   "objeto": "Aquisição de mobiliário.",
-   "valor": 13680.1,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 13680.1,
-   "encerramento": "2026-12-01T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76161181000108/2026/189",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]KdUPXxRxXEt_9z3lItIYNAwfzNEAIia3SH_r_xHa8JgIsGgY5XtM5YhCQf0u0IWLHwLIO0mzDDi9FxBMLKZOvbLUlmw2PDA//d0pdyn/rV4=",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armario Multiuso Escritorio Semi aberto contendo prateleira e 2 portas com chave na parte inferior, puxador de aluminio. Na parte superior d…",
-     "qtd": 16.0,
-     "valor": 12506.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "ARMARIO AEREO SUSPENSO 4 PORTAS, EM MDF, BRANCO, MEDIDAS APROXIMADAS DE 72Ax175Lx47P CM.ARMARIO AEREO SUSPENSO 4 PORTAS, EM MDF, BRANCO, MED…",
-     "qtd": 2.0,
-     "valor": 1173.7,
-     "mdf": true
-    }
-   ],
-   "lat": -26.4839,
-   "lon": -51.9888
-  },
-  {
-   "id": "77774677000101-1-000026/2026",
-   "orgao": "IBAITI CAMARA DE VEREADORES",
-   "municipio": "Ibaiti",
-   "ibge": "4109708",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "4/2026",
-   "objeto": "Aquisição de móveis, cadeiras, eletrodomésticos e acessórios diversos, destinados ao atendimento das necessidades das dependências da Câmara Municipal de Ibaiti/PR",
-   "valor": 3695.49,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 91954.73,
-   "encerramento": "2026-12-01T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77774677000101/2026/26",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "ARMÁRIO EM FIBRA DE MDF 02 PORTAS COM CHAVE ESPESSURA DE 15MM",
-     "qtd": 3.0,
-     "valor": 3695.49,
-     "mdf": true
-    }
-   ],
-   "lat": -23.8478,
-   "lon": -50.1932
-  },
   {
    "id": "78198975000163-1-000235/2026",
    "orgao": "MUNICIPIO DE GOIOERE",
@@ -2444,6 +2239,460 @@
    "lon": -50.0108
   },
   {
+   "id": "76175926000180-1-000113/2026",
+   "orgao": "MUNICIPIO DE CANDIDO DE ABREU",
+   "municipio": "Cândido de Abreu",
+   "ibge": "4104402",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "85/2026",
+   "objeto": "Registro de preços, pelo período de 1 (um) ano, podendo ser prorrogado por igual período, (com renovação de saldo), desde que comprovado o preço mais vantajoso, para futura e eventual aquisições de mobiliários, eletrodomésticos e equipamentos eletrônicos, em atendimento as Secretarias Municipais.",
+   "valor": 806312.35,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 3897562.64,
+   "encerramento": "2026-12-14T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76175926000180/2026/113",
+   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]42F8ZS3igz32VcAqJBMpaP7pBdnuvbvCFNMD__JTzm3KirL47WNdPWKBjYhOijg4CyGw_WVAv8gr8DZz_4gj1IC1HAzbkBptCU4R6/6x1_w=",
+   "itens": [
+    {
+     "unidade": "Item 7",
+     "desc": "Armário Aberto em formato de casinha 50 (L) x 100 (A) x 45 (P) cm, Prateleiras Fixas Estrutura: Acabamento com base metálica, garantindo a q…",
+     "qtd": 5.0,
+     "valor": 4500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO ARQUIVO 04 GAVETAS Tampo em MDP 40 mm com borda 1 mm; • Corpo em MDP 15 mm e borda 0,45 mm; • Opções de costas em MDP 15 mm e 3 mm; …",
+     "qtd": 102.0,
+     "valor": 59501.7,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "ARMARIO BAIXO 2 PORTAS EM MDF, MEDIDAS: 0,69 X 0,90 X 0,38M, COR CINZA",
+     "qtd": 104.0,
+     "valor": 42068.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "ARMÁRIO BAIXO, EM MADEIRA MDF, 2 PRATELEIRAS E 2 PORTAS. COR CINZA. MEDIDAS 80X70X42. DEVEM SER ENTREGUES MONTADOS.",
+     "qtd": 111.0,
+     "valor": 63270.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Armário Cartolina Material: 90 (L) x 100 (A) x 60 (P) cm Produzidos em MDP com espessura de 18mm revestido nas 2 faces com laminado melamini…",
+     "qtd": 30.0,
+     "valor": 26550.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "Armário com Caixas 18 vãos 90(L) x 100A) x 45 (P) Material: Produzidos em MDP com espessura de 18mm revestido nas 2 faces com laminado melam…",
+     "qtd": 5.0,
+     "valor": 7422.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "ARMÁRIO DE COZINHA (AÉREO E/OU DE CHÃO) MÓVEL EM MDF OU MDP, COM PRATELEIRAS INTERNAS. RESISTENTE À UMIDADE. PORTAS COM PUXADORES E DOBRADIÇ…",
+     "qtd": 46.0,
+     "valor": 18147.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "ARMARIO MISTO 2 PORTAS EM MDF MEDIDAS: 1,58 X 0,80 X 0,38 M",
+     "qtd": 20.0,
+     "valor": 15166.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "ARMÁRIO MULTIUSO ARMÁRIO ALTO, MADEIRA MDF, 4 PRATELEIRAS E 2 PORTAS. COR CINZA. MEDIDAS 1,60X70X42. DEVEM SER ENTREGUES MONTADOS.",
+     "qtd": 82.0,
+     "valor": 46330.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "Armário Suspenso Aberto 100 (L) x 40 (A) x 37 (P) cm Produzidos em MDP com espessura de 18mm revestido nas 2 faces com laminado melaminico d…",
+     "qtd": 20.0,
+     "valor": 11780.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "ARMÁRIOS ALTOS ESTANTES, EM MADEIRA MDF, 2 PRATELEIRAS INTERNAS E 2 EXTERNAS COM 2 PORTAS. COR CINZA. MEDIDAS 1,60X80X45. DEVEM SER ENTREGUE…",
+     "qtd": 106.0,
+     "valor": 79500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 32",
+     "desc": "BALCÃO DE PIA, PIA E ARMÁRIO AÉREO 120 CM CHOCOLATE OFF WHITE –ELE POSSUI ARMÁRIO AEREO 3 PORTAS E BALCÃO DE PIA, IDEAL PARA AMBIENTES COMPA…",
+     "qtd": 63.0,
+     "valor": 72450.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "BALCÃO DE RECEPÇÃO BALCÃO EM L OU RETO, COM ALTURA DE 110 CM, TAMPO SUPERIOR PARA ATENDIMENTO E ESPAÇO INTERNO COM PRATELEIRAS OU NICHOS. MA…",
+     "qtd": 49.0,
+     "valor": 27023.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 40",
+     "desc": "Cabideiro De Chão Mancebo 9 Ganchos Desmontável Dimensões: 15 cm largo, 1.66 cm De alto e 10 cm de profundidade.",
+     "qtd": 10.0,
+     "valor": 3995.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 81",
+     "desc": "CRIADO-MUDO MESA LATERAL COM 1 OU 2 GAVETAS, ALTURA ENTRE 45 E 60 CM. USADO AO LADO DA CAMA PARA OBJETOS PESSOAIS.",
+     "qtd": 20.0,
+     "valor": 10799.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 88",
+     "desc": "ESTANTE BAIXA PARA BRINQUEDOS/LIVROS ESTANTE COM ATÉ 1 METRO DE ALTURA, PRATELEIRAS ABERTAS PARA FÁCIL ACESSO DAS CRIANÇAS. CORES VIVAS E AC…",
+     "qtd": 25.0,
+     "valor": 10500.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 89",
+     "desc": "Estante Biblioteca Parede 90 (L) x 180 (A) x 11 (P) cm Material: Produzidos em MDP com espessura de 18mm revestido nas 2 faces com laminado …",
+     "qtd": 30.0,
+     "valor": 21000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 106",
+     "desc": "GAVETEIRO MÓVEL COM 2 A 4 GAVETAS, COM RODÍZIOS E CHAVE. IDEAL PARA APOIO A MESAS DE TRABALHO.",
+     "qtd": 23.0,
+     "valor": 10327.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 126",
+     "desc": "MESA DE ATENDIMENTO INDIVIDUAL COM GAVETA, MESA RETANGULAR EM MDF OU MDP, COM NO MÍNIMO 120 CM DE LARGURA, 60 CM DE PROFUNDIDADE E 75 CM DE …",
+     "qtd": 44.0,
+     "valor": 19250.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 128",
+     "desc": "MESA DE ESCRITORIO, 1,60X0,70, COM GAVETAS, EM MDF, NA COR CINZA, PÉS METALICOS.",
+     "qtd": 85.0,
+     "valor": 47679.9,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 129",
+     "desc": "MESA DE REUNIÃO - 3,60M X 1,50M - 2 CAIXAS DE TOMADAS F5 – CARACTERÍSTICAS: - TAMPO EM MDP 25 MM, - 2 CAIXAS DE TOMADAS, - ACABAMENTO EM BP,…",
+     "qtd": 34.0,
+     "valor": 70176.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 131",
+     "desc": "MESA EM L PARA ESCRITÓRIO CARACTERÍSTICAS GERAIS: MODELO: MESA EM L; ESTRUTURA: FABRICADA COM MATERIAIS DE ALTA QUALIDADE, SENDO A BASE EM M…",
+     "qtd": 85.0,
+     "valor": 59415.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 133",
+     "desc": "MESA PARA REFEIÇÃO COMUNITÁRIA MESA GRANDE, COM CAPACIDADE PARA 6 A 8 PESSOAS, ESTRUTURA METÁLICA E TAMPO EM MDF LAMINADO.",
+     "qtd": 6.0,
+     "valor": 6600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 134",
+     "desc": "MESA REDONDA COLETIVA INFANTIL COM CADEIRAS (CONJUNTO), DISPONÍVEL NOS DIÂMETRO 120 CM E ALTURAS 53 CM. O TAMPO É PRODUZIDO EM MDF (18MM) DE…",
+     "qtd": 100.0,
+     "valor": 38959.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 140",
+     "desc": "Nicho Decorativo Quadrado Mdf 30x30x20cm Parede Branco.",
+     "qtd": 50.0,
+     "valor": 20550.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 141",
+     "desc": "Nicho Organizador 9 Gavetas Branco, estrutura em MDP com acabamento em pintura U.V. O móvel possui design moderno e divisórias com amplo esp…",
+     "qtd": 5.0,
+     "valor": 3742.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 154",
+     "desc": "Prateleira Montessoriana, Infantil Marrom Guarda Brinquedo, possui 8 caixas removíveis e uma estrutura em MDF resistente.65cm(L), 60cm(A);28…",
+     "qtd": 5.0,
+     "valor": 1250.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 160",
+     "desc": "ROUPEIRO INDIVIDUAL ARMÁRIO COM DIVISÕES INTERNAS, CABIDEIRO E PRATELEIRAS. PODE SER EM AÇO OU MDF. FECHAMENTO COM CHAVE OU CADEADO.",
+     "qtd": 10.0,
+     "valor": 8360.0,
+     "mdf": true
+    }
+   ],
+   "lat": -24.5649,
+   "lon": -51.3372
+  },
+  {
+   "id": "76238435000130-1-000148/2026",
+   "orgao": "MUNICIPIO DE SAO JOAO DO CAIUA",
+   "municipio": "São João do Caiuá",
+   "ibge": "4124905",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "61/2026",
+   "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONFECÇÃO, FORNECIMENTO E INSTALAÇÃO DE MÓVEIS PLANEJADOS, SOB MEDIDA, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E ESPORTE, DESTE MUNICÍPIO",
+   "valor": 158089.34999999998,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 238588.06,
+   "encerramento": "2026-12-14T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76238435000130/2026/148",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "COZINHA: 01 BALCÃO DE PIA EM L MEDIDAS 2,20X.4.47X0,60X0,90 (C X P X A) COMPOSTO POR PORTAS DE ABRIR C/ 1 PRATELEIRA INTERNA; GAVETEIRO COM …",
+     "qtd": 1.0,
+     "valor": 17172.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "MESA RETANGULAR REFEIÇÃO MEDINDO 2.00 X 1.20 X 0,74M (L X P X A). TAMPO DA MESA EM FORMATO RETANGULAR CONFECCIONADO EM MADEIRA COMPENSADO (D…",
+     "qtd": 1.0,
+     "valor": 2502.29,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "BALCÃO BAIXO EM L MEDIDAS DE 1.65X1.50X0,90X060 COMPOSTO POR GAVETAS, PORTAS DE ABRIR C/ 1 PRATELEIRA INTERNA; (DESCRIÇÃO COMPLETA NO TERMO …",
+     "qtd": 1.0,
+     "valor": 6145.92,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO PLANEJADO ALTO MEDIDAS DE 2.50X0,55X2.80 (C X P X A) UM ARMÁRIO ALTO PLANEJADO MEDIDAS 1.50X0,55X2.80 COM PORTAS: DE ABRIR COM CHAVE…",
+     "qtd": 1.0,
+     "valor": 7206.32,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "SECRETARIA – CONJUNTO COMPOSTO POR UM BALCÃO BAIXO MEDIDAS DE 2.80X0=1.000X0,60 (CXAXP) UM ARMÁRIO ALTO PLANEJADO MEDIDAS 2.80X2.80X0,0 (CXA…",
+     "qtd": 1.0,
+     "valor": 14235.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "COZINHA ANTIGA- PLANEJADO EM L MEDIDAS 3.000X3.000X2.80X0,60 ARMÁRIO CORPO (LATERAIS, BASE, PRATELEIRAS E FUNDOS) CONFECCIONADO EM MADEIRA C…",
+     "qtd": 1.0,
+     "valor": 45936.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "LAVANDERIA - ARMÁRIO ALTO PLANEJADO MEDIDAS 1.80X0,2.80X0,60 COMPOSTO POR PRTAS DE ABRIR PRATELIRAS INTERNAS CORPO (LATERAIS, BASE, PRATELEI…",
+     "qtd": 1.0,
+     "valor": 4151.08,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "BANHEIRO ANTIGO - ARMÁRIO ALTO PLANEJADO MEDIDAS 2.50X2.80X0,60 TUDO FABRICADO EM CHAPA DE MADEIRA . LATERAIS, BASE, PRATELEIRAS E FUNDOS) C…",
+     "qtd": 1.0,
+     "valor": 17815.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "BALCÃO DE PIA 1.60X0,60X0,90 (C X P X A) COMPOSTO POR PORTAS DE ABRIR C/ 1 PRATELEIRA INTERNA; GAVETEIRO CORPO (LATERAIS, BASE, PRATELEIRAS …",
+     "qtd": 1.0,
+     "valor": 2529.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "ARMÁRIO AEREO MEDIDAS DE 1.70X0,70X0,40 (C X P X A) COMPOSTO POR 03 PORTAS DE ABRIR C/ 1 PRATELEIRA INTERNA; LATERAIS, BASE, PORTAS, PRATELE…",
+     "qtd": 1.0,
+     "valor": 2159.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "BANCADA ESCAMOTEÁVEL DE PAREDE MEDIDAS 1.20X0,50 FIXADA NA PAREDE COM DOBRADIÇAS , E FABRICADA EM CHAPA DE MADEIRA MULTILAMINADAS COMPENSADO…",
+     "qtd": 1.0,
+     "valor": 1254.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "PAINEL DE PAREDE MODELO RIPADO 1.20X2.000 (AXLXP) PAINEL RIPADO É UMA TÉCNICA DE MARCENARIA QUE CONSISTE, BASICAMENTE, NA APLICAÇÃO DE RIPAS…",
+     "qtd": 1.0,
+     "valor": 1660.78,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "ALMOXARIFADO - ARMÁRIO PLANEJADO ALTO MEDIDAS DE 5.000X2,80X0,70 (C X A X P) COMPOSTO POR PORTAS DE ABRIR E GAVETAS CHAVE E COM CORREDIÇAS T…",
+     "qtd": 1.0,
+     "valor": 15412.82,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "SALA PSICOLOGA - ARMÁRIO PLANEJADO ALTO MEDIDAS DE 1.40X2,80X0,50 (C X A X P) COMPOSTO POR 03 PORTAS DE GIRO PARTE INTERNA PRATELLEIRAS; ; T…",
+     "qtd": 1.0,
+     "valor": 3693.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "SALA PEDAGOGA - ARMÁRIO PLANEJADO ALTO MEDIDAS DE 2.000X2,80X0,50 (C X A X P) COMPOSTO POR PORTAS DE ABRIR PARTE INTERNA PRATELEIRAS FABRICA…",
+     "qtd": 1.0,
+     "valor": 5949.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "SALA TERAPIA - ARMÁRIO ALTO PLANEJADO MEDIDAS 1.80X2.80X.0,50 COMPOSTO POR PORTAS DE ABRIR COM CHAVE PARTE INTERNA PRATELEIRAS; ; TUDO FABRI…",
+     "qtd": 1.0,
+     "valor": 4787.08,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "LAVANDERIA - ARMÁRIO AEREO PLANEJADO MEDIDAS DE 2..80X20,60X0,40 (C X A X P) COMPOSTO POR PORTAS DE ABRIR PARTE INTERNA PRATELEIRAS FABRICAD…",
+     "qtd": 1.0,
+     "valor": 5477.5,
+     "mdf": true
+    }
+   ],
+   "lat": -22.8535,
+   "lon": -52.3411
+  },
+  {
+   "id": "00394452000103-1-025525/2026",
+   "orgao": "COMANDO DO EXERCITO",
+   "municipio": "Guarapuava",
+   "ibge": "4109401",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "108/2026",
+   "objeto": "Aquisição de materiais permanentes",
+   "valor": 55521.6,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 447929.65,
+   "encerramento": "2026-12-14T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2026/25525",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16022805001082026",
+   "itens": [
+    {
+     "unidade": "Item 25",
+     "desc": "Balcão material: madeira, tipo madeira: mdf, espessura material: 18, altura: 0,95, largura: 1,61, profundidade: 0,55, quantidade prateleiras…",
+     "qtd": 2.0,
+     "valor": 1500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 29",
+     "desc": "Mesa Escritório material estrutura: tubo metálico, material tampo: mdf, cor tampo: cinza, largura: 1,20, profundidade: 0,60, altura: 0,75, c…",
+     "qtd": 20.0,
+     "valor": 10755.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 30",
+     "desc": "Mesa Escritório material estrutura: aço, material tampo: mdf, revestimento tampo: laminado melamínico baixa pressão, cor tampo: cinza, quant…",
+     "qtd": 20.0,
+     "valor": 13446.6,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 31",
+     "desc": "Armário Escritório material: madeira aglomerada, quantidade portas: 2, quantidade prateleiras: 1, largura: 0,80, altura: 0,74, profundidade:…",
+     "qtd": 20.0,
+     "valor": 11500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 32",
+     "desc": "Armário Escritório material: mdp, quantidade portas: 2, material porta: madeira mdp, quantidade prateleiras: 4, largura: 80, altura: 2,10, c…",
+     "qtd": 20.0,
+     "valor": 18320.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.3902,
+   "lon": -51.4623
+  },
+  {
+   "id": "47982911000125-1-000015/2026",
+   "orgao": "CONSORCIO INTERMUNICIPAL DAS GUARDAS MUNICIPAIS DA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "03/2026",
+   "objeto": "Contratação de empresa(s) especializada(s) no fornecimento, entrega, transporte vertical, montagem e instalação de mobiliário corporativo seriado, novo e de primeiro uso, distribuído em 14 (catorze) itens, para a nova sede do COIN-GM, situada na Rua XV de Novembro, nº 270, 10º andar (Edifício Minas …",
+   "valor": 13578.34,
+   "valor_tipo": "conferir",
+   "valor_total_licitacao": 75746.89,
+   "encerramento": "2026-12-14T09:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/47982911000125/2026/15",
+   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]8Fm4jN3_5TInNCQfvoGNV0pKbDdPOJCvciOsI8u6qnYLveTsZZ/gre7T5dcwJEvZsuj9eP_NevhO8_SJwvYrPubaCDJeMLy6vojf/a8j9q4=",
+   "itens": [
+    {
+     "unidade": "Item 8",
+     "desc": "Armário Baixo / Credenza – CATMAT 258655",
+     "qtd": 4.0,
+     "valor": 2082.92,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Armário Alto Fechado (2 Portas) – CATMAT 462518",
+     "qtd": 4.0,
+     "valor": 4104.48,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "Armário para DML – CATMAT 460817",
+     "qtd": 1.0,
+     "valor": 1220.6,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Gaveteiro Volante 4 Gavetas – CATMAT 476419",
+     "qtd": 11.0,
+     "valor": 6170.34,
+     "mdf": false
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "76975259000110-1-000079/2026",
    "orgao": "MUNICIPIO DE SAO PEDRO DO PARANA",
    "municipio": "São Pedro do Paraná",
@@ -2468,6 +2717,177 @@
    ],
    "lat": -22.8239,
    "lon": -53.2241
+  },
+  {
+   "id": "95583597000150-1-000149/2026",
+   "orgao": "MUNICIPIO DE SAO PEDRO DO IGUACU",
+   "municipio": "São Pedro do Iguaçu",
+   "ibge": "4125753",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "66/2026",
+   "objeto": "AQUISIÇÕES DE MATERIAIS DE CONSUMO, EXPEDIENTE E MATERIAIS PERMANENTES PARA A ASSISTÊNCIA FARMACÊUTICA DO MUNICÍPIO.",
+   "valor": 34393.07,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 69401.27,
+   "encerramento": "2026-12-15T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95583597000150/2026/149",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]6633jLiTJwnSTHRVeDjWNySeLsZ6AkyQKhOuHomI_vhB1cGrbwo6AOa3ePBVYml38heTvB0gvFD_qB/aEiEi2jxsJFy01dvaw57g9sSCJaw=",
+   "itens": [
+    {
+     "unidade": "Item 28",
+     "desc": "BALCÃO MULTIUSO DUAS PORTAS : 32 CM DE PROFUNDIDADE X 60CM DE LARGURA X 72 CM DE ALTURA, EM MDP NA COR BRANCA",
+     "qtd": 1.0,
+     "valor": 488.26,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 35",
+     "desc": "PRATELEIRAS DE MÓVEIS PLANEJADOS CONFECCCIONADOS 100 % MDF, SENDO USADAS CHAPAS DE 15MM PARA ESTRURURA E 6 MM PARA FUNDO. ESTRUTURAS LATERAI…",
+     "qtd": 1.0,
+     "valor": 33904.81,
+     "mdf": true
+    }
+   ],
+   "lat": -24.9373,
+   "lon": -53.8521
+  },
+  {
+   "id": "95640124000148-1-000090/2026",
+   "orgao": "MUNICIPIO DE FAROL",
+   "municipio": "Farol",
+   "ibge": "4107553",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "71/2026",
+   "objeto": "FORNECIMENTO DE MÓVEIS DESTINADO AO NOVO CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL - CRAS NO MUNICÍPIO DE FAROL/PR",
+   "valor": 76575.27,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 198110.89,
+   "encerramento": "2026-12-16T08:55:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95640124000148/2026/90",
+   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]yzF1UCBqqNr5MT7qIHknjZ9Wa1ZxvEtanHvo9xskgnFgfuynq4YQkf7fvUlmUD2b/cCga4D46sxgK/7rl8Sdk90TE6GisTtBnQqik5jdJ/4=",
+   "itens": [
+    {
+     "unidade": "Item 3",
+     "desc": "ARMÁRIO AÉREO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
+     "qtd": 1.0,
+     "valor": 2559.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO ARQUIVO 4 PASTAS 465X450X1270MM | conforme tr",
+     "qtd": 2.0,
+     "valor": 3111.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "ARMÁRIO ARQUIVO 4 PASTAS COM NICHO | conforme tr",
+     "qtd": 4.0,
+     "valor": 9408.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "ARMÁRIO BAIXO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
+     "qtd": 1.0,
+     "valor": 7158.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "ARMÁRIO BAIXO 2 PORTAS 800X455X740MM | conforme tr",
+     "qtd": 4.0,
+     "valor": 5117.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "ARMÁRIO BAIXO CREDENZA 1200X455X740MM | conforme tr",
+     "qtd": 2.0,
+     "valor": 3648.66,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "ARMÁRIO BAIXO EM ''L'' 4450X500X740 - ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 10621.33,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "ARMÁRIO CREDENZA 1200X450X735MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 1396.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO EXTRA ALTO 3 PORTAS ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 8280.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "ARMÁRIO MICRO C/ GAVETEIRO | conforme tr",
+     "qtd": 1.0,
+     "valor": 4062.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "BALCÃO ATENDIMENTO INDIVIDUAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 9152.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "BANCADA PARA BANHEIRO ESPECIAL | conforme tr",
+     "qtd": 2.0,
+     "valor": 6567.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 37",
+     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1637X1015X15 | conforme tr",
+     "qtd": 2.0,
+     "valor": 1176.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 38",
+     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1650X1015X15 | conforme tr",
+     "qtd": 1.0,
+     "valor": 593.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 39",
+     "desc": "PAINEL MDP 25 MM PARA BANCADA 1700X500X1000MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 475.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 40",
+     "desc": "PRATELEIRA C/ SUPORTE INVISÍVEL 2700X300X25MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 1000.33,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 41",
+     "desc": "PRATELEIRAS SUPERIORES 2550X350X25 - ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 2248.67,
+     "mdf": false
+    }
+   ],
+   "lat": -24.0958,
+   "lon": -52.6217
   }
  ]
 }
