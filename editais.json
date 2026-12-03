@@ -1,601 +1,7 @@
 {
- "gerado_em": "2026-12-02T05:18:37",
- "total": 58,
+ "gerado_em": "2026-12-03T10:14:34",
+ "total": 57,
  "editais": [
-  {
-   "id": "78198975000163-1-000235/2026",
-   "orgao": "MUNICIPIO DE GOIOERE",
-   "municipio": "Goioerê",
-   "ibge": "4108601",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PE 56/2026",
-   "objeto": "Aquisição de MATERIAIS E EQUIPAMENTOS HOSPITALARES, COMPUTADORES, ELETRODOMÉSTICOS, LIXEIRAS e MOBILIÁRIOS EM GERAL, contemplados através das Resoluções SESA nº 515/2024 e nº 1946/2025, conforme solicitação da Secretaria Municipal de Saúde de Goioerê/PR.",
-   "valor": 5886.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 285209.4,
-   "encerramento": "2026-12-02T07:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/78198975000163/2026/235",
-   "link_sistema": "",
-   "itens": [
-    {
-     "unidade": "Item 39",
-     "desc": "MESA DE ESCRITÓRIO EM MDF (BR0601720). Tampo/gaveta, preferencialmente, na cor branco ou cinza; bordas laterais do tampo revestidas em PVC o…",
-     "qtd": 7.0,
-     "valor": 4193.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 41",
-     "desc": "MESA DE REUNIÃO (MODELO OVAL) (BR0612912). Material em MDF, com acabamento superficial em laminado melaminico BP. Bordas do tampo cobertas p…",
-     "qtd": 1.0,
-     "valor": 828.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 42",
-     "desc": "MESA DE REUNIÃO (MODELO REDONDO) (BR0460897). Material em MDF, com acabamento superficial em laminado melaminico BP. Bordas do tampo coberta…",
-     "qtd": 1.0,
-     "valor": 865.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.1835,
-   "lon": -53.0248
-  },
-  {
-   "id": "78198975000163-1-000233/2026",
-   "orgao": "MUNICIPIO DE GOIOERE",
-   "municipio": "Goioerê",
-   "ibge": "4108601",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "32/2026",
-   "objeto": "Aquisição de Materiais e Equipamentos Hospitalares, Computadores, Eletrodomésticos, Lixeiras e Mobiliários em Geral, contemplados através das Resoluções SESA nº 515/2024 e nº 1946/2025, conforme solicitação da Secretaria Municipal de Saúde de Goioerê/PR.",
-   "valor": 7078.33,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 285209.4,
-   "encerramento": "2026-12-02T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/78198975000163/2026/233",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45148105000322026",
-   "itens": [
-    {
-     "unidade": "Item 10",
-     "desc": "Mesa Escritório material estrutura: aço, material tampo: mdf, revestimento tampo: laminado melamínico baixa pressão, cor tampo: cinza, quant…",
-     "qtd": 1.0,
-     "valor": 1192.33,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 39",
-     "desc": "Mesa Escritório material estrutura: aço, material tampo: mdf, revestimento tampo: laminado melamínico, cor tampo: argila, quantidade gavetas…",
-     "qtd": 7.0,
-     "valor": 4193.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 41",
-     "desc": "Mesa Reunião Oval - Semi Oval material: mdf, acabamento superficial: laminado melaminico bp, comprimento: 2,50 metros, largura: 1,20 metros,…",
-     "qtd": 1.0,
-     "valor": 828.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 42",
-     "desc": "Mesa Reunião Redonda material: madeira, tipo madeira: mdf, tipo revestimento: laminado melamínico, diâmetro: 1,20, altura: 0,75, quantidade …",
-     "qtd": 1.0,
-     "valor": 865.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.1835,
-   "lon": -53.0248
-  },
-  {
-   "id": "76339688000109-1-000146/2026",
-   "orgao": "MUNICIPIO DE CRUZ MACHADO",
-   "municipio": "Cruz Machado",
-   "ibge": "4106803",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "55/2026",
-   "objeto": "Constitui objeto desta licitação a aquisição de móveis pré-fabricados destinados à Unidade Básica de Saúde da Linha Vitória, com a finalidade de assegurar o pleno funcionamento da unidade e o atendimento integral à população do interior, incluindo as demandas do Programa Saúde da Família (PSF), conf…",
-   "valor": 105964.44999999998,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 112552.84,
-   "encerramento": "2026-12-02T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76339688000109/2026/146",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]IjW2C3oTNZvh9kfFH8h/4t4nvxNJ5wM1iVZlynVwBO3ZqebVXZ81ZOo8GLQtE7AOT9PcaoaZimDljWQgHCLcrhbfDUqMFky6tR5yaJyg0Ic=",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armario aereo -Dimensoes (L x C x A - cm): 45 x 180 x 35 ( portas ); -Caixa em MDF dupla face 36mm;-Tapa furo e lÃ¢mina (fita) da cor do mov…",
-     "qtd": 1.0,
-     "valor": 1305.49,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Armario consultorio odontologico --Dimensoes (L x C x A - cm): 40 x 295 x 70 ; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6mm;-…",
-     "qtd": 2.0,
-     "valor": 5206.66,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Armario - Dimensoes (L x C x A - cm): 40 x 210 x 280; -Prateleiras a cada 30cm; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6mm;…",
-     "qtd": 3.0,
-     "valor": 14295.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "Armario gineco suspenso - -Dimensoes (L x C x A - cm): 40 x 255 x 70 ;-Prateleira no meio;-Caixa em MDF dupla face 36mm;-Fundo em MDF dupla …",
-     "qtd": 1.0,
-     "valor": 2165.65,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "Armario porta de correr aereo sala de triagem -Dimensoes (L x C x A - cm): 40 x 200 x 130; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupl…",
-     "qtd": 2.0,
-     "valor": 5221.12,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "Armario porta de correr -Dimensoes (L x C x A - cm): 35 x 150 x 210 ; -Prateleiras a cada 30cm; -Caixa em MDF dupla face 36mm; -Sapata nivel…",
-     "qtd": 3.0,
-     "valor": 10100.01,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 7",
-     "desc": "Balcao consultorio odontologico - Dimensoes (L x C x A - cm): 60 x 295 x 70; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6mm; -t…",
-     "qtd": 1.0,
-     "valor": 2882.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 8",
-     "desc": "Balcao cozinha --Dimensoes (L x C x A - cm): 60 x 180 x 70; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6mm; -Tapa furo e lÃ¢min…",
-     "qtd": 1.0,
-     "valor": 2845.16,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "Balcao de atendimento - Dimensoes (L x C x A - cm): 40 x 120 x 110; -Prateleiras a cada 30cm; -Caixa em MDF dupla face 36mm; -Sapata nivelad…",
-     "qtd": 1.0,
-     "valor": 1884.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "Balcao esterilizacao - -Dimensoes (L x C x A - cm): 60 x 400 x 70;-Cor branco gelo;-Caixa em MDF dupla face 36mm;-Fundo em MDF dupla face 6m…",
-     "qtd": 1.0,
-     "valor": 5095.81,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "Balcao gineco --Dimensoes (L x C x A - cm): 60 x 275 x 70; -Cor branco gelo;-Caixa em MDF dupla face 36mm;-Fundo em MDF dupla face 6mm;-Tamp…",
-     "qtd": 1.0,
-     "valor": 3562.85,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "Balcao inalacao suspenso -Dimensoes (L x C x A - cm): 60 x 175 x 70 - 60 x 95 x 70; Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6…",
-     "qtd": 1.0,
-     "valor": 3831.83,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "Balcao para recepcao --Dimensoes (L x C - cm): 200 x 270;-Caixa em MDF dupla face 36mm;-Fundo em MDF dupla face 6mm;-Sapata niveladora em ac…",
-     "qtd": 1.0,
-     "valor": 4548.6,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "Balcao/pia -Dimensoes (L x C x A - cm): 60 x 200 x 70; -Caixa em MDF dupla face 36mm; -Tapa furo e lÃ¢mina (fita) da cor do movel (para acab…",
-     "qtd": 4.0,
-     "valor": 13004.48,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "Balcao sala de triagem -Dimensoes (L x C x A - cm): 40 x 280 x 90; 4 portas de correr e 4 gavetas; -Caixa em MDF dupla face 36mm; -Fundo em …",
-     "qtd": 2.0,
-     "valor": 5527.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "Balcao salda de vacinas - Dimensoes (L x C x A - cm): 60 x 190 x 70; -Caixa em MDF dupla face 36mm; -Fundo em MDF dupla face 6mm;-Tapa furo …",
-     "qtd": 2.0,
-     "valor": 8037.6,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 20",
-     "desc": "Mesa acoplada com o balcao - Dimensoes 50x1,20x75 - cor branco gelo; tampo em mdf 25mm ou superior; caixa em mdf dupla face 36mm; sapata niv…",
-     "qtd": 1.0,
-     "valor": 795.48,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 21",
-     "desc": "Mesa com gaveteiro: -Dimensoes (L x C x A - cm): 60 x 125 x 75; -Caixa em MDF dupla face 36mm; -Sapata niveladora em aco; -Passa fio plastic…",
-     "qtd": 5.0,
-     "valor": 6350.45,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 22",
-     "desc": "Mesa consultorio ginecologico -Dimensoes (L x C x A - cm): 60 x 180 x 75; -Caixa em MDF dupla face 36mm;-Sapata niveladora em aco;-Passa fio…",
-     "qtd": 1.0,
-     "valor": 1329.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 23",
-     "desc": "Mesa: -Dimensoes (L x C x A - cm): 60 x 125 x 75; -Caixa em MDF dupla face 36mm; -Sapata niveladora em aco; -Passa fio plastico, lado direit…",
-     "qtd": 2.0,
-     "valor": 2300.14,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 24",
-     "desc": "Mesa em L: -Dimensoes (L x C x A - cm): 60 x 130 x 75 40 x 115 x 75; -Caixa em MDF dupla face 36mm; -Sapata niveladora em aco; -Passa fio pl…",
-     "qtd": 1.0,
-     "valor": 1757.04,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "MESA FABRICADA EM MDF 30 MM NA COR BRANCATAMPO DE MESA FABRICADA EM MDF 30 MM NA COR BRANCA, MEDIDAS1,55X0,40 CM, INSTALADO NA PAREDE SOBRE …",
-     "qtd": 1.0,
-     "valor": 616.67,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 26",
-     "desc": "Mesa farmacia --Dimensoes (L x C x A - cm): 60 x 100 x 75; -Caixa em MDF dupla face 36mm; -Sapata niveladora em aco; -Passa fio plastico (co…",
-     "qtd": 1.0,
-     "valor": 799.85,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 27",
-     "desc": "Mesa para reuniao fabricada em MDF 25mm. ou superior, cor branco gelo, tampo liso, com as seguintes medidas: 1,80x1,00x0,75 cm. pernas tipo …",
-     "qtd": 1.0,
-     "valor": 1909.17,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 28",
-     "desc": "Mesa suspensa para computador: -Dimensoes (L x C - cm): 50 x 130 fixado na maca e no balcao; -Caixa em MDF dupla face 36mm; -Tapa furo e lÃ¢…",
-     "qtd": 1.0,
-     "valor": 592.29,
-     "mdf": true
-    }
-   ],
-   "lat": -26.0166,
-   "lon": -51.343
-  },
-  {
-   "id": "76408061000154-1-000012/2026",
-   "orgao": "MUNICIPIO DE JUNDIAI DO SUL",
-   "municipio": "Jundiaí do Sul",
-   "ibge": "4112900",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "0000010/2026",
-   "objeto": "AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO DIVERSOS A SEREM UTILIZADOS EM PRÉDIOS PÚBLICOS, ESTRADAS, PONTES E DEMAIS LOCAIS, CONFORME A NECESSIDADE DO MUNICÍPIO POR UM PERÍODO DE ATÉ 12 (DOZE) MESES,",
-   "valor": 8804.4,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 2122252.11,
-   "encerramento": "2026-12-02T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76408061000154/2026/12",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]1j1/3K487FhyPVkZqVVemxWiJeX1UB2oxO_c5zsaeGUNi11Yuk4a9dShXzFiuA5Xb8I5Br1MsWVGGlQMTId2ZkUOz4zS/p9OpR7EVmq3uKg=",
-   "itens": [
-    {
-     "unidade": "Item 260",
-     "desc": "Porta - Padrão, Largura: 70 Cm, Espessura: 3,50 Cm, Altura: 2,10 M Madeira: Pinus, Tipo: Lisa, Características Adicionais: Semi-Oca cor: Imb…",
-     "qtd": 15.0,
-     "valor": 2455.95,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 261",
-     "desc": "Porta - Padrão, Largura: 80 Cm, Espessura: 3,50 Cm, Altura: 2,10 M Madeira: Pinus, Tipo: Lisa, Características Adicionais: Semi-Oca imbuia e…",
-     "qtd": 15.0,
-     "valor": 2305.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 262",
-     "desc": "Porta - Padrão, Largura: 90 Cm, Espessura: 3,50 Cm, Altura: 2,10 M, Madeira: Pinus, Tipo: Lisa, Características Adicionais: Semi-Oca Imbuia …",
-     "qtd": 25.0,
-     "valor": 4043.25,
-     "mdf": true
-    }
-   ],
-   "lat": -23.4357,
-   "lon": -50.2496
-  },
-  {
-   "id": "76331941000170-1-000343/2026",
-   "orgao": "MUNICIPIO DE CORNELIO PROCOPIO",
-   "municipio": "Cornélio Procópio",
-   "ibge": "4106407",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PE 60/2026",
-   "objeto": "A Administração Municipal necessita contratar empresa especializada para executar serviços complementares e de reforma no Ginásio de Esportes XV de Fevereiro - Quinzão, localizado na Avenida XV de Novembro, s/n, Vila Moreira, Cornélio Procópio/PR. A demanda decorre da necessidade de melhorar as cond…",
-   "valor": 1980.81,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 176066.87,
-   "encerramento": "2026-12-02T08:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76331941000170/2026/343",
-   "link_sistema": "",
-   "itens": [
-    {
-     "unidade": "Item 6",
-     "desc": "Mesa reta 150 x 60 cm - Mesa reta para escritório/estudo, tampo em MDP/MDF ou material de desempenho equivalente, espessura mínima de 25 mm …",
-     "qtd": 3.0,
-     "valor": 1980.81,
-     "mdf": true
-    }
-   ],
-   "lat": -23.1829,
-   "lon": -50.6498
-  },
-  {
-   "id": "33787094000140-1-000668/2026",
-   "orgao": "FUNDACAO INSTIT BRAS DE GEOGRAFIA E ESTATISTICA IBGE",
-   "municipio": "Curitiba",
-   "ibge": "4106902",
-   "modalidade": "Dispensa",
-   "numero": "89/2026",
-   "objeto": "Aquisição de pias e mobiliário para as agências do IBGE em Colombo, Paranaguá e Ponta Grossa.",
-   "valor": null,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 0.0,
-   "encerramento": "2026-12-02T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/33787094000140/2026/668",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=11462306000892026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armário Copa/Cozinha material: madeira mdp, tipo: de pé, acabamento superficial: pintado, cor: branca, quantidade portas: 8, largura: 1,05, …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Bancada Com Pia E Armário componentes: bancada em granito/cuba em inox/armário em madeira, comprimento bancada: 1,20, profundidade bancada: …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Armário Copa/Cozinha material: madeira mdp, tipo: de pé, acabamento superficial: pintado, cor: branca, quantidade portas: 8, largura: 1,05, …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "Bancada Com Pia E Armário componentes: bancada em granito/cuba em inox/armário em madeira, comprimento bancada: 1,20, profundidade bancada: …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "Armário Copa/Cozinha material: madeira mdp, tipo: de pé, acabamento superficial: pintado, cor: branca, quantidade portas: 8, largura: 1,05, …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "Bancada Com Pia E Armário componentes: bancada em granito/cuba em inox/armário em madeira, comprimento bancada: 1,20, profundidade bancada: …",
-     "qtd": 1.0,
-     "valor": 0,
-     "mdf": true
-    }
-   ],
-   "lat": -25.4195,
-   "lon": -49.2646
-  },
-  {
-   "id": "76966845000106-1-000241/2026",
-   "orgao": "MUNICIPIO DE JOAQUIM TAVORA",
-   "municipio": "Joaquim Távora",
-   "ibge": "4112801",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 107/2026",
-   "objeto": "Contratação de empresa para o fornecimento de equipamentos e bens permanentes destinados ao atendimento das demandas das Secretarias municipais de Joaquim Távora/PR.",
-   "valor": 11447.61,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 14442.62,
-   "encerramento": "2026-12-02T09:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76966845000106/2026/241",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "MESA DE SINUCA/BILHAR, ALTURA DE 82 CM, COMPRIMENTO DE 2,2 M E LARGURA DE 1,2 M; CONFECCIONADA COM PANO EM ACRÍLICO E SUPERFÍCIE DE JOGO EM …",
-     "qtd": 1.0,
-     "valor": 5761.17,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "BALÇÃO SALA DE VACINA (2,20X60X0,65) COM AS ESPECIFICAÇÕES : - CUBA EM INOX. BALCÃO EM MDF 15MM. - TORNEIRA CLOMADA PADRÃO MÉDIO. - VÁLVULA …",
-     "qtd": 1.0,
-     "valor": 5686.44,
-     "mdf": true
-    }
-   ],
-   "lat": -23.4987,
-   "lon": -49.909
-  },
-  {
-   "id": "77721363000140-1-000207/2026",
-   "orgao": "MUNICIPIO DE ORTIGUEIRA",
-   "municipio": "Ortigueira",
-   "ibge": "4117305",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PE 112/2026",
-   "objeto": "O Registro de Preços para futura aquisição de materiais de construção diversos, tais como, materiais elétricos, hidráulicos, portas e afins, mangueiras, parafusos, telhas, tijolos, poste, cimento, ferragens, pisos, cisterna de água entre outros para esta municipalidade.",
-   "valor": 37296.8,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 3016428.07,
-   "encerramento": "2026-12-02T23:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77721363000140/2026/207",
-   "link_sistema": "",
-   "itens": [
-    {
-     "unidade": "Item 219",
-     "desc": "PORTA DE ABRIR DE MADEIRA PADRAO IMBUIA; LISA; LARGURA DE 0,80 X 2,10 DE ALTURA.",
-     "qtd": 20.0,
-     "valor": 5296.8,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 220",
-     "desc": "PORTA DE ABRIR DE MADEIRA PADRAO IMBUIA; LISA; LARGURA DE 0,90 X 2,10M DE ALTURA",
-     "qtd": 40.0,
-     "valor": 12000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 221",
-     "desc": "PORTA DE ABRIR DE MADEIRA; ALMOFADADA; LARGURA DE 0,70 X 2,10 DE ALTURA",
-     "qtd": 20.0,
-     "valor": 6000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 226",
-     "desc": "PORTA DE CORRER DE MADEIRA PADRAO IMBUIA; LISA; LARGURA DE 0,80 X 2,10M DE ALTURA",
-     "qtd": 20.0,
-     "valor": 6000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 227",
-     "desc": "PORTA DE CORRER DE MADEIRA PADRAO IMBUIA; LISA; LARGURA DE 0,90 X 2,10M DE ALTURA",
-     "qtd": 20.0,
-     "valor": 8000.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.2058,
-   "lon": -50.9185
-  },
-  {
-   "id": "95719373000123-1-000125/2026",
-   "orgao": "MUNICIPIO DE MERCEDES",
-   "municipio": "Mercedes",
-   "ibge": "4115853",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "56/2026",
-   "objeto": "Aquisição de equipamentos diversos e mobiliários em geral, a fim de atender as necessidades da Secretaria de Assistência Social do Município de Mercedes/PR.",
-   "valor": 1223.8,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 25919.54,
-   "encerramento": "2026-12-03T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/95719373000123/2026/125",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98553105000562026",
-   "itens": [
-    {
-     "unidade": "Item 6",
-     "desc": "Mesa Reunião Retangular material: madeira aglomerada, comprimento: 1,20, largura: 1,20, altura: 0,75, tipo estrutura: metálica, espessura ta…",
-     "qtd": 1.0,
-     "valor": 1223.8,
-     "mdf": true
-    }
-   ],
-   "lat": -24.4538,
-   "lon": -54.1618
-  },
-  {
-   "id": "01607539000176-1-000113/2026",
-   "orgao": "MUNICIPIO DE CAMPO MAGRO",
-   "municipio": "Campo Magro",
-   "ibge": "4104253",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "29/2026",
-   "objeto": "Aquisição de equipamentos mobiliários, eletroeletrônicos, equipamentos de informática, climatização, eletrodomésticos e materiais permanentes destinados às Unidades da Secretaria Municipal de Saúde de Campo Magro, conforme Resoluções SESA n° 1.697/2024 e nº 1.450/2025, conforme condições estabelecid…",
-   "valor": 67859.65,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 437804.37,
-   "encerramento": "2026-12-03T08:50:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/01607539000176/2026/113",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]b4XE18usjQLyOrjA_IbJ7sKT_yllkkJJcjKLOdUB94k8pEIW6dbun3StLqTNW4J0_eH_uncTTzYvL83yrCjmIU4YsjyDq8oB6dMIFl9QABg=",
-   "itens": [
-    {
-     "unidade": "Item 2",
-     "desc": "Armário com duas portas: corpo (laterais, base, prateleiras e fundos) confeccionado em madeira aglomerada 18 mm de espessura, revestimento d…",
-     "qtd": 30.0,
-     "valor": 36697.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "Mesa reta para consultório, material em MDP na cor branca, tampo em 15mm, pés em aço cor branca com pintura epóxi, gaveteiro com duas gaveta…",
-     "qtd": 35.0,
-     "valor": 21863.45,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "Mesa de Impressora, Acabamento Estrutura: Pintado, Revestimento Tampo: Folheado Madeira, Largura: 0,60 CM, Altura: 0,80 CM, Cor Tampo: Madei…",
-     "qtd": 20.0,
-     "valor": 5634.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "Balcão Atendimento - Material Estrutura: Madeira MDF, Material Corpo: Madeira MDF, Revestimento Corpo: Laminado Melamínico, Quantidade Prate…",
-     "qtd": 2.0,
-     "valor": 3665.0,
-     "mdf": true
-    }
-   ],
-   "lat": -25.3687,
-   "lon": -49.4501
-  },
-  {
-   "id": "75101873000190-1-000632/2026",
-   "orgao": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
-   "municipio": "Medianeira",
-   "ibge": "4115804",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "5/2026",
-   "objeto": "Registro de preços para aquisição futura e eventual de equipamentos diversos, incluindo aparelhos de ar-condicionado, equipamentos de jardinagem e manutenção, ferramentas elétricas, equipamentos de marcenaria, bebedouros e eletrodomésticos para atender às demandas dos campi de Toledo, Medianeira e S…",
-   "valor": 3738.86,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 1226509.67,
-   "encerramento": "2026-12-03T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75101873000190/2026/632",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15302905000052026",
-   "itens": [
-    {
-     "unidade": "Item 24",
-     "desc": "Equipamentos Diversos Para Serviços Profissionais aplicação: coleta de resíduos sólidos, capacidade: 153, componentes: 1 bocal com mangueira…",
-     "qtd": 1.0,
-     "valor": 3738.86,
-     "mdf": true
-    }
-   ],
-   "lat": -25.2977,
-   "lon": -54.0943
-  },
   {
    "id": "77816510000166-1-000361/2026",
    "orgao": "MUNICIPIO DE FRANCISCO BELTRAO",
@@ -1225,6 +631,32 @@
    "lon": -51.3659
   },
   {
+   "id": "75103192000160-1-000069/2026",
+   "orgao": "CONSELHO REGIONAL DE MEDICINA VETERINARIA DO ESTADO PR",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Dispensa",
+   "numero": "71/2026",
+   "objeto": "Prestação de serviços de fornecimento e instalação de porta; instalação de aparelho ar-condicionado no auditório; a pintura do teto de alguns pontos específicos e recuperação do piso de madeira de diversos locais na Sede do CRMV-PR, na Rua Fernandes de Barros, 685, Alto da Rua XV, em Curitiba, PR.",
+   "valor": 782.69,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 22556.78,
+   "encerramento": "2026-12-08T08:29:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75103192000160/2026/69",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92561906000712026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Porta tipo: lisa, material: madeira, acabamento superficial: laminado melamínico, largura: 0,92, altura: 2,10, espessura: 3, características…",
+     "qtd": 1.0,
+     "valor": 782.69,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "77001311000108-1-000687/2026",
    "orgao": "MUNICIPIO DE CASTRO",
    "municipio": "Castro",
@@ -1494,6 +926,32 @@
    ],
    "lat": -24.8853,
    "lon": -52.2029
+  },
+  {
+   "id": "75771311000153-1-000108/2026",
+   "orgao": "MUNICIPIO DE SAO PEDRO DO IVAI",
+   "municipio": "São Pedro do Ivaí",
+   "ibge": "4125803",
+   "modalidade": "Dispensa",
+   "numero": "19/2026",
+   "objeto": "Contratação de empresa para a Aquisição de mobiliário sob medida, tipo estante livreiro, incluindo confecção, transporte, montagem e instalação, destinado à criação do Memorial Professor Edval Secco e João Luiz Veiga Silva, nas dependências da Biblioteca Cidadã do Município de São Pedro do Ivaí/PR, …",
+   "valor": 7000.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 7000.0,
+   "encerramento": "2026-12-09T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75771311000153/2026/108",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "ESTANTE TIPO LIVREIRO: COM 4000MM (4,0 metros) DE COMPRIMENTO, 2350MM (2,35 metros) DE ALTURA E 300MM (0,30 metros) DE PROFUNDIDADE. ESPECIF…",
+     "qtd": 1.0,
+     "valor": 7000.0,
+     "mdf": true
+    }
+   ],
+   "lat": -23.8634,
+   "lon": -51.8568
   },
   {
    "id": "01603719000180-1-000149/2026",
@@ -1952,6 +1410,32 @@
    ],
    "lat": -23.304,
    "lon": -51.1691
+  },
+  {
+   "id": "95422986000102-1-000338/2026",
+   "orgao": "MUNICIPIO DE FAZENDA RIO GRANDE",
+   "municipio": "Fazenda Rio Grande",
+   "ibge": "4107652",
+   "modalidade": "Dispensa",
+   "numero": "118/2026",
+   "objeto": "Dispensa de licitação para aquisição de mobiliário destinado à estruturação do espaço de descanso da equipe do Serviço de Atendimento Móvel de Urgência – SAMU do Município de Fazenda Rio Grande.",
+   "valor": 2081.42,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 6171.76,
+   "encerramento": "2026-12-09T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95422986000102/2026/338",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98998306001182026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Cama Conjugada material: madeira sucupira, quantidade leitos: 2, acabamento superficial: envernizado, comprimento: 199, largura: 98, altura:…",
+     "qtd": 2.0,
+     "valor": 2081.42,
+     "mdf": true
+    }
+   ],
+   "lat": -25.6624,
+   "lon": -49.3073
   },
   {
    "id": "76178011000128-1-000115/2026",
@@ -2693,6 +2177,32 @@
    "lon": -49.2646
   },
   {
+   "id": "76568930000108-1-000044/2026",
+   "orgao": "FUNDACAO DE ACAO SOCIAL FAS",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "12/2026",
+   "objeto": "Aquisição de MATERIAIS PARA MARCENARIA, pelo período de 12 meses, através do sistema de registro de preços, destinados ao atendimento as demandas da Fundação de Ação Social pelo período de 1 ano, podendo ser prorrogado",
+   "valor": 798.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 181242.97,
+   "encerramento": "2026-12-14T10:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76568930000108/2026/44",
+   "link_sistema": "www.e-compras.curitiba.pr.gov.br",
+   "itens": [
+    {
+     "unidade": "Item 82",
+     "desc": "PORTA CADEADO, zincado, 2.1/2\".",
+     "qtd": 60.0,
+     "valor": 798.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "76975259000110-1-000079/2026",
    "orgao": "MUNICIPIO DE SAO PEDRO DO PARANA",
    "municipio": "São Pedro do Paraná",
@@ -2750,6 +2260,60 @@
    ],
    "lat": -24.9373,
    "lon": -53.8521
+  },
+  {
+   "id": "76238435000130-1-000150/2026",
+   "orgao": "MUNICIPIO DE SAO JOAO DO CAIUA",
+   "municipio": "São João do Caiuá",
+   "ibge": "4124905",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "63/2026",
+   "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE (MOBILIÁRIO ESCOLAR), DESTINADOS A SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E ESPORTE DESTE MUNICÍPIO, CONFORME TERMO DE REFERÊNCIA",
+   "valor": 161152.16,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 244110.24,
+   "encerramento": "2026-12-16T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76238435000130/2026/150",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO ALTO FECHADO 02 PORTAS COLORIDAS PARA SALAS DE AULAS, DESCRIÇÃO MÍNIMAS: MEDIDAS 1.60X0,80X0,45 TAMPO DE 25 MM COM FITA 03 PRATELEIR…",
+     "qtd": 4.0,
+     "valor": 6825.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "MESA EM L TAMPO ÚNICO DESCRIÇÃO MÍNIMA: MEDIDAS 1.50X1.50X0,70X0,74 TAMPO CONFECCIONADO EM MDP COM ESPESSURA DE 25MM, REVESTIDA NAS DUAS FAC…",
+     "qtd": 4.0,
+     "valor": 6098.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "MESA RETA DECRIÇÃO MÍNIMA: MEDIDAS 1.20X0,60X0,75 COM DUAS GAVETAS COM CHAVETAMPO CONFECCIONADO EM MDP COM ESPESSURA DE 25MM, REVESTIDA NAS …",
+     "qtd": 4.0,
+     "valor": 3871.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "NICHO ORGANIZADOR LUDICO DECRIÇÃO MÍNIMA: MEDIDAS 1.50X0,70X0,50 FABRICADO EM CHAPA DE MADEIRA MDP 15MM ACABAMENTO NAS BORDAS EM FITA PVC CO…",
+     "qtd": 20.0,
+     "valor": 71265.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ESTANTE PARA LIVROS LUDICO DECRIÇÃO MÍNIMA: MEDIDAS 1.55X1.50X050-FABRICADO EM CHAPA DE MADEIRA MDF 15MM ACABAMENTO NAS BORDAS EM FITA PVC C…",
+     "qtd": 30.0,
+     "valor": 73092.6,
+     "mdf": true
+    }
+   ],
+   "lat": -22.8535,
+   "lon": -52.3411
   },
   {
    "id": "95640124000148-1-000090/2026",
@@ -2888,6 +2452,276 @@
    ],
    "lat": -24.0958,
    "lon": -52.6217
+  },
+  {
+   "id": "75771311000153-1-000107/2026",
+   "orgao": "MUNICIPIO DE SAO PEDRO DO IVAI",
+   "municipio": "São Pedro do Ivaí",
+   "ibge": "4125803",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "50/2026",
+   "objeto": "Aquisição de mobiliário e equipamentos lúdicos visando atender o Centro Municipal de Educação Infantil – CMEI Criança Esperança, vinculado ao Termo de Compromisso PAR nº 202600199 – Nº Processo 23400001315202523 firmado com o Fundo Nacional de Desenvolvimento da Educação – FNDE, visando equipar a un…",
+   "valor": 40981.46000000001,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 260780.21,
+   "encerramento": "2026-12-16T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75771311000153/2026/107",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 9",
+     "desc": "MESA PARA REFEIÇÃO - M8-NOVO (PROINFÂNCIA) — · Mesa de reunião com tampo redondo em MDF revestido de laminado melamínico, montada sobre colu…",
+     "qtd": 1.0,
+     "valor": 334.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "BERÇO COM COLCHÃO - BÇ1 + CO1-NOVO(PROINFÂNCIA) — · Berço infantil em MDF com grades na cor branca, não dobrável, com rodízios. DIMENSÕES E …",
+     "qtd": 20.0,
+     "valor": 12633.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "QUADRO BRANCO TIPO LOUSA MAGNÉTICO - QB2-NOVO (PROINFÂNCIA) — · Quadro com superfície em laminado branco brilhante especial para escrita e f…",
+     "qtd": 4.0,
+     "valor": 3866.68,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "QUADRO BRANCO TIPO LOUSA MAGNÉTICO - QB1-NOVO (PROINFÂNCIA) — · Quadro com superfície em laminado branco brilhante especial para escrita e f…",
+     "qtd": 4.0,
+     "valor": 3597.32,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "QUADRO MURAL EM FELTRO - QM-NOVO(PROINFÂNCIA) — · Quadro em metal com feltro para fixação de recados, trabalhos e outros. DIMENSÕES E TOLERÂ…",
+     "qtd": 2.0,
+     "valor": 452.68,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "ESTANTE BAIXA COM 2 PRATELEIRAS - ESB-NOVO(PROINFÂNCIA) — · Estante baixa com duas prateleiras em MDP ou MDF, revestido com laminado melamín…",
+     "qtd": 16.0,
+     "valor": 9813.28,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "ARMÁRIO BAIXO - 2 PORTAS - AMB-NOVO(PROINFÂNCIA) — · Armário baixo com duas portas, dotado de duas prateleiras em MDP ou MDF, revestido com …",
+     "qtd": 16.0,
+     "valor": 6346.72,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 31",
+     "desc": "QUADRO DE AVISOS EM METAL - QC-NOVO(PROINFÂNCIA) — · Quadro em metal para fixação de avisos. DIMENSÕES E TOLERÂNCIAS · Largura: 1500 mm +/- …",
+     "qtd": 2.0,
+     "valor": 1202.74,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 36",
+     "desc": "MESA DE REUNIÃO - M7-NOVO (PROINFÂNCIA) — · Mesa de reunião com tampo retangular ou oval em MDF revestido de laminado melamínico, montada so…",
+     "qtd": 1.0,
+     "valor": 623.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 38",
+     "desc": "MESA TRABALHO - M6-NOVO (PROINFÂNCIA) — · Mesa de trabalho com tampo retangular em MDF revestido de laminado melamínico, montada sobre supor…",
+     "qtd": 6.0,
+     "valor": 2110.98,
+     "mdf": true
+    }
+   ],
+   "lat": -23.8634,
+   "lon": -51.8568
+  },
+  {
+   "id": "03165607000110-1-000173/2026",
+   "orgao": "PRPREV - Serviço Social Autônomo PARANAPREVIDENCIA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "1853/2026",
+   "objeto": "Contratação de empresa especializada para fornecimento, fabricação, transporte, montagem e instalação de mobiliário planejado sob medida para os ambientes internos da PARANAPREVIDÊNCIA.",
+   "valor": 210095.96999999997,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 210095.97,
+   "encerramento": "2026-12-16T10:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/03165607000110/2026/173",
+   "link_sistema": "www.transparencia.pr.gov.br/pte/compras/licitacoes/pesquisar-param?numprocesso=1853&ano=2026&codmodalidade=68",
+   "itens": [
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7102.120168-Móvel planejado, TIPO: Móvel para café, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCI…",
+     "qtd": 5.0,
+     "valor": 16782.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7102.120169-Móvel planejado, TIPO: Cantina, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA, ESPEC…",
+     "qtd": 1.0,
+     "valor": 40926.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7102.120172-Móvel planejado, TIPO: Copa principal, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA…",
+     "qtd": 1.0,
+     "valor": 52133.86,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7102.120176-Móvel planejado, TIPO: Copa da Presidência, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVID…",
+     "qtd": 1.0,
+     "valor": 6475.68,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7102.120177-Móvel planejado, TIPO: Nicho para frigobar, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVID…",
+     "qtd": 5.0,
+     "valor": 8105.05,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7104.120174-Móvel planejado, TIPO: Móvel lixeira, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA,…",
+     "qtd": 4.0,
+     "valor": 21656.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7104.120175-Móvel planejado, TIPO: Móvel lixeira, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA,…",
+     "qtd": 2.0,
+     "valor": 15353.86,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 1",
+     "desc": "(L1) 7101.120173-Móvel planejado, TIPO: Painel para televisão, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREV…",
+     "qtd": 1.0,
+     "valor": 7301.19,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 2",
+     "desc": "(L2) 7105.120167-Móvel planejado, TIPO: Biblioteca, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA, ES…",
+     "qtd": 1.0,
+     "valor": 26731.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Lote 3",
+     "desc": "(L3) 7104.120171-Móvel planejado, TIPO: Conjunto de prateleiras para depósito, de acordo com layout, projeto e designer fornecido, USO: Excl…",
+     "qtd": 1.0,
+     "valor": 14629.5,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
+   "id": "76178011000128-1-000129/2026",
+   "orgao": "MUNICIPIO DE PINHAO",
+   "municipio": "Pinhão",
+   "ibge": "4119301",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "60/2026",
+   "objeto": "AQUISIÇÃO DE JOGOS, BRINQUEDOS, MATERIAIS PEDAGÓGICOS INCLUSIVOS E MOBILIÁRIOS, EM ATENDIMENTO À DELIBERAÇÃO N.º 014/2025 – CEDCA/PR, ART. 2º, EIXO 4 – DIREITO À EDUCAÇÃO, À CULTURA, AO ESPORTE E AO LAZER, EM OBSERVÂNCIA ÀS POLÍTICAS DE DIREITOS DAS CRIANÇAS E ADOLESCENTES NO BRASIL, FUNDAMENTADAS N…",
+   "valor": 129290.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 164870.94,
+   "encerramento": "2026-12-16T13:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76178011000128/2026/129",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 32",
+     "desc": "Armário multiuso em MDF de 15 mm, revestimento melamínico, nove portas e dois baús com rodízios. Dimensões aproximadas: 185 × 120 × 45 cm (A…",
+     "qtd": 14.0,
+     "valor": 61992.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "Estante em MDF de 15 mm, revestimento melamínico, três prateleiras e nove baús plásticos coloridos de aproximadamente 17 litros cada. Dimens…",
+     "qtd": 14.0,
+     "valor": 33786.62,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 34",
+     "desc": "Estante organizadora em MDF de 15 mm, revestimento melamínico, oito nichos e oito caixas plásticas de aproximadamente 19,8 litros cada, com …",
+     "qtd": 14.0,
+     "valor": 33511.38,
+     "mdf": true
+    }
+   ],
+   "lat": -25.6944,
+   "lon": -51.6536
+  },
+  {
+   "id": "01645691000143-1-000017/2026",
+   "orgao": "CAMPO MAGRO CAMARA MUNICIPAL",
+   "municipio": "Campo Magro",
+   "ibge": "4104253",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "17/2026",
+   "objeto": "Contratação imediata de empresa especializada para fornecimento, transporte, montagem e instalação de móveis planejados destinados ao almoxarifado, arquivo morto, sala de contabilidade, sala jurídica e despensa da Câmara Municipal de Campo Magro",
+   "valor": 168050.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 168050.0,
+   "encerramento": "2026-12-18T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/01645691000143/2026/17",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93023305000172026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Confecção de Móvel de Madeira com ou sem Revestimento Confecção de Móvel de Madeira com ou sem Revestimento",
+     "qtd": 1.0,
+     "valor": 168050.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.3687,
+   "lon": -49.4501
+  },
+  {
+   "id": "76282680000145-1-000307/2026",
+   "orgao": "MUNICIPIO DE MARIALVA",
+   "municipio": "Marialva",
+   "ibge": "4114807",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "104/2026",
+   "objeto": "Contratação de empresa especializada para fornecimento de divisórias tipo naval devidamente instaladas e respectiva prestação de serviços de remoção e reinstalação para atender a demanda das secretarias municipais e demais órgãos vinculados à Prefeitura de Marialva, por meio de PREGÃO, na forma elet…",
+   "valor": 166176.0,
+   "valor_tipo": "conferir",
+   "valor_total_licitacao": 235480.4,
+   "encerramento": "2026-12-18T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76282680000145/2026/307",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "DIVISÓRIA, TIPO NAVAL.",
+     "qtd": 800.0,
+     "valor": 166176.0,
+     "mdf": false
+    }
+   ],
+   "lat": -23.4843,
+   "lon": -51.7928
   }
  ]
 }
