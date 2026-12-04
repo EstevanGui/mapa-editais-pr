@@ -1,139 +1,7 @@
 {
- "gerado_em": "2026-12-04T06:00:53",
- "total": 64,
+ "gerado_em": "2026-12-04T16:29:25",
+ "total": 63,
  "editais": [
-  {
-   "id": "75193516000107-1-000074/2026",
-   "orgao": "MUNICIPIO DE SAO JOAO DO TRIUNFO",
-   "municipio": "São João do Triunfo",
-   "ibge": "4125100",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "45/2026",
-   "objeto": "Constitui objeto da presente licitação para aquisição de equipamentos médicos e odontológicos, móveis, equipamentos eletrônicos e eletroeletrônicos, destinados à estruturação e ao fortalecimento da rede municipal de saúde de São João do Triunfo/PR",
-   "valor": 18462.13,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 207519.27,
-   "encerramento": "2026-12-04T07:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75193516000107/2026/74",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]EfbeJf5cSAJwRupzWyosxI/LTvTS3W3SlNhbdUCmvIMN5d6j6k_d0E3f/r3u/yhkKOlb0VnKyhp5rdxc_LzSrYDAPGeN_v0wwUCJd09sH88=",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armario com duas portas: corpo (laterais, base, prateleiras e fundos) confeccionado em madeira aglomerada 18 mm de espessura, revestimento d…",
-     "qtd": 8.0,
-     "valor": 7481.92,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Balcao com duas portas confeccionado em madeira aglomerada 18 mm de espessura, revestimento dupla face em laminado melaminico de baixa press…",
-     "qtd": 8.0,
-     "valor": 5102.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Mesa com tampo confeccionado em madeira aglomerada de alta resistencia e 25 mm de espessura, revestimento com sistema postforming 180Âº. Pai…",
-     "qtd": 9.0,
-     "valor": 5877.81,
-     "mdf": true
-    }
-   ],
-   "lat": -25.683,
-   "lon": -50.2949
-  },
-  {
-   "id": "76178011000128-1-000124/2026",
-   "orgao": "MUNICIPIO DE PINHAO",
-   "municipio": "Pinhão",
-   "ibge": "4119301",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "57/2026",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E MOBILIÁRIOS, COM RECURSOS FEDERAIS PROVENIENTES DOS INSTRUMENTOS N.º 0924852500012301, N.º 09248525000124005, N.º 36000667025202500, DAS RESOLUÇÕES SESA/PR N.º 773/2019, N.º 860/2022, N.º 1450/2025, E DA EMENDA PARL…",
-   "valor": 1501.6,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 125597.76,
-   "encerramento": "2026-12-04T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76178011000128/2026/124",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 3",
-     "desc": "CAMA BELICHE SOLTEIRO EM MADEIRA MACIÇA COM 02 COLCHÕES. CAMA BELICHE PARA ADULTO, CONFECCIONADA EM MADEIRA MACIÇA, COMPOSTA POR DUAS CAMAS …",
-     "qtd": 1.0,
-     "valor": 1501.6,
-     "mdf": true
-    }
-   ],
-   "lat": -25.6944,
-   "lon": -51.6536
-  },
-  {
-   "id": "76105519000104-1-000293/2026",
-   "orgao": "MUNICIPIO DE CONTENDA",
-   "municipio": "Contenda",
-   "ibge": "4106209",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "59/2026",
-   "objeto": "Aquisição de equipamentos e materiais permanentes para o Centro de Especialidades Médicas de Contenda/PR, com recursos vinculados à Resolução SESA nº 1442/2025.",
-   "valor": 7177.879999999999,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 303620.94,
-   "encerramento": "2026-12-04T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76105519000104/2026/293",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 8",
-     "desc": "Mesa de reunião retangular com tampo em madeira aglomerada com 25 mm de espessura, revestida em laminado melamínico na cor branca, c/ bordas…",
-     "qtd": 4.0,
-     "valor": 4522.48,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "Mesa para consultório para computador, confeccionada em madeira ou MDF, possui suporte para CPU, teclado e impressora, 02 a 04 gavetas com c…",
-     "qtd": 5.0,
-     "valor": 2655.4,
-     "mdf": true
-    }
-   ],
-   "lat": -25.6788,
-   "lon": -49.535
-  },
-  {
-   "id": "76178037000176-1-000295/2026",
-   "orgao": "MUNICIPIO DE GUARAPUAVA",
-   "municipio": "Guarapuava",
-   "ibge": "4109401",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 146/2026",
-   "objeto": "AQUISIÇÃO DE BENS PERMANENTES DESTINADOS À UNIDADE DE ACOLHIMENTO RESEDA - FUNDAÇÃO PROTEGER, VINCULADOS À PROGRAMAÇÃO Nº 410940120240003 - SIGTV/MDS COM RECURSOS DA EMENDA PARLAMENTAR Nº 202440890004 - MINISTÉRIO DA CIDADANIA.",
-   "valor": 11598.3,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 74462.41,
-   "encerramento": "2026-12-04T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76178037000176/2026/295",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 2",
-     "desc": "BELICHE    BELICHE&nbsp;      Beliche solteiro multifuncional para uso residencial, transformável em duas camas de solteiro. estrutura em ma…",
-     "qtd": 7.0,
-     "valor": 4899.3,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "MESA   Mesa de jantar com 12 cadeiras  Mesa de jantar com 12 cadeiras, composto por mesa retangular em madeira maciça reforçada, medindo apr…",
-     "qtd": 1.0,
-     "valor": 6699.0,
-     "mdf": true
-    }
-   ],
-   "lat": -25.3902,
-   "lon": -51.4623
-  },
   {
    "id": "75687954000113-1-000059/2026",
    "orgao": "MUNICIPIO DE PAULA FREITAS",
@@ -2269,6 +2137,32 @@
    "lon": -52.3411
   },
   {
+   "id": "75424507000171-1-000050/2026",
+   "orgao": "MUNICIPIO DE URAI",
+   "municipio": "Uraí",
+   "ibge": "4128401",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "0000039/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE MATERIAL PERMANENTE PARA A ESTRUTURAÇÃO DO CENTRO DE SAÚDE.",
+   "valor": 1792.33,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 266874.31,
+   "encerramento": "2026-12-16T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75424507000171/2026/50",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]kxBMTSGr48a8ztdCICncEJYJviw6Nqw_ZT_0j38fyaoAkjHs4O7cTXYUE0HJgQ_tjUImS4Y3NQqsEEGtjTY9Zy0kidrC6ey_zhkIW1K/FGU=",
+   "itens": [
+    {
+     "unidade": "Item 29",
+     "desc": "MESA PARA REFEITÓRIO MESA PARA REFEITÓRIO. Composto por mesa retangular e 04 assentos fixos. Tampo em MDF e estrutura em aço. Cor: branco ou…",
+     "qtd": 1.0,
+     "valor": 1792.33,
+     "mdf": true
+    }
+   ],
+   "lat": -23.2,
+   "lon": -50.7939
+  },
+  {
    "id": "95640124000148-1-000090/2026",
    "orgao": "MUNICIPIO DE FAROL",
    "municipio": "Farol",
@@ -2989,6 +2883,235 @@
    "lon": -51.7928
   },
   {
+   "id": "77774453000108-1-000002/2026",
+   "orgao": "JABOTI CAMARA DE VEREADORES",
+   "municipio": "Jaboti",
+   "ibge": "4111704",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "01/2026",
+   "objeto": "Contratação de empresa especializada para a fabricação, fornecimento, transporte, montagem e instalação de móveis planejados sob medida, destinados ao prédio da Câmara Municipal de Jaboti/PR, conforme Projeto Executivo, Memorial Descritivo, Pranchas Arquitetônicas e demais documentos técnicos que in…",
+   "valor": 140820.40000000002,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 140820.4,
+   "encerramento": "2026-12-18T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/77774453000108/2026/2",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]alVICN7qqP8pIY9uw48vTCNKFsVQTMoac1iRkOPmOb6lcKlJSCpEiX3oe2iGWHebAUbJ1lFUdr9IVqYNkjW5cc_osa7NZUsB/IVO/H77z50=",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Armário aéreo Armário aéreo com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Mater…",
+     "qtd": 1.0,
+     "valor": 2161.64,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Armário aéreo em MDF Armário aéreo com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm…",
+     "qtd": 1.0,
+     "valor": 2806.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Armário alto em MDF Armário com três portas e prateleiras internas. Puxador cava esculpido na marcenaria. Roda pé de granito 10 cm recuado. …",
+     "qtd": 1.0,
+     "valor": 7250.72,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Balcão em MDF Balcão com cinco portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 cm…",
+     "qtd": 1.0,
+     "valor": 3707.02,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Balcão em MDF Balcão com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 c…",
+     "qtd": 1.0,
+     "valor": 2982.39,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Balcão em MDF Balcão com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 c…",
+     "qtd": 1.0,
+     "valor": 3120.57,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Balcão em MDF Balcão com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 c…",
+     "qtd": 1.0,
+     "valor": 3500.91,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "Balcão em MDF Balcão com quatro portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 c…",
+     "qtd": 1.0,
+     "valor": 4791.19,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Balcão em MDF Balcão com três gavetas, duas portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. …",
+     "qtd": 1.0,
+     "valor": 2247.14,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Balcão em MDF Balcão com três gavetas, quatro portas, prateleira baixa com corrediça para impressora maior e prateleira interna baixa com co…",
+     "qtd": 1.0,
+     "valor": 2877.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "Balcão em MDF Balcão com três gavetas. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 cm recuado. Material: M…",
+     "qtd": 1.0,
+     "valor": 1523.71,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "Balcão em MDF Balcão em \"L\" com três gavetas, cinco portas e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessur…",
+     "qtd": 1.0,
+     "valor": 5610.42,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "Balcão em MDF Balcão para mesa de áudio com cinco portas. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 cm r…",
+     "qtd": 1.0,
+     "valor": 4511.82,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Balcão em MDF Balcão para pia quatro gavetas, duas portas e prateleira central. Puxador cava esculpido na marcenaria. Roda pé de granito 10 …",
+     "qtd": 1.0,
+     "valor": 4563.61,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Balcão em MDF Balcão para tanque com três portas. Puxador cava esculpido na marcenaria. Roda pé de granito 10 cm recuado. Material: MDF e Gr…",
+     "qtd": 1.0,
+     "valor": 5107.94,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "Mesa em MDF Mesa com três gavetas, uma porta e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda p…",
+     "qtd": 1.0,
+     "valor": 3195.1,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "Mesa em MDF Mesa com uma porta e prateleira central. Puxador cava esculpido na marcenaria. Tamponamento espessura 3 cm. Roda pé 10 cm recuad…",
+     "qtd": 1.0,
+     "valor": 2145.22,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "Mesa em MDF Mesa de escritório com fechamento em formato \"L\". Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: L…",
+     "qtd": 1.0,
+     "valor": 5135.46,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "Mesa em MDF Mesa de escritório com fechamento em formato \"L\". Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: L…",
+     "qtd": 1.0,
+     "valor": 5324.85,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "Mesa em MDF Mesa de escritório com fechamento. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 2,00 m …",
+     "qtd": 1.0,
+     "valor": 3192.13,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "Mesa em MDF Mesa de escritório com fechamento. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 2,35 m …",
+     "qtd": 1.0,
+     "valor": 3450.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "Mesa em MDF Mesa de reunião. Material: MDF tampo e Metal base Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco no tampo e preto fosco n…",
+     "qtd": 1.0,
+     "valor": 6579.77,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 23",
+     "desc": "Mesa em MDF Mesa para refeição. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 1,65 m Profundidade: 0…",
+     "qtd": 1.0,
+     "valor": 2078.47,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "Painel Ripado em MDF Painel para TV com três nichos e uma porta para embutir quadro de apoio existente. Material: MDF Acabamento: Liso Cores…",
+     "qtd": 1.0,
+     "valor": 2874.52,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "Painel Ripado em MDF Painel para TV. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 1,75 m Profundida…",
+     "qtd": 1.0,
+     "valor": 1645.77,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 26",
+     "desc": "Painel Ripado em MDF Painel ripado com porta oculta. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 6…",
+     "qtd": 1.0,
+     "valor": 19119.73,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 27",
+     "desc": "Painel Ripado em MDF Painel ripado com porta oculta. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 3…",
+     "qtd": 1.0,
+     "valor": 9267.64,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 28",
+     "desc": "Painel Ripado em MDF Painel ripado. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 1,66 m Profundidad…",
+     "qtd": 1.0,
+     "valor": 4070.11,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 29",
+     "desc": "Painel Ripado em MDF Painel ripado. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 3,00 m Profundidad…",
+     "qtd": 1.0,
+     "valor": 7228.75,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 30",
+     "desc": "Painel Ripado em MDF Painel ripado. Material: MDF Acabamento: Liso Cores: Amadeirado Jequitibá - Arauco Medidas: Largura: 3,05 m Profundidad…",
+     "qtd": 1.0,
+     "valor": 7844.46,
+     "mdf": true
+    }
+   ],
+   "lat": -23.7435,
+   "lon": -50.0729
+  },
+  {
    "id": "75967760000171-1-000129/2026",
    "orgao": "MUNICIPIO DE UNIAO DA VITORIA",
    "municipio": "União da Vitória",
@@ -3345,6 +3468,158 @@
    ],
    "lat": -25.7306,
    "lon": -50.7985
+  },
+  {
+   "id": "76282672000107-1-000088/2026",
+   "orgao": "MUNICIPIO DE OURIZONA",
+   "municipio": "Ourizona",
+   "ibge": "4117404",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "57/2026",
+   "objeto": "AQUISIÇÃO DE MOBILIÁRIO PLANEJADO E/OU MODULAR DESTINADOS AO ATENDIMENTO INSTITUCIONAL E CLÍNICO ESPECIALIZADO DE CRIANÇAS COM TEA/TDAH/TOD, ALTAS HABILIDADES/SUPERDOTAÇÃO INCLUINDO FORNECIMENTO, TRANSPORTE, MONTAGEM E INSTALAÇÃO VINCULADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO DE OURIZONA – PR.",
+   "valor": 90152.86,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 112075.05,
+   "encerramento": "2027-01-04T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76282672000107/2026/88",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98772905000572026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Armário Escritório altura: 1600, características adicionais: conforme modelo, comprimento: 0,80, cor: cinza, espessura: 18, espessura tampo:…",
+     "qtd": 3.0,
+     "valor": 4062.36,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Prateleira aplicação: armários/estantes, características adicionais: fixação: mão francesa em ferro galvanizado, branco, cor: argila, espess…",
+     "qtd": 1.0,
+     "valor": 1582.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Mesa Reunião Redonda acabamento superficial: laminado melamínico, altura: 750, características adicionais: sapatas reguladoras de nível, cor…",
+     "qtd": 2.0,
+     "valor": 2412.1,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Armário Escritório material: mdf, quantidade portas: 2, material porta: mdf, tipo portas: individuais, quantidade prateleiras: 3, material p…",
+     "qtd": 4.0,
+     "valor": 7455.8,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Balcão altura: 0,95, características adicionais: gaveta com corrediça telescópica/duas portas/nicho, espessura material: 18, largura: 1,61, …",
+     "qtd": 2.0,
+     "valor": 1735.98,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Balcão altura: 0,95, características adicionais: gaveta com corrediça telescópica/duas portas/nicho, espessura material: 18, largura: 1,61, …",
+     "qtd": 5.0,
+     "valor": 6892.15,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Prateleira acabamento: natural, comprimento: 200, largura: 35, material: madeira, tipo: suspensa",
+     "qtd": 3.0,
+     "valor": 4200.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Mesa Reunião Retangular altura: 0,75, características adicionais: calha metálica para fiação. sapatas niveladoras, comprimento: 2, espessura…",
+     "qtd": 2.0,
+     "valor": 3004.42,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Mesa Escolar acabamento estrutura: pintura eletrostática a pó, anticorrosão, altura: 760, características adicionais: trapezoidal, porta-liv…",
+     "qtd": 3.0,
+     "valor": 4283.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "Estante altura: 114, altura interna: 32, aplicação: organização de arquivos e demais objetos, largura: 0,90, largura interna: 43, material: …",
+     "qtd": 20.0,
+     "valor": 21551.2,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Mesa Reunião Retangular acabamento estrutura: pintado, altura: 750, comprimento: 240, cor: cinza, cor estrutura: cinza, largura: 120, materi…",
+     "qtd": 4.0,
+     "valor": 3138.92,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Prateleira aplicação: armários/estantes, características adicionais: fixação: mão francesa em ferro galvanizado, branco, cor: argila, espess…",
+     "qtd": 1.0,
+     "valor": 157.95,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "Mesa Reunião Retangular material: madeira, comprimento: 240, largura: 120, altura: 750, cor: cinza, revestimento: laminado melamínico, tipo …",
+     "qtd": 4.0,
+     "valor": 3166.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "Armário Escritório material: mdf, quantidade portas: 2, material porta: mdf, tipo portas: individuais, quantidade prateleiras: 3, material p…",
+     "qtd": 1.0,
+     "valor": 1501.55,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "Balcão altura: 1,00, características adicionais: tampo superior em granito de 2 cm de espessura, espessura material: 18, largura: 1,25, mate…",
+     "qtd": 1.0,
+     "valor": 4738.75,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 400, aplicação: cozinha, características adicionais: porta tipo báscula, cor: b…",
+     "qtd": 1.0,
+     "valor": 1203.07,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "Balcão Atendimento altura: 1100, características adicionais: com reguladores na base, cor estrutura: branca, cor revestimento: freijó (madei…",
+     "qtd": 1.0,
+     "valor": 3125.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "Confecção de móvel de madeira com ou sem revestimento MÓVEIS PLANEJADO EM L MODULAR CONFORME DESCRIÇÃO DO EDITAL.",
+     "qtd": 1.0,
+     "valor": 12385.75,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "Confecção de móvel de madeira com ou sem revestimento BALCÃO BAIXO PLANEJADO TABACO CONFORME DESCRIÇÃO DO EDITAL.",
+     "qtd": 1.0,
+     "valor": 3555.95,
+     "mdf": true
+    }
+   ],
+   "lat": -23.4053,
+   "lon": -52.1964
   }
  ]
 }
