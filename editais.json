@@ -1,54 +1,7 @@
 {
- "gerado_em": "2026-12-03T10:14:34",
- "total": 57,
+ "gerado_em": "2026-12-04T06:00:53",
+ "total": 64,
  "editais": [
-  {
-   "id": "77816510000166-1-000361/2026",
-   "orgao": "MUNICIPIO DE FRANCISCO BELTRAO",
-   "municipio": "Francisco Beltrão",
-   "ibge": "4108403",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "71/2026",
-   "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada para fornecimento de divisórias de ambientes, painéis, portas, vidros, perfis, ferragens, trilhos, acessórios e demais componentes, incluindo serviços de montagem, desmontagem, remanejamento e readequação de divisórias.",
-   "valor": 303531.0,
-   "valor_tipo": "conferir",
-   "valor_total_licitacao": 716300.0,
-   "encerramento": "2026-12-03T14:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77816510000166/2026/361",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98756505000712026",
-   "itens": [
-    {
-     "unidade": "Item 2",
-     "desc": "Divisória altura: 2,11, espessura: 35, largura: 1,20, material: eucatex PAINEL EM DIVISORIA LEVE MSO UV, COM DIMENSÕES 1,200 X 2,110 X 35 MM…",
-     "qtd": 600.0,
-     "valor": 163248.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Divisória altura: 2,11, espessura: 35, largura: 1,20, material: eucatex PAINEL EM DIVISORIA LEVE MSO UV, COM DIMENSÕES 1,200 X 2,110 X 35 MM…",
-     "qtd": 500.0,
-     "valor": 129595.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "Divisória altura: 2,11, espessura: 35, largura: 1,20, material: eucatex KIT REQUADRO COM 4 PEÇAS NA COR PRETA PARA DIVISORIA LEVE - CONFORME…",
-     "qtd": 100.0,
-     "valor": 4512.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "Divisória altura: 2,11, espessura: 35, largura: 1,20, material: eucatex KIT BATENTE COM 3 PEÇAS NA COR PRETA PARA DIVISORIA LEVE - CONFORME …",
-     "qtd": 100.0,
-     "valor": 6176.0,
-     "mdf": false
-    }
-   ],
-   "lat": -26.0817,
-   "lon": -53.0535
-  },
   {
    "id": "75193516000107-1-000074/2026",
    "orgao": "MUNICIPIO DE SAO JOAO DO TRIUNFO",
@@ -2632,6 +2585,95 @@
    "lon": -49.2646
   },
   {
+   "id": "03165607000110-1-000178/2026",
+   "orgao": "PRPREV - Serviço Social Autônomo PARANAPREVIDENCIA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "21/2026/2026",
+   "objeto": "Contratação de empresa especializada para fornecimento, fabricação, transporte, montagem e instalação de mobiliário planejado sob medida para os ambientes internos da PARANAPREVIDÊNCIA.",
+   "valor": 210095.96999999997,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 210095.97,
+   "encerramento": "2026-12-16T10:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/03165607000110/2026/178",
+   "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105121",
+   "itens": [
+    {
+     "unidade": "Item 10001",
+     "desc": "Móvel para café em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 800 mm (largura), 740 mm (al…",
+     "qtd": 5.0,
+     "valor": 16782.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10002",
+     "desc": "Cantina em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP",
+     "qtd": 1.0,
+     "valor": 40926.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10003",
+     "desc": "Copa principal em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, com profundidade aproximada de 600 mm e extensão linear ap…",
+     "qtd": 1.0,
+     "valor": 52133.86,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10004",
+     "desc": "Painel para televisão em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 2.600 mm de largura e …",
+     "qtd": 1.0,
+     "valor": 7301.19,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10005",
+     "desc": "Móvel lixeira em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 1.200 mm de largura, 740 mm de…",
+     "qtd": 4.0,
+     "valor": 21656.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10006",
+     "desc": "Móvel lixeira em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 2.000 mm de largura, 740 mm de…",
+     "qtd": 2.0,
+     "valor": 15353.86,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10007",
+     "desc": "Copa da Presidência em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, composta por bancada destinada à instalação de pia, e…",
+     "qtd": 1.0,
+     "valor": 6475.68,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10009",
+     "desc": "Nicho para frigobar em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 665 mm de largura, 915 m…",
+     "qtd": 5.0,
+     "valor": 8105.05,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20001",
+     "desc": "Biblioteca em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, com dimensões aproximadas de 2.500 mm (largura), 1.800 mm (alt…",
+     "qtd": 1.0,
+     "valor": 26731.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 30001",
+     "desc": "Conjunto de prateleiras para depósito em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP",
+     "qtd": 1.0,
+     "valor": 14629.5,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "76178011000128-1-000129/2026",
    "orgao": "MUNICIPIO DE PINHAO",
    "municipio": "Pinhão",
@@ -2670,6 +2712,229 @@
    ],
    "lat": -25.6944,
    "lon": -51.6536
+  },
+  {
+   "id": "75101873000190-1-000673/2026",
+   "orgao": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+   "municipio": "Pato Branco",
+   "ibge": "4118501",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "17/2026",
+   "objeto": "Aquisição de moveis e equipamentos de lazer para o centro de convivência discente da UTFPR dos campi Dois Vizinhos, Campo Mourão e Cornélio Procóopio da UTFPR",
+   "valor": 16124.4,
+   "valor_tipo": "conferir",
+   "valor_total_licitacao": 133472.88,
+   "encerramento": "2026-12-17T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75101873000190/2026/673",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317705000172026",
+   "itens": [
+    {
+     "unidade": "Item 7",
+     "desc": "Mobiliário Piscina / Jardim material: alumínio, formato: retangular, características adicionais: assento e encosto em fita slim de corda, al…",
+     "qtd": 10.0,
+     "valor": 16124.4,
+     "mdf": false
+    }
+   ],
+   "lat": -26.2292,
+   "lon": -52.6706
+  },
+  {
+   "id": "76244961000103-1-000131/2026",
+   "orgao": "MUNICIPIO DE IBIPORA",
+   "municipio": "Ibiporã",
+   "ibge": "4109807",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "80/2026",
+   "objeto": "Aquisição de mobiliários para o Observatório e Planetário.",
+   "valor": 622508.4558000001,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 1697255.64,
+   "encerramento": "2026-12-17T08:40:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76244961000103/2026/131",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "DIVISÓRIA SIMPLES EM MDF - Divisória simples em MDF Preto TX, com 30mm de espessura e sapatas metálicas com regulagem de altura. Conforme pr…",
+     "qtd": 1.0,
+     "valor": 1180.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "MESA RECEPÇÃO -Mesa em MDF Preto TX internamente e externamente, com 45mm de espessura, divisões internas com 20mm de espessura, gavetas com…",
+     "qtd": 1.0,
+     "valor": 7016.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "BANCO 02 LUGARES -Banco 02 lugares em MDF Preto TX 25mm internamente reforçado com fundo recuado 0,20cm, almofadas de Courvin preto para ass…",
+     "qtd": 32.0,
+     "valor": 168672.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "BANCO 03 LUGARES - Banco 03 lugares em MDF Preto TX 25mm internamente reforçado com fundo recuado 0,20cm, almofadas de Courvin preto para as…",
+     "qtd": 11.0,
+     "valor": 87466.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "ARMÁRIO COMPLETO – ESQUERDA - Bancada e espelho de 10cm em Granito São Gabriel com armários e armários aéreos em MDF Preto TX externamente e…",
+     "qtd": 1.0,
+     "valor": 53959.6667,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "ARMÁRIO COMPLETO – DIREITA - Bancada e espelho de 10cm em Granito São Gabriel com armários e armários aéreos em MDF Preto TX externamente e …",
+     "qtd": 1.0,
+     "valor": 68464.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "MESA DE APOIO TIPO 01 - Mesa com tampo de MDF Preto TX 30mm com passa fio linear e estrutura em metalon 30x30mm com pintura eletrostática ep…",
+     "qtd": 1.0,
+     "valor": 1239.116,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "MESA COMPARTILHADA - Mesa em MDF Preto TX internamente e externamente, com 30mm de espessura, divisões internas com 20mm de espessura, tampo…",
+     "qtd": 8.0,
+     "valor": 73275.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "MESA DE APOIO 02 -Mesa com tampo de MDF Preto TX 30mm com passa fio linear e estrutura em metalon 30x30mm com pintura eletrostática epóxi na…",
+     "qtd": 3.0,
+     "valor": 2688.906,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "PAINÉIS COM LED (ESPELHADOS) - Painel em MDF Grafite com perfil de led de sobreposição instalados com afastamento de 0,05cm entre eles, com …",
+     "qtd": 2.0,
+     "valor": 120504.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "BANCADA SUSPENSA - Bancada suspensa em granito preto São Gabriel instalado em uma altura de 0,84cm do piso, com espelho de 10cm de altura e …",
+     "qtd": 1.0,
+     "valor": 32108.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 26",
+     "desc": "MESA COMPARTILHADA - Mesa de escritório plataforma para 6 pessoas com tampo de MDP em Nogal de 25mm, pés de metal com regulagem de altura, c…",
+     "qtd": 1.0,
+     "valor": 5934.7671,
+     "mdf": true
+    }
+   ],
+   "lat": -23.2659,
+   "lon": -51.0522
+  },
+  {
+   "id": "95590832000111-1-000157/2026",
+   "orgao": "MUNICIPIO DE PINHAL DO SAO BENTO",
+   "municipio": "Pinhal de São Bento",
+   "ibge": "4119251",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "35/2026",
+   "objeto": "Aquisição de móveis planejados",
+   "valor": 39500.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 39500.0,
+   "encerramento": "2026-12-17T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95590832000111/2026/157",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98549505000352026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Armário Escritório material: mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras: 3, materi…",
+     "qtd": 1.0,
+     "valor": 11900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Armário material: mdf, tipo: suspenso, quantidade portas: 2, acabamento superficial: laminado melamínico, altura: 65, largura: 90, profundid…",
+     "qtd": 1.0,
+     "valor": 5100.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Armário material: mdf, tipo: suspenso, quantidade portas: 2, acabamento superficial: laminado melamínico, altura: 65, largura: 90, profundid…",
+     "qtd": 1.0,
+     "valor": 4100.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Armário material: mdp aglomerado, tipo: alto, quantidade portas: 2, tipo portas: com fechadura, altura: 1,60, largura: 800, profundidade: 50…",
+     "qtd": 1.0,
+     "valor": 9400.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Armário Escritório material: aglomerado mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras…",
+     "qtd": 1.0,
+     "valor": 9000.0,
+     "mdf": true
+    }
+   ],
+   "lat": -26.0324,
+   "lon": -53.482
+  },
+  {
+   "id": "76208842000103-1-000149/2026",
+   "orgao": "MUNICIPIO DE CATANDUVAS",
+   "municipio": "Catanduvas",
+   "ibge": "4105003",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "56 | Processo 114/2026",
+   "objeto": "AQUISICAO DE EQUIPAMENTOS PARA ATENDER AS DEMANDAS DOS SETORES DE CONFECCAO PRODUCAO DE EMBUTIDOS E FABRICACAO DE MOVEIS BEM COMO DA SECRETARIA MUNICIPAL DE ASSISTENCIA SOCIAL SECRETARIA MUNICIPAL DE SAUDE E DA SECRETARIA MUNICIPAL DE CULTURA E TURISMO CONFORME ESPECIFICACOES QUANTIDADES E COND",
+   "valor": 7184.32,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 696745.0,
+   "encerramento": "2026-12-17T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76208842000103/2026/149",
+   "link_sistema": " ",
+   "itens": [
+    {
+     "unidade": "Item 14",
+     "desc": "ARMARIO MULTIUSO 2 PORTAS COM CHAVE E 100 MDF contendo as seguintes especificacoes minimas Altura 188 cm Largura 93 cm Profundidade 47 cm Ca…",
+     "qtd": 1.0,
+     "valor": 778.34,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "ARMARIO AUXILIAR ODONTOLOGICO Armario auxiliar odontologico contendo as seguintes especificacoes minimas 02 nichos e 02 gavetas com corredic…",
+     "qtd": 5.0,
+     "valor": 5795.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 40",
+     "desc": "Mesa reta para escritorio contendo as seguintes especificacoes minimas especificacoes minimas Dimensoes 1 50m X 60cm. Em aco e MDF. Com 2 ga…",
+     "qtd": 1.0,
+     "valor": 610.73,
+     "mdf": true
+    }
+   ],
+   "lat": -25.2044,
+   "lon": -53.1548
   },
   {
    "id": "01645691000143-1-000017/2026",
@@ -2722,6 +2987,364 @@
    ],
    "lat": -23.4843,
    "lon": -51.7928
+  },
+  {
+   "id": "75967760000171-1-000129/2026",
+   "orgao": "MUNICIPIO DE UNIAO DA VITORIA",
+   "municipio": "União da Vitória",
+   "ibge": "4128203",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "32/2026",
+   "objeto": "Aquisição de mobiliário escolar, compreendendo conjuntos de mesas e cadeiras para alunos, conjuntos de refeitório infantil, conjuntos para professores e nichos baixos abertos, destinados ao atendimento das necessidades das Escolas Municipais e dos Centros Municipais de Educação Infantil (CMEIs) da R…",
+   "valor": 202500.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 3286910.0,
+   "encerramento": "2026-12-18T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75967760000171/2026/129",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98793705000322026",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "Estante material: mdf, altura: 74, largura: 81, profundidade: 50, tratamento superficial: laminado melamínico, cor: cinza, quantidade pratel…",
+     "qtd": 100.0,
+     "valor": 202500.0,
+     "mdf": true
+    }
+   ],
+   "lat": -26.2273,
+   "lon": -51.0873
+  },
+  {
+   "id": "75368928000122-1-000341/2026",
+   "orgao": "MUNICIPIO DE MAMBORE",
+   "municipio": "Mamborê",
+   "ibge": "4114005",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PCE 136/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FABRICAÇÃO, FORNECIMENTO, TRANSPORTE, MONTAGEM E INSTALAÇÃO DE MÓVEIS PLANEJADOS DESTINADOS À IMPLANTAÇÃO E ESTRUTURAÇÃO DO ESPAÇO MUNICIPAL DE INOVAÇÃO DO MUNICÍPIO DE MAMBORÊ/PR.",
+   "valor": 138350.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 163850.0,
+   "encerramento": "2026-12-21T08:25:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75368928000122/2026/341",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "MESA CONTENDO 2 FUROS SERRA-COPO PARA PASSAGEM DE FIOS DE COMPUTADOR, 2 PÉS EM METALON COM PINTURA EM TINTA EPÓXI PRETO COM 4 SAPATAS NIVELA…",
+     "qtd": 4.0,
+     "valor": 6000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "MESAS CONTENDO UM ARMÁRIO NA LATERALCONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDÓSIA OU EM TONALIDADE SIMILAR, DE PADRÃO VISU…",
+     "qtd": 4.0,
+     "valor": 13000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "MESA RETA COM TAMPO CONTENDO 2 (DOIS) FUROS REALIZADOS COM SERRA-COPO, DESTINADOS à PASSAGEM DE FIOS E CABOS DE EQUIPAMENTOS DE INFORMáTICA.…",
+     "qtd": 1.0,
+     "valor": 2500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "MESA REDONDA COM Pé CENTRALIZADO EM FORMATO CILíNDRICO, CONFECCIONADA EM MDF REVESTIDO COM LAMINADO DECORATIVO, NA TONALIDADE PRATA ACINZENT…",
+     "qtd": 1.0,
+     "valor": 6000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "MESA COM ARMáRIO LATERAL CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALE…",
+     "qtd": 1.0,
+     "valor": 3500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "MESA ALTA COM ESTRUTURA COMPOSTA POR PéS EM METALON, COM PINTURA EM TINTA EPóXI NA COR PRETA. DEVERá POSSUIR RODíZIOS GIRATóRIOS COM FREIO E…",
+     "qtd": 1.0,
+     "valor": 1700.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "GAVETEIRO MóVEL CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALENTE, CONT…",
+     "qtd": 4.0,
+     "valor": 4500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "MESA DE APOIO MóVEL, COM ESTRUTURA DOTADA DE RODíZIOS GIRATóRIOS COM FREIO EMBUTIDO, DIâMETRO DE 50 MM, RODAS EM POLIURETANO (PU) MACIO, EST…",
+     "qtd": 3.0,
+     "valor": 4500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "ARMÁRIO EM FORMATO DE L, CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDÓSIA OU EM TONALIDADE SIMILAR, DE PADRÃO VISUAL EQUIVALE…",
+     "qtd": 1.0,
+     "valor": 5000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 16000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 4500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 7500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 7000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 15000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
+     "qtd": 1.0,
+     "valor": 12000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "ARMáRIO CONFECCIONADO EM MDF NA COR BRANCA, CONTENDO 6 (SEIS) PORTAS DE GIRO, COM PUXADORES DO TIPO CAVA. O MóVEL DEVERá APRESENTAR ACABAMEN…",
+     "qtd": 1.0,
+     "valor": 2900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "GAVETEIRO MóVEL ALTO CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALENTE,…",
+     "qtd": 1.0,
+     "valor": 1200.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "MESA PARA PODCAST, CONFECCIONADA EM MDF NA COR GRAFITE OU TONALIDADE SIMILAR, COM FORMATO BISOTADO EM UMA DAS CABECEIRAS E DOTADA DE 4 (QUAT…",
+     "qtd": 1.0,
+     "valor": 3000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "PRATELEIRAS CONFECCIONADAS EM MDF, REVESTIDAS COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVALEN…",
+     "qtd": 2.0,
+     "valor": 1500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "ARMáRIO CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVALENTE, CO…",
+     "qtd": 1.0,
+     "valor": 3900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 23",
+     "desc": "MESA ALTA EM FORMATO DE L, COM ESTRUTURA COMPOSTA POR PéS EM METALON, COM PINTURA EM TINTA EPóXI NA COR PRETA, E TAMPO CONFECCIONADO EM MDF …",
+     "qtd": 1.0,
+     "valor": 4500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "ARMÁRIO AÉREO E ARMÁRIO BAIXO COM 4 E 2 PORTAS DE GIRO, RESPECTIVAMENTE, E ARMÁRIO ALTO PARA GUARDAR OBJETOS DE LIMPEZA, COMO RODO, VASSOURA…",
+     "qtd": 1.0,
+     "valor": 4350.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "MESA ALTA (ESTILO BISTRô) COM TAMPO RETO COM 4 INTERRUPTORES PRETOS PARA CARREGADOR DE NOTEBOOK E CELULAR, FEITO EM MDF DE TONALIDADE SóBRIA…",
+     "qtd": 1.0,
+     "valor": 1200.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 26",
+     "desc": "PAINÉIS EM MDF DE TEXTURA SYNCRO, ENFEITO DE LÂMINA NATURAL DE MADEIRA E TONS DE MEL E MARROM DOURADO COM TEXTURA SINCRONIZADAS COM OS VEIOS…",
+     "qtd": 8.0,
+     "valor": 4600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 28",
+     "desc": "PAINEL EM FORMATO DE U, CONFECCIONADO EM MDF, COM ACABAMENTO DECORATIVO EM PADRÃO AMADEIRADO, EM TONALIDADES DE MEL E MARROM-DOURADO, COM TE…",
+     "qtd": 1.0,
+     "valor": 2500.0,
+     "mdf": true
+    }
+   ],
+   "lat": -24.317,
+   "lon": -52.5271
+  },
+  {
+   "id": "75963256000101-1-000253/2026",
+   "orgao": "MUNICIPIO DE RIO AZUL",
+   "municipio": "Rio Azul",
+   "ibge": "4122008",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "127/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO EVENTUAL MÓVEIS E EQUIPAMENTOS PARA A SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL",
+   "valor": 147018.53999999998,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 1522231.3,
+   "encerramento": "2026-12-22T08:29:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75963256000101/2026/253",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]LYzdroq86pgJtmToOMb17LBSlljbpbA944PkNfQkMo8U4H_6BtBZuds1_jmX0fz1LOR5x2qS4IHSLrNqO4T1p0W_jhuo8PAoEWiVDxyEBKo=",
+   "itens": [
+    {
+     "unidade": "Item 32",
+     "desc": "Berço com colchão incluso, fabricado em MDF, branco, com grade fixa, sem tapas parafusos seguindo resolução do INMETRO, com dimensões aproxi…",
+     "qtd": 20.0,
+     "valor": 15950.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 43",
+     "desc": "Mesa para reuniões mesa de reunião oval c/ tampo em madeira aglomerada c/ 25 mm de espessura, revestida em laminado melamínico na cor branca…",
+     "qtd": 3.0,
+     "valor": 3571.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 46",
+     "desc": "Gaveteiro volante possui 4 gavetas, sendo a primeira com chave , confeccionado com mdf resistente de 18mm, cor a ser definida com a secretár…",
+     "qtd": 8.0,
+     "valor": 3671.28,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 54",
+     "desc": "Armário em madeira multi uso: Estrutura em MDP, Acabamento em Toque Nature, 2 portas de abrir, 5 prateleiras internas, sendo 2 removíveis e …",
+     "qtd": 10.0,
+     "valor": 3010.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 56",
+     "desc": "Mesa professor em MDF, com 3 gavetas sendo 1 com chave, com medidas de 75 cm x 150 cm x 60 cm",
+     "qtd": 50.0,
+     "valor": 37766.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 57",
+     "desc": "Armário guarda volume com chave em mdf: Produzido em Mdf com laminado BP, Possui 8 divisores com fechaduras individuais,Altura: 180 cm, Larg…",
+     "qtd": 5.0,
+     "valor": 3118.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 64",
+     "desc": "Cama Beliche Torneada Feito em madeira maciça. Com design clássico, apresenta acabamento torneado e pintura em verniz. Os pés são integrados…",
+     "qtd": 8.0,
+     "valor": 6294.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 66",
+     "desc": "Balcão horizontal 04 portas 03 gavetas, medidas: altura 86 cm x largura 201 cm x profundidade 53 cm, peso 61,8 kg. Características: acabamen…",
+     "qtd": 3.0,
+     "valor": 5187.24,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 67",
+     "desc": "CAMA BOX MATERIAL MADEIRA, TIPO SOLTEIRO, MODELO COM CABECEIRA, COMPRIMENTO 1,90, LARGURA 0,90, CARACTERÍSTICAS ADICIONAIS ALTURAS 0,30 M E …",
+     "qtd": 6.0,
+     "valor": 4993.14,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 68",
+     "desc": "MESA - Modelo de canto, tipo L, med. largura: 120x comprimento 140, material estrutura: metal, material tampo: madeira aglomerada MDP, reves…",
+     "qtd": 10.0,
+     "valor": 7833.3,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 70",
+     "desc": "Mesa de tênis de mesa PING PONG em MDF 18 mm. Características: medidas oficiais que atendem aos padrões da ITTF. - Tampo em MDF de 18mm de e…",
+     "qtd": 3.0,
+     "valor": 5214.54,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 71",
+     "desc": "Guarda roupas individual 82 cm de comprimento, 182 cm de altura e 47 cm de profundidade, 03 portas de abrir, 02 gavetas, 04 prateleiras, 01 …",
+     "qtd": 10.0,
+     "valor": 7171.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 90",
+     "desc": "Mesa de pebolim Tamanho: 115cm de comprimento x 60cmde largura x 80cm de altura. Material dos jogadores: polipropileno; varões de alumínio. …",
+     "qtd": 20.0,
+     "valor": 22170.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 92",
+     "desc": "Balcão em mdf bege de espessura 2 cm tampo em mdf de espessura 2,5cm. Medidas: 75cm(L)x2,50m(C)x 85cm de altura. Com 02 portas de correr com…",
+     "qtd": 2.0,
+     "valor": 3730.8,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 110",
+     "desc": "Balcão Multiuso 67,9 cm 2 Portas 1 Gaveta Para Forno E Micro-ondas Branco. Produzido em MDP de 15mm com pintura UV, garante durabilidade, re…",
+     "qtd": 5.0,
+     "valor": 2157.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 111",
+     "desc": "Mesa em Madeira Maciça retangular 6 Lugares - 160 x 80cm Amêndoa. Produzida em madeira maciça, proveniente de reflorestamento, tem maior res…",
+     "qtd": 5.0,
+     "valor": 10871.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 131",
+     "desc": "Mesa para reunião/escritório tampo oval. Tampo: MDP 25 mm e revestimento melamínico. Material da estrutura: metal. Saia revestimento melamín…",
+     "qtd": 3.0,
+     "valor": 4307.49,
+     "mdf": true
+    }
+   ],
+   "lat": -25.7306,
+   "lon": -50.7985
   }
  ]
 }
