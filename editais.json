@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-04T23:43:35",
- "total": 63,
+ "gerado_em": "2026-12-05T18:38:27",
+ "total": 68,
  "editais": [
   {
    "id": "75687954000113-1-000059/2026",
@@ -1897,6 +1897,32 @@
    "lon": -52.3411
   },
   {
+   "id": "00394460000141-1-000012/2027",
+   "orgao": "MINISTERIO DA FAZENDA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Dispensa",
+   "numero": "22/2027",
+   "objeto": "Aquisição de materiais do mobiliário para novas ADUANAS e outras unidades da SRRF09",
+   "valor": 5976.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 43102.42,
+   "encerramento": "2026-12-14T08:59:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/00394460000141/2027/12",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17015606000222027",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "Banco material: ferro, acabamento: envernizado, características adicionais: assento com réguas em madeira ipê",
+     "qtd": 12.0,
+     "valor": 5976.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "00394452000103-1-025525/2026",
    "orgao": "COMANDO DO EXERCITO",
    "municipio": "Guarapuava",
@@ -3138,6 +3164,32 @@
    "lon": -51.0873
   },
   {
+   "id": "78802394000199-1-000031/2026",
+   "orgao": "INSTITUTO MUNICIPAL DE ADMINISTRACAO PUBLICA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "4/2026",
+   "objeto": "Contratação de empresa especializada em serviços de marcenaria, incluindo o fornecimento, montagem e instalação de mobiliários destinados à Sala da Presidente sendo suporte para plantas e mesa de centro, recepção da Presidência, sala da Superintendência,",
+   "valor": 214828.9,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 214828.9,
+   "encerramento": "2026-12-18T10:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/78802394000199/2026/31",
+   "link_sistema": "www.e-compras.curitiba.pr.gov.br",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "MARCENARIA, demais especificações inseridas no termo de referência",
+     "qtd": 1.0,
+     "valor": 214828.9,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "75368928000122-1-000341/2026",
    "orgao": "MUNICIPIO DE MAMBORE",
    "municipio": "Mamborê",
@@ -3470,6 +3522,88 @@
    "lon": -50.7985
   },
   {
+   "id": "76002674000197-1-000125/2026",
+   "orgao": "MUNICIPIO DE QUITANDINHA",
+   "municipio": "Quitandinha",
+   "ibge": "4121208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "482026/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MOBILIÁRIO ESCOLAR E DE EQUIPAMENTOS PARA AS COZINHAS ESCOLARES",
+   "valor": 163734.74,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 4567329.91,
+   "encerramento": "2026-12-23T08:45:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76002674000197/2026/125",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 12",
+     "desc": "MESA RETANGULAR EM MDF COM DUAS GAVETAS COM CHAVES COMPRIMENTO DE",
+     "qtd": 6.0,
+     "valor": 5556.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "MESA EM L, CONFECCIONADA EM MDF, TAMANHO 180X150X740MM, COM SUPORTE",
+     "qtd": 14.0,
+     "valor": 19762.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 41",
+     "desc": "BALCÃO APARADOR COM ESTRUTURA EM MDF 15MM,",
+     "qtd": 22.0,
+     "valor": 28349.2,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 47",
+     "desc": "ARMÁRIO PARA COZINHA",
+     "qtd": 8.0,
+     "valor": 8767.6,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 52",
+     "desc": "ESTANTE COLMEIA",
+     "qtd": 30.0,
+     "valor": 22074.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 53",
+     "desc": "ESTANTE ORGANIZADORA INFANTIL PARA BRINQUEDOS",
+     "qtd": 16.0,
+     "valor": 21336.96,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 56",
+     "desc": "NICHO PARA TROCA",
+     "qtd": 16.0,
+     "valor": 35563.36,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 78",
+     "desc": "ESTANTE CANTINHO DA LEITURA, CONFECCIONADO EM POLIETILENO ROTOMOLDADO",
+     "qtd": 50.0,
+     "valor": 16647.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 93",
+     "desc": "ARMÁRIO CABIDEIRO DUPLO COM ESTRUTURA SUPER REFORÇADA",
+     "qtd": 6.0,
+     "valor": 5677.56,
+     "mdf": false
+    }
+   ],
+   "lat": -25.8734,
+   "lon": -49.4973
+  },
+  {
    "id": "76282672000107-1-000088/2026",
    "orgao": "MUNICIPIO DE OURIZONA",
    "municipio": "Ourizona",
@@ -3620,6 +3754,79 @@
    ],
    "lat": -23.4053,
    "lon": -52.1964
+  },
+  {
+   "id": "78279981000145-1-000147/2026",
+   "orgao": "MUNICIPIO DE CANTAGALO",
+   "municipio": "Cantagalo",
+   "ibge": "4104451",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "52/2026",
+   "objeto": "REGISTRO DE PREÇO VISANDO A AQUISIÇÃO DE MOBILIÁRIO ESCOLAR, BRINQUEDOS PEDAGÓGICOS E EQUIPAMENTOS PSICOMOTORES",
+   "valor": 110528.25,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 867701.42,
+   "encerramento": "2027-02-02T08:59:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/78279981000145/2026/147",
+   "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50291",
+   "itens": [
+    {
+     "unidade": "Item 2357935",
+     "desc": "ARMÁRIO MULTIUSO 09 PORTAS ARMÁRIO CONFECCIONADO EM 100 % EM MDF 15 MM COR CINZA TX, ACABAMENTO DAS BORDAS EM PERFIL PVC 2 MM COLADO COM HOT…",
+     "qtd": 5.0,
+     "valor": 17030.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2357936",
+     "desc": "ARMÁRIO 09 NICHOS COM 09 CAIXAS ARMÁRIO COM NOVE NICHOS E COM 09 CAIXAS ORGANIZADORAS, CONFECCIONADO EM MDF 15 MM COR A ESCOLHER, ACABAMENTO…",
+     "qtd": 5.0,
+     "valor": 10071.65,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2357939",
+     "desc": "MESA REFEIÇÃO 03 LUGARES MATERNAL RESINA PLASTICA COM CADEIRA GIRATÓRIA DE APOIO MESA COM TAMPO CONFECCIONADO MULTILAMINADO DE MADEIRA MDF 1…",
+     "qtd": 20.0,
+     "valor": 83426.6,
+     "mdf": true
+    }
+   ],
+   "lat": -25.3734,
+   "lon": -52.1198
+  },
+  {
+   "id": "78279981000145-1-000148/2026",
+   "orgao": "MUNICIPIO DE CANTAGALO",
+   "municipio": "Cantagalo",
+   "ibge": "4104451",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "52/2026/2026",
+   "objeto": "REGISTRO DE PREÇO VISANDO A AQUISIÇÃO DE MOBILIÁRIO ESCOLAR, BRINQUEDOS PEDAGÓGICOS E EQUIPAMENTOS PSICOMOTORES",
+   "valor": 27101.65,
+   "valor_tipo": "conferir",
+   "valor_total_licitacao": 867701.42,
+   "encerramento": "2027-02-02T08:59:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/78279981000145/2026/148",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "ARMÁRIO MULTIUSO 09 PORTAS",
+     "qtd": 5.0,
+     "valor": 17030.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "ARMÁRIO 09 NICHOS COM 09 CAIXAS",
+     "qtd": 5.0,
+     "valor": 10071.65,
+     "mdf": false
+    }
+   ],
+   "lat": -25.3734,
+   "lon": -52.1198
   }
  ]
 }
