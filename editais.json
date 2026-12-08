@@ -1,238 +1,7 @@
 {
- "gerado_em": "2026-12-07T21:07:26",
- "total": 59,
+ "gerado_em": "2026-12-08T19:17:34",
+ "total": 60,
  "editais": [
-  {
-   "id": "75103192000160-1-000069/2026",
-   "orgao": "CONSELHO REGIONAL DE MEDICINA VETERINARIA DO ESTADO PR",
-   "municipio": "Curitiba",
-   "ibge": "4106902",
-   "modalidade": "Dispensa",
-   "numero": "71/2026",
-   "objeto": "Prestação de serviços de fornecimento e instalação de porta; instalação de aparelho ar-condicionado no auditório; a pintura do teto de alguns pontos específicos e recuperação do piso de madeira de diversos locais na Sede do CRMV-PR, na Rua Fernandes de Barros, 685, Alto da Rua XV, em Curitiba, PR.",
-   "valor": 782.69,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 22556.78,
-   "encerramento": "2026-12-08T08:29:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75103192000160/2026/69",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92561906000712026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Porta tipo: lisa, material: madeira, acabamento superficial: laminado melamínico, largura: 0,92, altura: 2,10, espessura: 3, características…",
-     "qtd": 1.0,
-     "valor": 782.69,
-     "mdf": true
-    }
-   ],
-   "lat": -25.4195,
-   "lon": -49.2646
-  },
-  {
-   "id": "77001311000108-1-000687/2026",
-   "orgao": "MUNICIPIO DE CASTRO",
-   "municipio": "Castro",
-   "ibge": "4104907",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 178/2026",
-   "objeto": "Aquisição de mobiliário, equipamentos de informática e projeção, colchões hospitalares e cadeira de rodas para atender às necessidades da Casa da Criança e Adolescente Padre Marcello Quillici, das Obras Sociais Espírita Mariliana Barbosa e do Acolhimento São Vicente de Paula, com recursos de emenda …",
-   "valor": 2589.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 36867.23,
-   "encerramento": "2026-12-08T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/687",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 9",
-     "desc": "MESA DE REUNIÃO RETANGULAR CONFECCIONADA EM MDF DE ALTA DENSIDADE, REVESTIDA EM PADRÃO MADEIRA COR CARVALHO, COM DIMENSÕES APROXIMADAS DE 3,…",
-     "qtd": 1.0,
-     "valor": 2240.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "GAVETEIRO VOLANTE COM 04 GAVETAS - DIMENSÕES: 300 X 470 X 648 MM (LXPXA) TAMPO SUPERIOR CONFECCIONADO EM MDP COM 25 MM DE ESPESSURA, REVESTI…",
-     "qtd": 1.0,
-     "valor": 349.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.7891,
-   "lon": -50.0108
-  },
-  {
-   "id": "76288760000108-1-000355/2026",
-   "orgao": "MUNICIPIO DE ROLANDIA",
-   "municipio": "Rolândia",
-   "ibge": "4122404",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "128 | Processo 204/2026",
-   "objeto": "A presente licitacao tem por objeto o registro de precos a eventual aquisicao de equipamentos de copa cantina cozinha industrial mobiliarios eletroeletronicos e bens permanentes diversos para suprir as necessidades das unidades operacionais do municipio.",
-   "valor": 246038.55,
-   "valor_tipo": "conferir",
-   "valor_total_licitacao": 2250487.69,
-   "encerramento": "2026-12-08T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76288760000108/2026/355",
-   "link_sistema": " ",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "BALCAO TERMICO TIPO SELF SERVICE destinado a distribuicao de refeicoes em ambiente escolar com sistema de AQUECIMENTO. MODULO PARA 08 GNs pa…",
-     "qtd": 17.0,
-     "valor": 69411.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "BALCAO TERMICO TIPO SELF SERVICE destinado a distribuicao de refeicoes em ambiente escolar com sistema de AQUECIMENTO. MODULO PARA 10 GNs pa…",
-     "qtd": 15.0,
-     "valor": 72227.55,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "BALCAO PARA SALADA TIPO SELF SERVICE destinado a distribuicao de refeicoes em ambiente escolar com sistema de REFRIGERACAO GELO X. MODULO PA…",
-     "qtd": 29.0,
-     "valor": 104400.0,
-     "mdf": false
-    }
-   ],
-   "lat": -23.3101,
-   "lon": -51.3659
-  },
-  {
-   "id": "76288760000108-1-000356/2026",
-   "orgao": "MUNICIPIO DE ROLANDIA",
-   "municipio": "Rolândia",
-   "ibge": "4122404",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "128/2026",
-   "objeto": "A presente licitação tem por objeto o registro de preços a eventual aquisição de equipamentos de copa, cantina, cozinha industrial, mobiliários, eletroeletrônicos e bens permanentes diversos para suprir as necessidades das unidades operacionais do município.",
-   "valor": 246038.55,
-   "valor_tipo": "conferir",
-   "valor_total_licitacao": 2250487.69,
-   "encerramento": "2026-12-08T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76288760000108/2026/356",
-   "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49978",
-   "itens": [
-    {
-     "unidade": "Item 2348052",
-     "desc": "BALCÃO TÉRMICO, TIPO SELF SERVICE, destinado à distribuição de refeições em ambiente escolar, com sistema de AQUECIMENTO. MÓDULO PARA 08 GNs…",
-     "qtd": 17.0,
-     "valor": 69411.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 2348053",
-     "desc": "BALCÃO TÉRMICO, TIPO SELF SERVICE, destinado à distribuição de refeições em ambiente escolar, com sistema de AQUECIMENTO. MÓDULO PARA 10 GNs…",
-     "qtd": 15.0,
-     "valor": 72227.55,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 2348054",
-     "desc": "BALCÃO PARA SALADA, TIPO SELF SERVICE, destinado à distribuição de refeições em ambiente escolar, com sistema de REFRIGERAÇÃO GELO-X. MÓDULO…",
-     "qtd": 29.0,
-     "valor": 104400.0,
-     "mdf": false
-    }
-   ],
-   "lat": -23.3101,
-   "lon": -51.3659
-  },
-  {
-   "id": "77001311000108-1-000690/2026",
-   "orgao": "MUNICIPIO DE CASTRO",
-   "municipio": "Castro",
-   "ibge": "4104907",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "178/2026",
-   "objeto": "Aquisição de mobiliário, equipamentos de informática e projeção, colchões hospitalares e cadeira de rodas para atender às necessidades da Casa da Criança e Adolescente Padre Marcello Quillici, das Obras Sociais Espírita Mariliana Barbosa e do Acolhimento São Vicente de Paula, com recursos de emenda …",
-   "valor": 2589.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 36867.23,
-   "encerramento": "2026-12-08T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/690",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]cdE46_5GBeL3evq13vPbMBI7MQ4FGKYwiabGJbo6YDPfdbtsfsgvGb0uKTwfd3vMNUbpJypAy8hySwPyIFwL2Gx7r/67RAHoTzotskyQ0MU=",
-   "itens": [
-    {
-     "unidade": "Item 9",
-     "desc": "MESA DE REUNIÃO RETANGULAR CONFECCIONADA EM MDF DE ALTA DENSIDADE, REVESTIDA EM PADRÃO MADEIRA COR CARVALHO, COM DIMENSÕES APROXIMADAS DE 3,…",
-     "qtd": 1.0,
-     "valor": 2240.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "GAVETEIRO VOLANTE COM 04 GAVETAS - DIMENSÕES: 300 X 470 X 648 MM (LXPXA) TAMPO SUPERIOR CONFECCIONADO EM MDP COM 25 MM DE ESPESSURA, REVESTI…",
-     "qtd": 1.0,
-     "valor": 349.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.7891,
-   "lon": -50.0108
-  },
-  {
-   "id": "75370148000117-1-000095/2026",
-   "orgao": "MUNICIPIO DE PEABIRU",
-   "municipio": "Peabiru",
-   "ibge": "4118808",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "34/2026",
-   "objeto": "CONTRATAÇÃO TEM POR OBJETO A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONFECÇÃO, FORNECIMENTO E MONTAGEM DE MOBILIÁRIO PLANEJADO, SOB MEDIDA, BEM COMO FORNECIMENTO DE EQUIPAMENTO DE INFORMÁTICA, DESTINADOS À BIBLIOTECA PÚBLICA DA CASA DA CULTURA PROFESSOR NELY PINHEIRO, NO MUNICÍPIO DE PEABIRU - PR…",
-   "valor": 22050.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 25000.0,
-   "encerramento": "2026-12-08T08:45:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75370148000117/2026/95",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "ESCRIVANINHA PLANEJADA EM MDF, com dimensões de 2,74 m x 2,74 m e altura de 76 cm, conforme especificações e características definidas pela …",
-     "qtd": 1.0,
-     "valor": 4150.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "PRATELEIRA PLANEJADA EM MDF LOURO FREIJÓ, com 7,10 metros corridos e altura de 2,75 m, conforme especificações e características definidas p…",
-     "qtd": 1.0,
-     "valor": 17900.0,
-     "mdf": true
-    }
-   ],
-   "lat": -23.914,
-   "lon": -52.3431
-  },
-  {
-   "id": "76002666000140-1-000305/2026",
-   "orgao": "MUNICIPIO DE PIEN",
-   "municipio": "Piên",
-   "ibge": "4119103",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "91/2026",
-   "objeto": "Registro de Preços para eventual e futura aquisição de eletroeletrônicos, eletrodomésticos e equipamentos diversos, destinados a atender às necessidades das Secretarias Municipais, conforme especificações, quantitativos e condições estabelecidas",
-   "valor": 1291.32,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 884287.12,
-   "encerramento": "2026-12-08T09:29:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76002666000140/2026/305",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 100",
-     "desc": "CÔMODA, COM 6 GAVETAS: Confeccionada em material MDF, com 06 gavetas, puxadores em ABS e acabamento em pintura UV. Altura aproximada de 91 a…",
-     "qtd": 2.0,
-     "valor": 1291.32,
-     "mdf": true
-    }
-   ],
-   "lat": -26.0965,
-   "lon": -49.4336
-  },
   {
    "id": "76206457000119-1-000281/2026",
    "orgao": "MUNICIPIO DE SANTA HELENA",
@@ -1448,6 +1217,53 @@
    "lon": -52.3411
   },
   {
+   "id": "76021450000122-1-000131/2026",
+   "orgao": "MUNICIPIO DE SAO MATEUS DO SUL",
+   "municipio": "São Mateus do Sul",
+   "ibge": "4125605",
+   "modalidade": "Dispensa",
+   "numero": "15/2026",
+   "objeto": "Aquisição de mobiliário para a Biblioteca Municipal",
+   "valor": 48778.71,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 48778.71,
+   "encerramento": "2026-12-14T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76021450000122/2026/131",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Estantes para livros. Estrutura fechada em MDF 18mm, cor carvalho natural, acabamento fosco, dimensões aproximadas altura 160 cm, largura 90…",
+     "qtd": 18.0,
+     "valor": 27598.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Estantes para livros. Estrutura fechada em MDF 18mm, cor carvalho natural, acabamento fosco, dimensões aproximadas altura 180 cm, largura 90…",
+     "qtd": 6.0,
+     "valor": 10846.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Mesa para estudos reta, estrutura em MDF 18mm, cor carvalho natural, acabamento fosco, dimensões aproximadas altura 75cm, largura 390 cm, pr…",
+     "qtd": 1.0,
+     "valor": 3075.39,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Estante expositor de livros infantil. Estrutura em MDF 15mm, cor rosa claro, verde claro e azul claro, acabamento fosco, dimensões aproximad…",
+     "qtd": 3.0,
+     "valor": 7258.32,
+     "mdf": true
+    }
+   ],
+   "lat": -25.8677,
+   "lon": -50.384
+  },
+  {
    "id": "00394460000141-1-000012/2027",
    "orgao": "MINISTERIO DA FAZENDA",
    "municipio": "Curitiba",
@@ -1627,6 +1443,32 @@
    "lon": -53.2241
   },
   {
+   "id": "76208487000164-1-000397/2026",
+   "orgao": "MUNICIPIO DE PALOTINA",
+   "municipio": "Palotina",
+   "ibge": "4117909",
+   "modalidade": "Dispensa",
+   "numero": "96/2026",
+   "objeto": "CONTRATAÇÃO DE PESSOA JURÍDICA PARA AQUISIÇÃO DE ESTANTES PARA A BIBLIOTECA DO CMEI DONA ZILE, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, A PEDIDO DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA.",
+   "valor": 15761.85,
+   "valor_tipo": "conferir",
+   "valor_total_licitacao": 24902.4,
+   "encerramento": "2026-12-15T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76208487000164/2026/397",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 2",
+     "desc": "ESTANTE BIBLIOTECA ALTA COM 04 PRATELEIRAS, COM MEDIDAS APROXIMADAS DE 475X1140X1900MM, CONFORME DETALHAMENTO DO ITEM EM ANEXO",
+     "qtd": 3.0,
+     "valor": 15761.85,
+     "mdf": false
+    }
+   ],
+   "lat": -24.2868,
+   "lon": -53.8404
+  },
+  {
    "id": "95583597000150-1-000149/2026",
    "orgao": "MUNICIPIO DE SAO PEDRO DO IGUACU",
    "municipio": "São Pedro do Iguaçu",
@@ -1658,6 +1500,46 @@
    ],
    "lat": -24.9373,
    "lon": -53.8521
+  },
+  {
+   "id": "75132860000188-1-000109/2026",
+   "orgao": "MUNICIPIO DE ALVORADA DO SUL",
+   "municipio": "Alvorada do Sul",
+   "ibge": "4100806",
+   "modalidade": "Dispensa",
+   "numero": "0000019/2026",
+   "objeto": "Aquisição de mobiliário para atendimento das necessidades da unidade de acolhimento",
+   "valor": 18711.68,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 51809.82,
+   "encerramento": "2026-12-16T07:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75132860000188/2026/109",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]N4KZLmz0hYRrBxkR49sL/rEFyISZxMZLcaGlzZBpwMPK6zD9ww4xoUr_qxO/UW8wR8I1F1EKEa53IvbVLQoaS7a0iwvw8CInE/wzf__tfnY=",
+   "itens": [
+    {
+     "unidade": "Item 2",
+     "desc": "ARMARIO, Móvel multiuso: Móvel destinado à organização e ao armazenamento de roupas, objetos pessoais e utensílios diversos.",
+     "qtd": 11.0,
+     "valor": 7259.67,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "CAMA DE SOLTEIRO EM MADEIRA, CAMA DE SOLTEIRO EM MADEIRA Pés: MDF 30 mm;- Travessas: MDF 18 mm;- Barras: MDF 22 mm 100% MDF Tamanho Compatív…",
+     "qtd": 10.0,
+     "valor": 6773.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ROUPEIRO, , Guarda-roupa de solteiro: Guarda-roupa individual, com dimensões aproximadas de 191 cm de altura, 119 cm de largura e 46 cm de p…",
+     "qtd": 3.0,
+     "valor": 4679.01,
+     "mdf": false
+    }
+   ],
+   "lat": -22.7813,
+   "lon": -51.2297
   },
   {
    "id": "76238435000130-1-000150/2026",
@@ -2689,6 +2571,144 @@
    "lon": -50.0729
   },
   {
+   "id": "95640124000148-1-000092/2026",
+   "orgao": "MUNICIPIO DE FAROL",
+   "municipio": "Farol",
+   "ibge": "4107553",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "71/2026",
+   "objeto": "FORNECIMENTO DE MÓVEIS DESTINADO AO NOVO CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL - CRAS NO MUNICÍPIO DE FAROL/PR",
+   "valor": 76575.27,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 198110.89,
+   "encerramento": "2026-12-18T08:55:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95640124000148/2026/92",
+   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]EgUAgMWL7Qowkoa6Q8la0tz_EJlI6Eb3YwHDfG/ygxZiOlQqal_y7jt_fNDO8Tr8giKYKXXVgb0/KUChLzu1_8fBUKuoYMRpRUVhJzpxV2E=",
+   "itens": [
+    {
+     "unidade": "Item 3",
+     "desc": "ARMÁRIO AÉREO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
+     "qtd": 1.0,
+     "valor": 2559.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO ARQUIVO 4 PASTAS 465X450X1270MM | conforme tr",
+     "qtd": 2.0,
+     "valor": 3111.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "ARMÁRIO ARQUIVO 4 PASTAS COM NICHO | conforme tr",
+     "qtd": 4.0,
+     "valor": 9408.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "ARMÁRIO BAIXO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
+     "qtd": 1.0,
+     "valor": 7158.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "ARMÁRIO BAIXO 2 PORTAS 800X455X740MM | conforme tr",
+     "qtd": 4.0,
+     "valor": 5117.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "ARMÁRIO BAIXO CREDENZA 1200X455X740MM | conforme tr",
+     "qtd": 2.0,
+     "valor": 3648.66,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "ARMÁRIO BAIXO EM ''L'' 4450X500X740 - ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 10621.33,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "ARMÁRIO CREDENZA 1200X450X735MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 1396.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO EXTRA ALTO 3 PORTAS ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 8280.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "ARMÁRIO MICRO C/ GAVETEIRO | conforme tr",
+     "qtd": 1.0,
+     "valor": 4062.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "BALCÃO ATENDIMENTO INDIVIDUAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 9152.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "BANCADA PARA BANHEIRO ESPECIAL | conforme tr",
+     "qtd": 2.0,
+     "valor": 6567.32,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 31",
+     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1637X1015X15 | conforme tr",
+     "qtd": 2.0,
+     "valor": 1176.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 32",
+     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1650X1015X15 | conforme tr",
+     "qtd": 1.0,
+     "valor": 593.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "PAINEL MDP 25 MM PARA BANCADA 1700X500X1000MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 475.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 34",
+     "desc": "PRATELEIRA C/ SUPORTE INVISÍVEL 2700X300X25MM | conforme tr",
+     "qtd": 1.0,
+     "valor": 1000.33,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 35",
+     "desc": "PRATELEIRAS SUPERIORES 2550X350X25 - ESPECIAL | conforme tr",
+     "qtd": 1.0,
+     "valor": 2248.67,
+     "mdf": false
+    }
+   ],
+   "lat": -24.0958,
+   "lon": -52.6217
+  },
+  {
    "id": "75967760000171-1-000129/2026",
    "orgao": "MUNICIPIO DE UNIAO DA VITORIA",
    "municipio": "União da Vitória",
@@ -2739,6 +2759,275 @@
    ],
    "lat": -25.4195,
    "lon": -49.2646
+  },
+  {
+   "id": "77003424000134-1-000408/2026",
+   "orgao": "MUNICIPIO DE PRUDENTOPOLIS",
+   "municipio": "Prudentópolis",
+   "ibge": "4120606",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "0000178/2026",
+   "objeto": "Aquisição de equipamentos e materiais permanentes para qualificação dos espaços culturais, Programa Apoio aos Municípios Criativos do Paraná.",
+   "valor": 3006.42,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 245118.96,
+   "encerramento": "2026-12-21T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/77003424000134/2026/408",
+   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eb3FodP3mO3U0OagaLuiWQH6pE50osmpL9hkRW6SErAhkYmfTCnDDls6JiHTrXf9PYLm/cJ4PDDXL8ky92PqVtoKBO5bTvAj5bD_qRSa1Ag=",
+   "itens": [
+    {
+     "unidade": "Item 22",
+     "desc": "MESA Mesa Baixa de Centro - Mesa em formato redondo, tampo confeccionado em MDP, com espessura mínima de 15mm e revestimento melamínico BP. …",
+     "qtd": 1.0,
+     "valor": 335.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 23",
+     "desc": "MESA Mesa lateral de Apoio - Mesa de apoio lateral de formato circular. Tampo redondo confeccionado em MDP, com espessura mínima de 15mm e r…",
+     "qtd": 2.0,
+     "valor": 199.32,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "MESA PARA ESCRITÓRIO Mesa para Escritório - Mesa tipo escrivaninha para escritório, confeccionada em MDF, com espessura mínima de 15 mm, aca…",
+     "qtd": 5.0,
+     "valor": 2472.1,
+     "mdf": true
+    }
+   ],
+   "lat": -25.2111,
+   "lon": -50.9754
+  },
+  {
+   "id": "75731018000162-1-000119/2026",
+   "orgao": "MUNICIPIO DE ATALAIA",
+   "municipio": "Atalaia",
+   "ibge": "4102208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PE 70/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA FABRICAÇÃO E FORNECIMENTO DE MOBILIÁRIO PLANEJADO SOB MEDIDA E AQUISIÇÃO DE MOBILIÁRIO DE USO GERAL, ABRANGENDO MEDIÇÃO TÉCNICA PRÉVIA, MATERIAIS, FERRAGENS E ACESSÓRIOS, TRANSPORTE, MONTAGEM, INSTALAÇÃO, AJUSTES E GARANTIA, DESTINADOS ÀS UNIDADES PÚBL…",
+   "valor": 189005.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 242515.0,
+   "encerramento": "2026-12-21T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75731018000162/2026/119",
+   "link_sistema": "",
+   "itens": [
+    {
+     "unidade": "Item 2",
+     "desc": "MESA DE REUNIÃO MEDIDAS 2.20X1.20X0.80 (CXPXA) FABRICAR EM MDF 15MM CINZA CRISTAL TX ENGROSSADO TAMPO PARA 30MM, PÉ DE FERRO 30X0.50X0.90, P…",
+     "qtd": 1.0,
+     "valor": 2300.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "MESA L PARA RECEPÇÃO, EM MDF CINZA CRISTAL 15MM TODOS TAMPOS E PÉS PAINEL ENGROSSADOS 30MM, PAINÉIS FRONTAL ATÉ O CHÃO, MEDIDAS 1.50X1.60X0.…",
+     "qtd": 1.0,
+     "valor": 2550.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "MESA L EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, GAVETEIRO COM CHAVE, PAINEL FRONTAL ATÉ O CHÃO, PUXADOR COLEGATO EM ALUMÍNIO MEDIDAS 1.80X…",
+     "qtd": 1.0,
+     "valor": 2400.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "ARMÁRIO COM 3 PORTA DE GIRO EM MDF 15MM CINZA CRISTAL TX, INTERIOR BRANCO TX, MEDIDAS 1.70X2.65X0.50 TAMPONAMENTO 30MM, PUXADOR COLEGATO ALU…",
+     "qtd": 1.0,
+     "valor": 4790.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "MESA INFANTIL COM 4 CADEIRAS, COR CINZA CRISTAL TX, MEDIDAS 0.65X0.65X0.55 CONFORME PROJETO M31",
+     "qtd": 1.0,
+     "valor": 600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "NICHO PARA MICRO-ONDAS TAMANHO GRANDE, EM MDF CINZA CRISTAL TX, ENGROSSADO 30MM, MEDIDAS 0.90X0.59X0.45 CONFORME PROJETO EN ANEXO, M33",
+     "qtd": 1.0,
+     "valor": 350.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "PAINEL PAREDE COPA 1 EM MDF CINZA CRISTAL TX, MEDIDAS 2.65X0.68X 0.30 (AXCXE), CONFORME PROJETO EM ANEXO M34",
+     "qtd": 1.0,
+     "valor": 1100.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "BALCÃO DE PIA MEDIDAS 1.57X0.90X0.55, EM MDF CINZA CRISTAL TX, PUXADOR COLEGATO EM ALUMÍNIO, CORREDIÇAS TELESCÓPICAS DE BOA QUALIDADE, GRANI…",
+     "qtd": 1.0,
+     "valor": 2900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO AÉREO, MEDIDAS 1.57X0.70X0.35, MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM COM PRATELEIRAS INTERNA NA COR BRANCO TX PUXADOR COLEGATO …",
+     "qtd": 1.0,
+     "valor": 1400.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "ARMÁRIO 2 PORTAS DE CORRER, EM MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM, PARTE INTERIOR EM MDF BRANCO TX, MEDIDAS 2.00X2.65X0.60 (CXAXP) P…",
+     "qtd": 1.0,
+     "valor": 5900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "ARMÁRIO 3 PORTAS DE GIRO, EM MDF CINZA CRISTAL TX, ENGROSSADO 30MM INTERIOR BRANCO TX, QUANTIDADES DE PRATELEIRAS CONFORME SOLICITAÇÃO DO CL…",
+     "qtd": 1.0,
+     "valor": 4880.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "PAINEL DE TV EM MDF CINZA CRISTAL TX, MEDIDAS 1.50X2.63X0.03, CONFORME PROJETO EM ANEXO M55",
+     "qtd": 1.0,
+     "valor": 2000.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "ARMÁRIO AÉREO, EM MDF CINZA CRISTAL15MM ENGROSSADO 30MM, INTERNO MDF BRANCO TX 15MM MEDIDAS 1.35X0.90X0.35, PRATELEIRAS INTERNAS, PUXADOR CO…",
+     "qtd": 1.0,
+     "valor": 1200.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "BANCADA DE TRABALHO COM PAINEL DE PAREDE, EM MDF CINZA CRISTAL TX, 4 GAVETAS, MEDIDAS 2.60X0.60X075 A BANCADA, PAINEL ALTURA DE 0.70, PUXADO…",
+     "qtd": 1.0,
+     "valor": 4300.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "MESA COM BALCÃO EM L, MEDIDAS 1.70X1.50X0.60X0.80, EM MDF CINZA CRISTAL TX 15MM ENGROSSADO 30MM, GAVETAS E PORTAS COM FECHADURA, PUXADOR COL…",
+     "qtd": 1.0,
+     "valor": 2700.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "ARMÁRIO AÉREO 1.50X0.70X0.35, MDF CINZA CRISTA LTX 15MM, ENGROSSADO 30MM, PUXADOR COLEGATO ALUMÍNIO, CONFORME PROJETO EM ANEXO M44",
+     "qtd": 1.0,
+     "valor": 1100.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "MESA RETANGULAR EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 1.60X0.60X0.75 CONFORME PROJETO ANEXO M42",
+     "qtd": 1.0,
+     "valor": 850.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "BANCADA PARA AUTOCLAVE, EM MDF CINZA CRISTAL TX 25MM, MEDIDAS 1.60X00.60X0.80 COM PÉ DE FERRO 50X50X120MM PINTURA PRETO EPÓXI, MESA ROBUSTA …",
+     "qtd": 1.0,
+     "valor": 1600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "ARMÁRIO AÉREO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 0.75X0.70X0.30, PRATELEIRA INTERNA BRANCO TX, PUXADOR COLEGATO ALUMÍNIO, CO…",
+     "qtd": 1.0,
+     "valor": 600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 23",
+     "desc": "ARMÁRIO AÉREO EM MDF 15MM ENGROSSADO30MM MEDIDAS 1.20X0.70X0.35 PRATELEIRA INTERNA BRANCO TX, PUXADOR COLEGATO DE ALUMÍNIO, CONFORME PROJETO…",
+     "qtd": 1.0,
+     "valor": 980.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "ARMÁRIO 4 PORTAS DE CORRER EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM MEDIDAS 3.37X2.50X0.55 PUXADORES COLEGATO EM ALUMÍNIO INTERIOR BRANCO T…",
+     "qtd": 1.0,
+     "valor": 7900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "PAINEL RIPADO EM MDF CINZA CRISTAL, MEDIDAS 0.86X2.60X0.03 CONFORME PROJETO EM ANEXO M51",
+     "qtd": 1.0,
+     "valor": 1100.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 26",
+     "desc": "NICHO PARA GELADEIRA EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 0.90X0.75X1.90, CONFORME PROJETO ANEXO M52",
+     "qtd": 1.0,
+     "valor": 950.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 27",
+     "desc": "BANCADA PARA REFEIÇÃO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, PÉS INDUSTRIAL NO TUBO FERRO 30X0.50X0.90, MEDIDAS TAMPO 1.80X0.75X0.80, CO…",
+     "qtd": 1.0,
+     "valor": 1295.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 28",
+     "desc": "MESA DE REUNIÃO PÉ INDUSTRIAL EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 2.20X1.10X0.80 N BASE NO TUBO DE FERRO3 0X50X0.90, PINTURA …",
+     "qtd": 1.0,
+     "valor": 1800.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 30",
+     "desc": "PAINEL DECORATIVO EM MDF 15MM ENGROSSADO 30MM, COM NICHOS ALEATÓRIOS A DEFINIR PELO RESPONSÁVEL, MEDIDAS 2.30X1.20X0.03 CONFORME PROJETO ANE…",
+     "qtd": 1.0,
+     "valor": 1390.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 31",
+     "desc": "BALCÃO DE PIA GRANITO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, INTERNO BRANCO TX 15MM, PRATELEIRAS INTERNAS, PUXADORES COLEGATO ALUMÍNIO, …",
+     "qtd": 1.0,
+     "valor": 1300.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 32",
+     "desc": "BALCÃO COM GAVETAS, PORTAS DE GIRO PRATELEIRAS INTERNAS, EM MDF 15MM NA COR CINZA CRISTAL TX, PUXADORES COLEGATO EM ALUMÍNIO, MEDIDAS 4.00X0…",
+     "qtd": 1.0,
+     "valor": 5390.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "BANCADA EM MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM, MEDIDAS 2.20X0.75X0.50, SE NECESSÁRIO DIVIDIR A BANCA POR POSIÇÕES INDIVIDUAL, FURO P…",
+     "qtd": 1.0,
+     "valor": 3190.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 34",
+     "desc": "ARMÁRIO AÉREO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, INTERIOR EM MDF BRANCO TX, MEDIDAS 2.80X1.00X0.40, PUXADORES COLEGATO EM ALUMÍNIO, …",
+     "qtd": 1.0,
+     "valor": 3900.0,
+     "mdf": true
+    }
+   ],
+   "lat": -23.1517,
+   "lon": -52.0551
   },
   {
    "id": "75368928000122-1-000341/2026",
@@ -2933,6 +3222,39 @@
    ],
    "lat": -24.317,
    "lon": -52.5271
+  },
+  {
+   "id": "76974823000180-1-000109/2026",
+   "orgao": "MUNICIPIO DE SANTA ISABEL DO IVAI",
+   "municipio": "Santa Isabel do Ivaí",
+   "ibge": "4123709",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "69/2026",
+   "objeto": "Aquisição de equipamentos hospitalares, mobiliários e equipamentos de informática destinados à estruturação do Pronto Atendimento Municipal (PAM), referentes aos itens fracassados no Pregão Eletrônico nº 53/2025, bem como àqueles cuja contratação não foi concretizada em razão da rescisão contratual,…",
+   "valor": 6981.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 361385.94,
+   "encerramento": "2026-12-21T08:25:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76974823000180/2026/109",
+   "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50319",
+   "itens": [
+    {
+     "unidade": "Item 2358717",
+     "desc": "CAMA COMUM (NÃO HOSPITALAR), BASE CAMA BOX, TAMANHO: SOLTEIRO, DIMENSÕES: 1,88M x 88CM x 38CM, ESTRUTURA EM MADEIRA 20MM, PÉS FIXOS MADEIRA …",
+     "qtd": 4.0,
+     "valor": 996.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2358729",
+     "desc": "MESA CABECEIRA COM REFEIÇÃO ACOPLADA, CONFECCIONADA EM MDF, CONTÉM: 1 GAVETA, 1 PORTA (COM PRATELEIRA INTERNA) E MESA DE REFEIÇÃO COM REGULA…",
+     "qtd": 10.0,
+     "valor": 5985.0,
+     "mdf": true
+    }
+   ],
+   "lat": -23.0025,
+   "lon": -53.1989
   },
   {
    "id": "75963256000101-1-000253/2026",
@@ -3331,6 +3653,74 @@
    ],
    "lat": -25.2193,
    "lon": -49.3454
+  },
+  {
+   "id": "76020452000105-1-000304/2026",
+   "orgao": "MUNICIPIO DA LAPA",
+   "municipio": "Lapa",
+   "ibge": "4113205",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "67/2026",
+   "objeto": "A presente licitação tem por objeto a contratação de empresa especializada para prestação de serviço de confecção e instalação de móveis planejados sob medida para atender às necessidades do Serviço de Acolhimento Institucional – Casa de Passagem da Secretaria Municipal de Assistência Social e Polít…",
+   "valor": 70970.67,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 70970.67,
+   "encerramento": "2027-01-12T09:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76020452000105/2026/304",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98765705000672026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Estante acabamento superficial: laminado, altura: 2.000, aplicação: mobiliário para escritorio, cor: madeirado, largura: 60, material: mdf, …",
+     "qtd": 1.0,
+     "valor": 11025.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Peça Mobília altura: 200, aplicação: estante de aço, cor: verde, largura: 100, material: aço, profundidade: 3,5, tipo: fechamento lateral RO…",
+     "qtd": 1.0,
+     "valor": 8436.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Estante altura: 2000, características adicionais: 01 prateleira fixa e 5 reguláveis, largura: 1040, material: aço, profundidade: 230, quanti…",
+     "qtd": 1.0,
+     "valor": 10179.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 400, aplicação: cozinha, características adicionais: porta tipo báscula, cor: b…",
+     "qtd": 1.0,
+     "valor": 7600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Berço acabamento superficial: laminado melamínico, características adicionais: com colchão espuma d28, grades laterais, cor: branca, dimensõ…",
+     "qtd": 3.0,
+     "valor": 6900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Cama Conjugada acabamento superficial: pintado em epóxi, altura: 2,32, características adicionais: com escada lateral, comprimento: 1,97, co…",
+     "qtd": 4.0,
+     "valor": 24480.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Cama comprimento: 1,35, largura: 70, material: mdf, modelo: infantil, tipo: empilhavel CAMA DE SOLTEIRO (FIGURA 07) Fornecimento e instalaçã…",
+     "qtd": 1.0,
+     "valor": 2350.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.7671,
+   "lon": -49.7168
   },
   {
    "id": "78279981000145-1-000147/2026",
