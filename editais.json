@@ -1,153 +1,7 @@
 {
- "gerado_em": "2026-12-09T22:06:10",
- "total": 48,
+ "gerado_em": "2026-12-11T00:33:43",
+ "total": 47,
  "editais": [
-  {
-   "id": "76178011000128-1-000115/2026",
-   "orgao": "MUNICIPIO DE PINHAO",
-   "municipio": "Pinhão",
-   "ibge": "4119301",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "53/2026",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS, EQUIPAMENTOS DE INFORMÁTICA, MATERIAIS GRÁFICOS, ITENS DE PAPELARIA, MOBILIÁRIO, INSUMOS E OUTROS BENS DE ACORDO COM OS PROGRAMAS PROVIGIA E IOAF COMPATÍVEIS COM AS RESOLUÇÕES SESA Nº 726/2025 E Nº 1450/2025.",
-   "valor": 15419.850000000002,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 718626.04,
-   "encerramento": "2026-12-10T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76178011000128/2026/115",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 95",
-     "desc": "ARMÁRIO AÉREO PARA COZINHA COM 3 PORTAS EM MDF ARMÁRIO AÉREO PARA COZINHA, NOVO, DESTINADO AO ARMAZENAMENTO DE UTENSÍLIOS, ALIMENTOS E MATER…",
-     "qtd": 1.0,
-     "valor": 495.85,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 96",
-     "desc": "ARMÁRIO ARQUIVO COM 4 GAVETAS PARA PASTAS SUSPENSAS EM MDF ARMÁRIO TIPO ARQUIVO, NOVO, DESTINADO AO ARMAZENAMENTO E ORGANIZAÇÃO DE DOCUMENTO…",
-     "qtd": 4.0,
-     "valor": 3628.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 97",
-     "desc": "ARMÁRIO DE ARQUIVO COM 3 GAVETAS E CHAVE ARMÁRIO TIPO ARQUIVO, NOVO, DESTINADO AO ARMAZENAMENTO E ORGANIZAÇÃO DE DOCUMENTOS, DEVENDO ATENDER…",
-     "qtd": 8.0,
-     "valor": 4476.56,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 98",
-     "desc": "ARMÁRIO MULTIUSO ALTO COM 2 PORTAS E 8 PRATELEIRAS ARMÁRIO MULTIUSO ALTO, NOVO, DESTINADO AO ARMAZENAMENTO E ORGANIZAÇÃO DE MATERIAIS DIVERS…",
-     "qtd": 1.0,
-     "valor": 473.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 99",
-     "desc": "ARMÁRIO PARA ESCRITÓRIO COM 02 PORTAS EM MDP ARMÁRIO PARA ESCRITÓRIO, CONFECCIONADO EM MDP DE ALTA QUALIDADE, COM ESPESSURA MÍNIMA DE 15 MM,…",
-     "qtd": 2.0,
-     "valor": 1420.78,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 105",
-     "desc": "MESA DE ESCRITÓRIO COM 02 GAVETAS EM MDF MESA DE ESCRITÓRIO CONFECCIONADA EM MDF DE ALTA QUALIDADE, COM ESPESSURA MÍNIMA DE 15 MM, REVESTIDA…",
-     "qtd": 3.0,
-     "valor": 2155.98,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 106",
-     "desc": "MESA DE REUNIÃO PARA 08 LUGARES. MESA DE REUNIÃO, NOVA, SEM USO ANTERIOR, DESTINADA A SALAS ADMINISTRATIVAS, GABINETES OU AMBIENTES INSTITUC…",
-     "qtd": 1.0,
-     "valor": 2768.8,
-     "mdf": true
-    }
-   ],
-   "lat": -25.6944,
-   "lon": -51.6536
-  },
-  {
-   "id": "68703834000105-1-000023/2026",
-   "orgao": "MUNICIPIO DE TUNAS DO PARANA",
-   "municipio": "Tunas do Paraná",
-   "ibge": "4127882",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "82-2026/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENRTO DE EQUIPAMENTOS DE INFORMÁTICA E MOBILIÁRIO PARA MODERNIZAÇAO E APRIMORAMENTO DA CENTRAL/SISTEMA DE SEGURANÇA MUNICIPAL",
-   "valor": 567.52,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 50050.19,
-   "encerramento": "2026-12-10T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/68703834000105/2026/23",
-   "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104823",
-   "itens": [
-    {
-     "unidade": "Item 90001",
-     "desc": "Mesa em MDP 15mm preta fosca (1.63m x 0.60m x 0.745m);",
-     "qtd": 1.0,
-     "valor": 567.52,
-     "mdf": true
-    }
-   ],
-   "lat": -24.9731,
-   "lon": -49.0879
-  },
-  {
-   "id": "75730994000109-1-000436/2026",
-   "orgao": "MUNICIPIO DE NOVA ESPERANCA",
-   "municipio": "Nova Esperança",
-   "ibge": "4116901",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "148/2026",
-   "objeto": "Registro de preço para futura Contratação de pessoa jurídica para o fornecimento de mobiliários domésticos e equipamentos industriais (itens fracassados/desertos no pregão 93/2026)",
-   "valor": 4738.4,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 77187.7,
-   "encerramento": "2026-12-10T08:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75730994000109/2026/436",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "Berço confeccionado em MDP 15 mm; cor branco; com regulagem de altura do estrado medidas mínimas: 80 cm altura para colchão de 1,30 m x 70 c…",
-     "qtd": 10.0,
-     "valor": 4738.4,
-     "mdf": true
-    }
-   ],
-   "lat": -23.182,
-   "lon": -52.2031
-  },
-  {
-   "id": "75730994000109-1-000441/2026",
-   "orgao": "MUNICIPIO DE NOVA ESPERANCA",
-   "municipio": "Nova Esperança",
-   "ibge": "4116901",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "81/2026",
-   "objeto": "Registro de preço para futura Contratação de pessoa jurídica para o fornecimento de mobiliários domésticos e equipamentos industriais (itens fracassados/desertos no pregão 93/2026).",
-   "valor": 4738.4,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 77187.7,
-   "encerramento": "2026-12-10T08:59:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75730994000109/2026/441",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98772105000812026",
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "Berço material: aço/mdf, acabamento superficial: pintura, cor: branca, características adicionais: grades/cabeceira mdf, rodízios c/freio",
-     "qtd": 10.0,
-     "valor": 4738.4,
-     "mdf": true
-    }
-   ],
-   "lat": -23.182,
-   "lon": -52.2031
-  },
   {
    "id": "95640736000130-1-000089/2026",
    "orgao": "MUNICIPIO DE ALTO PARAISO",
@@ -2819,6 +2673,221 @@
    "lon": -50.7985
   },
   {
+   "id": "75095679000149-1-000698/2026",
+   "orgao": "UNIVERSIDADE FEDERAL DO PARANA",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "659/2026",
+   "objeto": "Aquisição de itens de mobiliário em geral, para atender às necessidades de diversas unidades da Universidade Federal do Paraná.",
+   "valor": 742330.6799999999,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 2423136.54,
+   "encerramento": "2026-12-22T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75095679000149/2026/698",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15307905006592026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Armário Escritório Armário Escritório, Material:Madeira Mdf, Quantidade Portas:2 UN, Material Porta:Madeira Mdf, Quantidade Prateleiras:4 UN…",
+     "qtd": 78.0,
+     "valor": 54599.22,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Armário Estante Armário Estante, Material:Madeira Aglomerada, Revestimento:Laminado Fenólico Melamínico, Largura:0,95 M, Profundidade:0,45 M…",
+     "qtd": 29.0,
+     "valor": 21454.78,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Armário Escritório Armário Escritório, Material:Mdf, Quantidade Portas:2 UN, Material Porta:Madeira Mdf, Tipo Portas:De Giro, Quantidade Pra…",
+     "qtd": 71.0,
+     "valor": 37097.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Armário Escritório Armário Escritório, Material:Mdf, Quantidade Portas:4 UN, Material Porta:Madeira Mdf, Tipo Portas:De Giro, Quantidade Pra…",
+     "qtd": 26.0,
+     "valor": 29224.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Armário Copa/Cozinha Armário Copa/Cozinha, Material:Mdf, Tipo:De Parede, Revestimento:Laminado Melamínico, Cor:Branca, Quantidade Portas:3 U…",
+     "qtd": 24.0,
+     "valor": 18600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Balcão Balcão, Material:Madeira, Tipo Madeira:Compensado, Espessura Material:18 MM, Altura:1,00 M, Largura:1,25 M, Profundidade:0,45 M, Quan…",
+     "qtd": 9.0,
+     "valor": 7589.88,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Armário Copa/Cozinha Armário Copa/Cozinha, Material:Compensado, Tipo:Bancada Pia, Revestimento:Laminado Fenólico Melamínico, Acabamento Supe…",
+     "qtd": 7.0,
+     "valor": 6299.3,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "Banco Banco, Material:Madeira De Lei, Comprimento:1,50 M, Altura:0,70 M, Acabamento:Envernizado, Características Adicionais:Assento Madeira …",
+     "qtd": 46.0,
+     "valor": 33166.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 27",
+     "desc": "Quadro Flip Chart Quadro Flip Chart, Material Perfil:Madeira, Material Fundo:Madeira, Cor Fundo:Natural, Largura:90 CM, Altura:60 CM, Caract…",
+     "qtd": 6.0,
+     "valor": 1097.94,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "Gaveteiro Fixo Gaveteiro Fixo, Material:Madeira, Tipo Madeira:Mdf Mínimo 25 Mm, Tipo Revestimento:Laminado Melamínico, Quantidade Gavetas:4 …",
+     "qtd": 32.0,
+     "valor": 19200.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 34",
+     "desc": "Gaveteiro Móvel Gaveteiro Móvel, Material:Madeira Mdf, Tipo Revestimento:Laminado Melamínico, Quantidade Gavetas:3 UN, Altura:62 CM, Largura…",
+     "qtd": 21.0,
+     "valor": 12027.75,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 35",
+     "desc": "Gaveteiro Móvel Gaveteiro Móvel, Material:Madeira Mdf, Quantidade Gavetas:4 UN, Altura:655 MM, Largura:395 MM, Profundidade:495 MM, Cor:Cinz…",
+     "qtd": 100.0,
+     "valor": 52500.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 39",
+     "desc": "Mesa Reunião Oval - Semi Oval Mesa Reunião Oval - Semi Oval, Comprimento:200 CM, Largura:100 CM, Altura:75 CM, Quantidade Pés:2 UN, Material…",
+     "qtd": 25.0,
+     "valor": 32704.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 40",
+     "desc": "Mesa Reunião Redonda Mesa Reunião Redonda, Material:Madeira Mdf, Tipo Madeira:Mdf, Acabamento Superficial:Laminado Melamínico, Diâmetro:120 …",
+     "qtd": 50.0,
+     "valor": 32150.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 41",
+     "desc": "Mesa Reunião Retangular Mesa Reunião Retangular, Material:Aglomerado Madeira, Comprimento:300 CM, Largura:120 CM, Altura:74 CM, Material Fac…",
+     "qtd": 31.0,
+     "valor": 63925.72,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 44",
+     "desc": "Mesa Escolar Mesa Escolar, Material Estrutura:Tubo Aço Carbono, Material Tampo:Mdp, Revestimento Tampo:Laminado Melamínico Baixa Pressão, Di…",
+     "qtd": 23.0,
+     "valor": 21325.37,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 45",
+     "desc": "Mesa Escolar Mesa Escolar, Material Estrutura:Tubo Aço Com Costura Em Chapa 16, Revestimento Tampo:Laminado Melamínico Alta Pressão, Dimensõ…",
+     "qtd": 64.0,
+     "valor": 25663.36,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 46",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira Aglomerada/Mdf, Cor Tampo:Carvalho Avelã, Quantidade Gavetas:3 UN, Largura:1200 …",
+     "qtd": 43.0,
+     "valor": 30745.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 47",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Tubo Metálico, Material Tampo:Madeira Aglomerada, Revestimento Tampo:Laminado Melamínico…",
+     "qtd": 24.0,
+     "valor": 24487.2,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 48",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Aço, Material Tampo:Madeira, Cor Tampo:Ovo, Quantidade Gavetas:3 UN, Largura:0,79 M, Alt…",
+     "qtd": 24.0,
+     "valor": 28153.44,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 49",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:1300 MM, Profundidade:600 MM, …",
+     "qtd": 111.0,
+     "valor": 66203.73,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 50",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:900 MM, Profundidade:600 MM, A…",
+     "qtd": 86.0,
+     "valor": 44308.92,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 53",
+     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Quadro Aviso / Apoi…",
+     "qtd": 39.0,
+     "valor": 12636.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 54",
+     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico Brilhante, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Lançament…",
+     "qtd": 23.0,
+     "valor": 17011.95,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 56",
+     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico Brilhante, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Sala De A…",
+     "qtd": 18.0,
+     "valor": 3660.84,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 58",
+     "desc": "Quadro Avisos Quadro Avisos, Material:Madeira, Comprimento:2 M, Largura:1,20 M, Material Moldura:Alumínio, Características Adicionais:Portas…",
+     "qtd": 5.0,
+     "valor": 10337.45,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 59",
+     "desc": "Quadro Giz Quadro Giz, Material:Laminado Fenólico Melamínico, Comprimento:1,25 M, Largura:0,90 M, Cor:Preta conforme TR",
+     "qtd": 13.0,
+     "valor": 14093.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 65",
+     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:1300 MM, Profundidade:600 MM, …",
+     "qtd": 37.0,
+     "valor": 22067.91,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
+  },
+  {
    "id": "76002674000197-1-000125/2026",
    "orgao": "MUNICIPIO DE QUITANDINHA",
    "municipio": "Quitandinha",
@@ -3119,6 +3188,67 @@
    "lon": -49.3454
   },
   {
+   "id": "76020452000105-1-000307/2026",
+   "orgao": "MUNICIPIO DA LAPA",
+   "municipio": "Lapa",
+   "ibge": "4113205",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PCE 67/2026",
+   "objeto": "Contratação de empresa especializada para prestação de serviço de confecção e instalação de móveis planejados sob medida para atender às necessidades do Serviço de Acolhimento Institucional - Casa de Passagem da Secretaria Municipal de Assistência Social e Políticas Públicas para a mulher",
+   "valor": 46490.67,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 70970.67,
+   "encerramento": "2027-01-12T09:29:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76020452000105/2026/307",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "MOBILIÁRIO PLANEJADO PARA BRINQUEDOTECA. FORNECIMENTO E INSTALAÇÃO DE MOBILIÁRIO PLANEJADO PARA BRINQUEDOTECA EM MDF, CONFECCIONADO SOB MEDI…",
+     "qtd": 1.0,
+     "valor": 11025.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "ROUPEIRO COM PORTAS DE CORRER",
+     "qtd": 1.0,
+     "valor": 8436.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "ESTANTE PARA SALA",
+     "qtd": 1.0,
+     "valor": 10179.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO AÉREO E BALCÃO PLANEJADO PARA ÁREA DE SERVIÇO. FORNECIMENTO E INSTALAÇÃO DE ARMÁRIO AÉREO E BALCÃO PLANEJADO PARA ÁREA DE SERVIÇO EM…",
+     "qtd": 1.0,
+     "valor": 7600.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "BERÇO INFANTIL",
+     "qtd": 3.0,
+     "valor": 6900.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "CAMA DE SOLTEIRO",
+     "qtd": 1.0,
+     "valor": 2350.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.7671,
+   "lon": -49.7168
+  },
+  {
    "id": "76020452000105-1-000304/2026",
    "orgao": "MUNICIPIO DA LAPA",
    "municipio": "Lapa",
@@ -3185,6 +3315,74 @@
    ],
    "lat": -25.7671,
    "lon": -49.7168
+  },
+  {
+   "id": "76208867000107-1-000743/2026",
+   "orgao": "MUNICIPIO DE CASCAVEL",
+   "municipio": "Cascavel",
+   "ibge": "4104808",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "132/2026",
+   "objeto": "AQUISIÇÃO DE EQUIPAMENTOS ERGONOMICOS E MOBILIARIOS PARA ATENDER AS DEMANDAS DAS UNIDADES ADMINISTRATIVAS MUNICIPAIS",
+   "valor": 293858.81999999995,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 2932704.74,
+   "encerramento": "2027-01-15T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76208867000107/2026/743",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98749305001322026",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "Armário material: madeira mdf, tipo: modular, quantidade portas: 1, acabamento superficial: laminado melamínico, altura: 73, largura: 120, p…",
+     "qtd": 73.0,
+     "valor": 79150.98,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Escrivaninha material: madeira jequitibá, revestimento: laminado madeira nogueira, altura: 75, largura: 1,80, profundidade: 50, quantidade p…",
+     "qtd": 30.0,
+     "valor": 20455.2,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "Armário material: mdp, tipo: baixo, quantidade portas: 4, tipo portas: com fechadura, altura: 0,85, largura: 0,70, profundidade: 0,50, carac…",
+     "qtd": 28.0,
+     "valor": 53221.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "Mesa material: mdp, aplicação: mesa para computador",
+     "qtd": 10.0,
+     "valor": 6205.6,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Mesa Reunião Retangular material: madeira aglomerada mdp, comprimento: 2.800, largura: 1.200, altura: 74, cor: carvalho claro, revestimento:…",
+     "qtd": 30.0,
+     "valor": 40751.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "Mesa Reunião Redonda acabamento estrutura: pintura eletrostática epóxi, acabamento superficial: resina poliuretâmica texturizada, altura: 0,…",
+     "qtd": 64.0,
+     "valor": 68051.84,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "Armário material: madeira mdf, tipo: modular, quantidade portas: 1, acabamento superficial: laminado melamínico, altura: 73, largura: 120, p…",
+     "qtd": 24.0,
+     "valor": 26022.24,
+     "mdf": true
+    }
+   ],
+   "lat": -24.9573,
+   "lon": -53.459
   },
   {
    "id": "78279981000145-1-000147/2026",
