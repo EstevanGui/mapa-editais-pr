@@ -1,146 +1,7 @@
 {
- "gerado_em": "2026-12-11T00:33:43",
- "total": 47,
+ "gerado_em": "2026-12-12T00:30:30",
+ "total": 53,
  "editais": [
-  {
-   "id": "95640736000130-1-000089/2026",
-   "orgao": "MUNICIPIO DE ALTO PARAISO",
-   "municipio": "Alto Paraíso",
-   "ibge": "4128625",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "58 | Processo 93/2026",
-   "objeto": "AQUISICAO DE EQUIPAMENTOS MEDICO HOSPITALARES EQUIPAMENTOS DE INFORMATICA MOBILIARIOS E DEMAIS MATERIAIS PERMANENTES DESTINADOS AO FORTALECIMENTO E A ESTRUTURACAO DA REDE DE ATENCAO A SAUDE DO MUNICIPIO DE ALTO PARAISO PR PARA INSTALACAO E USO NOS ESTABELECIMENTOS MUNICIPAIS DE SAUDE VINCULADOS A",
-   "valor": 30186.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 274259.67,
-   "encerramento": "2026-12-11T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/95640736000130/2026/89",
-   "link_sistema": " ",
-   "itens": [
-    {
-     "unidade": "Item 24",
-     "desc": "ARMARIO ESCRITORIO MATERIAL AGLOMERADO MDF QUANTIDADE PORTAS 2 UN MATERIAL PORTA MADEIRA MDF QUANTIDADE PRATELEIRAS 5 UN MATERIAL PRATELEIRA…",
-     "qtd": 6.0,
-     "valor": 4447.98,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "MESA REUNIAO RETANGULAR MATERIAL MADEIRA AGLOMERADA MDP COMPRIMENTO 2 70 M LARGURA 1.200 MM ALTURA 740 MM COR CARVALHO MALVA REVESTIMENTO LA…",
-     "qtd": 3.0,
-     "valor": 4345.47,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 31",
-     "desc": "MESA ESCRITORIO MATERIAL ESTRUTURA MDF QUANTIDADE GAVETAS 1 UN LARGURA 1 50 M ALTURA 0 80 M COR ESTRUTURA MARFIM COMPRIMENTO 1 50 M ACABAMEN…",
-     "qtd": 15.0,
-     "valor": 21392.55,
-     "mdf": true
-    }
-   ],
-   "lat": -26.1146,
-   "lon": -52.7469
-  },
-  {
-   "id": "30372673000133-1-000031/2026",
-   "orgao": "AUTARQUIA MUNICIPAL DE SAUDE DE PAICANDU",
-   "municipio": "Paiçandu",
-   "ibge": "4117503",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "16/2026",
-   "objeto": "1.1 Pregão Eletrônico, na modalidade Registro de Preços aquisição de equipamentos e materiais permanentes destinados ao fortalecimento da Atenção Primária em Saúde, à ampliação da informatização das unidades de saúde e à ampliação da capacidade de atendimento da rede municipal de saúde de Paiçandu/P…",
-   "valor": 45584.8,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 1382964.69,
-   "encerramento": "2026-12-11T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/30372673000133/2026/31",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]cfmquPOVoYD6C0aMY_NgO0Z4O14/wpDOtyRscn1ALZwGg2//ZeloSAc7PCZAh9xKIUGFpEdFr2CVOVOoK5gYBcSCC65lJx3zc85sO6SnRBQ=",
-   "itens": [
-    {
-     "unidade": "Item 27",
-     "desc": "MESA ESCRITÓRIO COM GAVETAS (1,20 M LARG.X 0,70 CM). COM TAMPO CONFECCIONADO EM MADEIRA AGLOMERADA DE ALTA RESISTÊNCIA E 25 MM DE ESPESSURA,…",
-     "qtd": 40.0,
-     "valor": 33694.8,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 28",
-     "desc": "MESA REUNIÃO RETANGULAR - FABRICADA EM MDP DE 15MM NA COR CINZA, COM ACABAMENTO DE BORDA EM PVC, MEDIDA MÍNIMA DO TAMPO 2,00X0,90M, COM ESPE…",
-     "qtd": 10.0,
-     "valor": 11890.0,
-     "mdf": true
-    }
-   ],
-   "lat": -23.4555,
-   "lon": -52.046
-  },
-  {
-   "id": "77001311000108-1-000698/2026",
-   "orgao": "MUNICIPIO DE CASTRO",
-   "municipio": "Castro",
-   "ibge": "4104907",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "181/2026",
-   "objeto": "AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS À EXECUÇÃO DAS AÇÕES DOS SERVIÇOS DA POLÍTICA DE ASSISTÊNCIA SOCIAL - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL.",
-   "valor": 2095.84,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 42465.15,
-   "encerramento": "2026-12-11T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/698",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]LSlrbTEAT9RTSYxJGoijWAe1gHvay0Cr9936eWFSFyTNb/1kMlFVMqVr4nUWWL7DtUeVEvyEv3y006SYHKBpDfWmQlcUFdiO1dx3MoiI1pA=",
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "ESTANTE PARA PARTITURA MUSICAL, PORTÁTIL E REGULÁVEL, CONFECCIONADA EM MATERIAL RESISTENTE, COM SUPORTE PARA ACOMODAÇÃO DE PARTITURAS, ALTUR…",
-     "qtd": 5.0,
-     "valor": 699.5,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "MESA PARA JOGOS DE DAMAS, DOMINÓ E XADREZ - MESA PARA JOGOS RECREATIVOS, COM DIMENSÕES APROXIMADAS DE 1,20 M DE COMPRIMENTO, 0,60 M DE LARGU…",
-     "qtd": 2.0,
-     "valor": 1396.34,
-     "mdf": true
-    }
-   ],
-   "lat": -24.7891,
-   "lon": -50.0108
-  },
-  {
-   "id": "77001311000108-1-000699/2026",
-   "orgao": "MUNICIPIO DE CASTRO",
-   "municipio": "Castro",
-   "ibge": "4104907",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 181/2026",
-   "objeto": "AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS À EXECUÇÃO DAS AÇÕES DOS SERVIÇOS DA POLÍTICA DE ASSISTÊNCIA SOCIAL - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL.",
-   "valor": 2095.84,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 42465.15,
-   "encerramento": "2026-12-11T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77001311000108/2026/699",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "ESTANTE PARA PARTITURA MUSICAL, PORTÁTIL E REGULÁVEL, CONFECCIONADA EM MATERIAL RESISTENTE, COM SUPORTE PARA ACOMODAÇÃO DE PARTITURAS, ALTUR…",
-     "qtd": 5.0,
-     "valor": 699.5,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "MESA PARA JOGOS DE DAMAS, DOMINÓ E XADREZ - MESA PARA JOGOS RECREATIVOS, COM DIMENSÕES APROXIMADAS DE 1,20 M DE COMPRIMENTO, 0,60 M DE LARGU…",
-     "qtd": 2.0,
-     "valor": 1396.34,
-     "mdf": true
-    }
-   ],
-   "lat": -24.7891,
-   "lon": -50.0108
-  },
   {
    "id": "76175926000180-1-000113/2026",
    "orgao": "MUNICIPIO DE CANDIDO DE ABREU",
@@ -2888,6 +2749,74 @@
    "lon": -49.2646
   },
   {
+   "id": "75924290000169-1-000043/2026",
+   "orgao": "MUNICIPIO DE PEROLA D'OESTE",
+   "municipio": "Pérola d'Oeste",
+   "ibge": "4119004",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PR14/2026",
+   "objeto": "Registro de preços para futura e eventual aquisição, parcelada e conforme a demanda, dos bens duráveis discriminados no Anexo I da Lei Municipal nº 1.620/2026 — balanças, equipamentos e utensílios industriais para açougue, cozinha e panificação, mobiliário em aço inox, equipamentos de informática e …",
+   "valor": 613108.7899999999,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 5421363.96,
+   "encerramento": "2026-12-23T08:30:01",
+   "link_pncp": "https://pncp.gov.br/app/editais/75924290000169/2026/43",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 45",
+     "desc": "ARMARIO PARA ESCRITORIO ALTO",
+     "qtd": 3.0,
+     "valor": 2967.69,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 69",
+     "desc": "RACK 2100X1000X700 + 5X700MM INICIAL - BARRACÃO NOVO ALTURA: 2,10 MT COMPRIMENTO:1,00 MT BASE: 0,70 MT SUPERIORES: 05X700MM COR DA GÔNDOLA:B…",
+     "qtd": 3.0,
+     "valor": 6690.09,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 70",
+     "desc": "RACK 2100X1000X700 + 5X700MM CONTINUA - BARRACÃO NOVO ALTURA: 2,10 MT COMPRIMENTO:1,00 MT BASE: 0,70 MT SUPERIORES: 05X700MM COR DA GÔNDOLA:…",
+     "qtd": 73.0,
+     "valor": 145967.15,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 73",
+     "desc": "RACK 1900X1150X700 + 5X700MM INICIAL ALTURA: 1,90 MT COMPRIMENTO:1,15 MT BASE:0,40 MT SUPERIORES: 05X700MM COR DA GÔNDOLA:BRANCA COR DO PORT…",
+     "qtd": 166.0,
+     "valor": 385954.98,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 77",
+     "desc": "RACK 1900X1150X700 + 5X700MM INICIAL - LATERAL MATERIAIS DE CONSTRUÇÃO ALTURA: 1,90 MT COMPRIMENTO:1,15 MT BASE: 0,70 MT SUPERIORES: 05X700M…",
+     "qtd": 24.0,
+     "valor": 59361.12,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 90",
+     "desc": "Balcão Para Balança Açougue",
+     "qtd": 1.0,
+     "valor": 5796.99,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 93",
+     "desc": "Balcão para pesagem panificadora em MDF",
+     "qtd": 1.0,
+     "valor": 6370.77,
+     "mdf": true
+    }
+   ],
+   "lat": -25.8278,
+   "lon": -53.7433
+  },
+  {
    "id": "76002674000197-1-000125/2026",
    "orgao": "MUNICIPIO DE QUITANDINHA",
    "municipio": "Quitandinha",
@@ -2970,6 +2899,114 @@
    "lon": -49.4973
   },
   {
+   "id": "76206481000158-1-000181/2026",
+   "orgao": "MUNICIPIO DE MEDIANEIRA",
+   "municipio": "Medianeira",
+   "ibge": "4115804",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "54/2026",
+   "objeto": "Aquisição de equipamentos de informática, eletrodomésticos, mobiliário em geral e demais bens permanentes, destinados à estruturação do Centro Dia do Idoso, do Centro de Referência Especializado de Assistência Social – CREAS, do Centro de Referência de Assistência Social – CRAS e das entidades inscr…",
+   "valor": 43081.09,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 425839.81,
+   "encerramento": "2026-12-23T13:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76206481000158/2026/181",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 17",
+     "desc": "Armário Baixo duas portas: Armário Baixo duas portas com chave e 1 prateleira interna, regulável. Estrutura: Em MDP de 15mm, revestido em la…",
+     "qtd": 1.0,
+     "valor": 877.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "Cama de solteiro tubular: Cama de solteiro tubular em aço, com pintura em epóxi de alta resistência, com estrado composto de barri de MDF de…",
+     "qtd": 12.0,
+     "valor": 7306.08,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 36",
+     "desc": "MESA DE ESCRITÓRIO RETA COM GAVETEIRO: Mesa para uso administrativo, com tampo retangular confeccionado em MDP, com revestimento resistente …",
+     "qtd": 15.0,
+     "valor": 11697.45,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 37",
+     "desc": "MESA DE ESCRITÓRIO RETA COM GAVETEIRO: Mesa para uso administrativo, com tampo retangular confeccionado em MDP, com revestimento resistente …",
+     "qtd": 1.0,
+     "valor": 446.21,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 38",
+     "desc": "Mesa de escritório em L, com gaveteiro e chave: Mesa destinada ao uso administrativo, em formato de L, composta por tampos confeccionados em…",
+     "qtd": 5.0,
+     "valor": 5283.35,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 39",
+     "desc": "Mesa de reunião retangular para 06 pessoas: Mesa destinada ao uso administrativo e à realização de reuniões, com tampo retangular confeccion…",
+     "qtd": 2.0,
+     "valor": 2112.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 40",
+     "desc": "Mesa redonda para reunião: Mesa destinada ao uso administrativo e à realização de reuniões, com tampo circular confeccionado em MDP ou MDF, …",
+     "qtd": 2.0,
+     "valor": 1472.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 41",
+     "desc": "Móveis sob medida para cozinha, conforme projeto em anexo: Estrutura e frente de gaveta dos móveis em MDF 15mm Branco TX; Fundos em MDF Bran…",
+     "qtd": 1.0,
+     "valor": 13886.67,
+     "mdf": true
+    }
+   ],
+   "lat": -25.2977,
+   "lon": -54.0943
+  },
+  {
+   "id": "80542764000148-1-000061/2026",
+   "orgao": "MUNICIPIO DE PORECATU",
+   "municipio": "Porecatu",
+   "ibge": "4120002",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "19/2026",
+   "objeto": "Aquisição de equipamentos e materiais permanentes de saúde, destinados ao aparelhamento e fortalecimento das Unidades Básicas de Saúde (UBS) - Processo SESA nº 21.267.973-9.",
+   "valor": 11762.57,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 249939.46,
+   "encerramento": "2026-12-24T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/80542764000148/2026/61",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98777905000192026",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "Banco altura: 78, altura encosto: 34, características adicionais: para 3 lugares, comprimento: 150, cor: castanho, espessura: 3, espessura a…",
+     "qtd": 12.0,
+     "valor": 970.92,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "Mesa Reunião Oval - Semi Oval material: madeira, tipo madeira: aglomerado, acabamento superficial: revestimento com madeira laminada, tipo r…",
+     "qtd": 5.0,
+     "valor": 10791.65,
+     "mdf": true
+    }
+   ],
+   "lat": -22.7537,
+   "lon": -51.3795
+  },
+  {
    "id": "75658377000131-1-000163/2026",
    "orgao": "MUNICIPIO DE ARAPOTI",
    "municipio": "Arapoti",
@@ -3008,6 +3045,184 @@
    ],
    "lat": -24.1548,
    "lon": -49.8285
+  },
+  {
+   "id": "77008068000141-1-000138/2026",
+   "orgao": "MUNICIPIO DE IBAITI",
+   "municipio": "Ibaiti",
+   "ibge": "4109708",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "52/2026",
+   "objeto": "Registro de Preços para futura e eventual aquisição de móveis e mobiliários, destinados ao atendimento das necessidades das diversas Secretarias Municipais da Prefeitura Municipal de Ibaiti - PR e da Fundação Hospitalar de Saúde Municipal de Ibaiti.",
+   "valor": 900779.4,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 4170240.54,
+   "encerramento": "2026-12-28T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/77008068000141/2026/138",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "ARMÁRIO ALTO PARA ESCRITÓRIO",
+     "qtd": 135.0,
+     "valor": 178209.45,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "ESTANTE",
+     "qtd": 188.0,
+     "valor": 115403.8,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "ARMÁRIO ALTO FECHADO EM MDF",
+     "qtd": 117.0,
+     "valor": 102375.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO BAIXO",
+     "qtd": 120.0,
+     "valor": 98236.8,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "ARMÁRIO SUSPENSO EM MDP",
+     "qtd": 100.0,
+     "valor": 67671.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "ÁRMARIO PEQUENO COM PORTAS DE VIDRO",
+     "qtd": 45.0,
+     "valor": 65198.25,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "ARMÁRIO ALTO PARA ESCRITÓRIO",
+     "qtd": 45.0,
+     "valor": 59403.15,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 22",
+     "desc": "ARMÁRIO BAIXO",
+     "qtd": 40.0,
+     "valor": 32745.6,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "ÁRMARIO PEQUENO COM PORTAS DE VIDRO",
+     "qtd": 15.0,
+     "valor": 21732.75,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 26",
+     "desc": "ARMÁRIO SUSPENSO EM MDP",
+     "qtd": 30.0,
+     "valor": 20301.3,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "ESTANTE",
+     "qtd": 62.0,
+     "valor": 38058.7,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 35",
+     "desc": "GAVETEIRO BAIXO C/ 03 GAVETAS",
+     "qtd": 160.0,
+     "valor": 68193.6,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 52",
+     "desc": "ARMÁRIO ALTO FECHADO EM MDF",
+     "qtd": 38.0,
+     "valor": 33250.0,
+     "mdf": true
+    }
+   ],
+   "lat": -23.8478,
+   "lon": -50.1932
+  },
+  {
+   "id": "01528063000188-1-000029/2026",
+   "orgao": "RONDON CAMARA MUNICIPAL",
+   "municipio": "Rondon",
+   "ibge": "4122602",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "5/2026",
+   "objeto": "Contratação de empresa especializada para a fabricação, fornecimento e instalação de móveis planejados, sob medida, destinados à Câmara Municipal de Rondon",
+   "valor": 68393.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 72949.33,
+   "encerramento": "2027-01-04T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/01528063000188/2026/29",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Mesa diretora plenário formato em U 598x60",
+     "qtd": 1.0,
+     "valor": 9990.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Mesa de vereadores 284x60",
+     "qtd": 2.0,
+     "valor": 8411.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Mesa de escritório formato em L",
+     "qtd": 1.0,
+     "valor": 4334.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Mesa Sala presidência 2 lugares 286x65",
+     "qtd": 1.0,
+     "valor": 5323.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Armário de canto Sala Presidência",
+     "qtd": 1.0,
+     "valor": 11001.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "Armário de materiais 262x74",
+     "qtd": 1.0,
+     "valor": 6022.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Armário para arquivo 232x45",
+     "qtd": 2.0,
+     "valor": 23311.0,
+     "mdf": true
+    }
+   ],
+   "lat": -23.412,
+   "lon": -52.7659
   },
   {
    "id": "76282672000107-1-000088/2026",
@@ -3188,6 +3403,142 @@
    "lon": -49.3454
   },
   {
+   "id": "95589271000130-1-000122/2026",
+   "orgao": "MUNICIPIO DE FLOR DA SERRA DO SUL",
+   "municipio": "Flor da Serra do Sul",
+   "ibge": "4107850",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "48/2026",
+   "objeto": "Registro de Preços para futura e eventual aquisição de mobiliário, equipamentos de informática e demais materiais permanentes, de forma parcelada, para atender às necessidades de todas as Secretarias Municipais de Flor da Serra do Sul – PR.",
+   "valor": 213691.69,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 914119.4,
+   "encerramento": "2027-01-07T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95589271000130/2026/122",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98547505000482026",
+   "itens": [
+    {
+     "unidade": "Item 4",
+     "desc": "Armário acabamento superficial: laquedo com vidro, altura: 81,5, cor: off-white, largura: 220, material: mdf, profundidade: 55, quantidade p…",
+     "qtd": 20.0,
+     "valor": 45553.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Armário altura: 147, cor: castanho, largura: 73, material: mdf, profundidade: 45, quantidade portas: 6, tipo: guarda-volume, tipo portas: co…",
+     "qtd": 7.0,
+     "valor": 4111.94,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Armário altura: 147, cor: castanho, largura: 73, material: mdf, profundidade: 45, quantidade portas: 6, tipo: guarda-volume, tipo portas: co…",
+     "qtd": 7.0,
+     "valor": 6785.38,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 60, material: mdf, profundidade: 52, quantidade portas: 1, quantid…",
+     "qtd": 17.0,
+     "valor": 8913.78,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 60, material: mdf, profundidade: 52, quantidade portas: 1, quantid…",
+     "qtd": 8.0,
+     "valor": 5520.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Mesa características adicionais: mesa retangular monobloco, com bordas arredondadas, comprimento: 1,80, cor: branca, espessura tampo: 15mm c…",
+     "qtd": 35.0,
+     "valor": 22225.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Mesa acabamento estrutura: pintura, altura: 755, características adicionais: com caixa de tomadas, comprimento: 2000, cor: freijó (madeirado…",
+     "qtd": 35.0,
+     "valor": 42719.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 32",
+     "desc": "Mesa Refeição altura: altura mínima de 1,19, características adicionais: 2 pés fixos, 2 c/rodízios de 2\", regulagem altura, comprimento tamp…",
+     "qtd": 10.0,
+     "valor": 25435.7,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 33",
+     "desc": "Mesa Refeição aplicação: rodízios 50mm, serve como mesa cabeceira, características adicionais: altura regulável, gaveta, porta, divisão inte…",
+     "qtd": 13.0,
+     "valor": 31496.27,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 34",
+     "desc": "Mesa Refeição aplicação: rodízios 50mm, serve como mesa cabeceira, características adicionais: altura regulável, gaveta, porta, divisão inte…",
+     "qtd": 13.0,
+     "valor": 15113.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 36",
+     "desc": "Mesa Escritório acabamento estrutura: pintura eletrostática a pó, altura: 740, características adicionais: com gaveteiro, comprimento: 1,60,…",
+     "qtd": 6.0,
+     "valor": 5817.3,
+     "mdf": true
+    }
+   ],
+   "lat": -26.2523,
+   "lon": -53.3092
+  },
+  {
+   "id": "76206499000150-1-000001/2027",
+   "orgao": "MUNICIPIO DE SAO MIGUEL DO IGUACU",
+   "municipio": "São Miguel do Iguaçu",
+   "ibge": "4125704",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "1/2027",
+   "objeto": "REGISTRO DE PREÇOS para futura e eventual aquisição de equipamentos, mobiliários, instrumentos e materiais médico-hospitalares para atender às necessidades do Departamento de Atenção Básica, Departamento de Vigilância Sanitária e do Hospital e Maternidade Municipal São Miguel Arcanjo – HMMSMA, Recur…",
+   "valor": 33097.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 224323.53,
+   "encerramento": "2027-01-08T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76206499000150/2027/1",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98788905000012027",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Armário Estante material: madeira aglomerada, revestimento: laminado fenólico melamínico, largura: 0,95, profundidade: 0,45, altura: 1,60, c…",
+     "qtd": 13.0,
+     "valor": 15679.82,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Balcão material: madeira, tipo madeira: mdf, espessura material: 18, altura: 0,95, largura: 1,61, profundidade: 0,55, quantidade prateleiras…",
+     "qtd": 10.0,
+     "valor": 7605.7,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "Mesa Reunião Retangular material: madeira mdf, comprimento: 2, largura: 1,00, altura: 0,75, revestimento: laminado melamínico baixa pressão,…",
+     "qtd": 7.0,
+     "valor": 9811.48,
+     "mdf": true
+    }
+   ],
+   "lat": -25.3492,
+   "lon": -54.2405
+  },
+  {
    "id": "76020452000105-1-000307/2026",
    "orgao": "MUNICIPIO DA LAPA",
    "municipio": "Lapa",
@@ -3317,6 +3668,72 @@
    "lon": -49.7168
   },
   {
+   "id": "76022490000199-1-000196/2026",
+   "orgao": "MUNICIPIO DE MORRETES",
+   "municipio": "Morretes",
+   "ibge": "4116208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "56/2026",
+   "objeto": "AQUISIÇÃO DE MÓVEIS, EQUIPAMENTOS MÉDICOS-ASSISTENCIAIS E EQUIPAMENTOS DESTINADOS À ESTRUTURAÇÃO E MELHORIA DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE SAÚDE",
+   "valor": 20020.5,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 229508.25,
+   "encerramento": "2027-01-15T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76022490000199/2026/196",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 6",
+     "desc": "MESA GINECOLÓGICA FIXA COM GABINETE INTEGRADO, DESTINADA À REALIZAÇÃO DE EXAMES CLÍNICOS GINECOLÓGICOS EM UNIDADES DE SAÚDE, CONSULTÓRIOS E …",
+     "qtd": 5.0,
+     "valor": 10472.85,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "GAVETEIRO AUXILIAR DE PISO, COMPOSTO POR 5 (CINCO) GAVETAS, DESTINADO À ORGANIZAÇÃO DE MATERIAIS, DOCUMENTOS E INSUMOS EM AMBIENTES ADMINIST…",
+     "qtd": 5.0,
+     "valor": 9547.65,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4744,
+   "lon": -48.8345
+  },
+  {
+   "id": "76022490000199-1-000198/2026",
+   "orgao": "MUNICIPIO DE MORRETES",
+   "municipio": "Morretes",
+   "ibge": "4116208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "56/2026",
+   "objeto": "AQUISIÇÃO DE MÓVEIS, EQUIPAMENTOS MÉDICOS-ASSISTENCIAIS E EQUIPAMENTOS DESTINADOS À ESTRUTURAÇÃO E MELHORIA DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE SAÚDE.",
+   "valor": 20020.5,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 229508.25,
+   "encerramento": "2027-01-15T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76022490000199/2026/198",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]p50qaWbXf7DUnV5DA9QRjZm54tgHub7Ef32v3wqhjjmcuHeVoYwHCMnBz7qi1A9ul4A1Okv4rUioo0bbuvVf_GwW6WU1vtxZE2JLfXxCa5o=",
+   "itens": [
+    {
+     "unidade": "Item 6",
+     "desc": "MESA GINECOLÓGICA FIXA COM GABINETE INTEGRADO, DESTINADA À REALIZAÇÃO DE EXAMES CLÍNICOS GINECOLÓGICOS EM UNIDADES DE SAÚDE, CONSULTÓRIOS E …",
+     "qtd": 5.0,
+     "valor": 10472.85,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "GAVETEIRO AUXILIAR DE PISO, COMPOSTO POR 5 (CINCO) GAVETAS, DESTINADO À ORGANIZAÇÃO DE MATERIAIS, DOCUMENTOS E INSUMOS EM AMBIENTES ADMINIST…",
+     "qtd": 5.0,
+     "valor": 9547.65,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4744,
+   "lon": -48.8345
+  },
+  {
    "id": "76208867000107-1-000743/2026",
    "orgao": "MUNICIPIO DE CASCAVEL",
    "municipio": "Cascavel",
@@ -3376,6 +3793,74 @@
     {
      "unidade": "Item 20",
      "desc": "Armário material: madeira mdf, tipo: modular, quantidade portas: 1, acabamento superficial: laminado melamínico, altura: 73, largura: 120, p…",
+     "qtd": 24.0,
+     "valor": 26022.24,
+     "mdf": true
+    }
+   ],
+   "lat": -24.9573,
+   "lon": -53.459
+  },
+  {
+   "id": "76208867000107-1-000747/2026",
+   "orgao": "MUNICIPIO DE CASCAVEL",
+   "municipio": "Cascavel",
+   "ibge": "4104808",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PCE 190/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS ERGONOMICOS E MOBILIARIOS PARA ATENDER AS DEMANDAS DAS UNIDADES ADMINISTRATIVAS MUNICIPAIS.",
+   "valor": 293858.81999999995,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 2932704.74,
+   "encerramento": "2027-01-15T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76208867000107/2026/747",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 10",
+     "desc": "ESCRIVANINHA CONFECCIONADA EM MDF DE 18MM, MEDINDO 0,75M DE ALTURA X 1,20M DE COMPRIMENTO E 0,60M DE PROFUNDIDADE, COM REFORÇO 0,40M ALT. NO…",
+     "qtd": 30.0,
+     "valor": 20455.2,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "ARMÁRIO BAIXO COM TRÊS PORTAS DE ABRIR DESCRIÇÃO: MEDINDO 1350 MM (LARGURA) X 450 MM (PROFUNDIDADE) X 750 MM (ALTURA); CONFECCIONADO EM MDP …",
+     "qtd": 73.0,
+     "valor": 79150.98,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "ARMÁRIO BAIXO COM QUATRO PORTAS DE ABRIR. DESCRIÇÃO: MEDINDO 1600 MM (LARGURA) X 450 MM (PROFUNDIDADE) X 750 MM (ALTURA); CONFECCIONADO EM M…",
+     "qtd": 28.0,
+     "valor": 53221.56,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "MESA PARA COMPUTADOR (TERAPIA ABA) ESPECIFICAÇÃO: MESA PARA COMPUTADOR CONFECCIONADA EM MDF DE 18MM, DIMENSÕES: ALTURA DE 75CM X COMPRIMENTO…",
+     "qtd": 10.0,
+     "valor": 6205.6,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "MESA PARA REUNIÃO AMBIENTES DE SAÚDE: ESPECIFICAÇÃO: MESA DE REUNIÃO RETANGULAR MEDIDAS: 2,20 X 1,40 X 0,77 CM. PÉS PAINEL COM SAPATAS NIVEL…",
+     "qtd": 30.0,
+     "valor": 40751.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "MESA REDONDA: ESPECIFICAÇÃO: MESA REDONDA PARA REUNIÕES EM BP 18MM, COM 1,20 DE DIÂMETRO, COM PÉS DUPLOS E SAIA, COM ACABAMENTO DAS BORDAS E…",
+     "qtd": 64.0,
+     "valor": 68051.84,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "ARMÁRIO BAIXO COM TRÊS PORTAS DE ABRIR DESCRIÇÃO: MEDINDO 1350 MM (LARGURA) X 450 MM (PROFUNDIDADE) X 750 MM (ALTURA); CONFECCIONADO EM MDP …",
      "qtd": 24.0,
      "valor": 26022.24,
      "mdf": true
