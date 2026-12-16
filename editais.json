@@ -1,572 +1,7 @@
 {
- "gerado_em": "2026-12-16T01:53:24",
- "total": 49,
+ "gerado_em": "2026-12-16T16:58:18",
+ "total": 42,
  "editais": [
-  {
-   "id": "75132860000188-1-000109/2026",
-   "orgao": "MUNICIPIO DE ALVORADA DO SUL",
-   "municipio": "Alvorada do Sul",
-   "ibge": "4100806",
-   "modalidade": "Dispensa",
-   "numero": "0000019/2026",
-   "objeto": "Aquisição de mobiliário para atendimento das necessidades da unidade de acolhimento",
-   "valor": 18711.68,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 51809.82,
-   "encerramento": "2026-12-16T07:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75132860000188/2026/109",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]N4KZLmz0hYRrBxkR49sL/rEFyISZxMZLcaGlzZBpwMPK6zD9ww4xoUr_qxO/UW8wR8I1F1EKEa53IvbVLQoaS7a0iwvw8CInE/wzf__tfnY=",
-   "itens": [
-    {
-     "unidade": "Item 2",
-     "desc": "ARMARIO, Móvel multiuso: Móvel destinado à organização e ao armazenamento de roupas, objetos pessoais e utensílios diversos.",
-     "qtd": 11.0,
-     "valor": 7259.67,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "CAMA DE SOLTEIRO EM MADEIRA, CAMA DE SOLTEIRO EM MADEIRA Pés: MDF 30 mm;- Travessas: MDF 18 mm;- Barras: MDF 22 mm 100% MDF Tamanho Compatív…",
-     "qtd": 10.0,
-     "valor": 6773.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "ROUPEIRO, , Guarda-roupa de solteiro: Guarda-roupa individual, com dimensões aproximadas de 191 cm de altura, 119 cm de largura e 46 cm de p…",
-     "qtd": 3.0,
-     "valor": 4679.01,
-     "mdf": false
-    }
-   ],
-   "lat": -22.7813,
-   "lon": -51.2297
-  },
-  {
-   "id": "76238435000130-1-000150/2026",
-   "orgao": "MUNICIPIO DE SAO JOAO DO CAIUA",
-   "municipio": "São João do Caiuá",
-   "ibge": "4124905",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "63/2026",
-   "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE (MOBILIÁRIO ESCOLAR), DESTINADOS A SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E ESPORTE DESTE MUNICÍPIO, CONFORME TERMO DE REFERÊNCIA",
-   "valor": 161152.16,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 244110.24,
-   "encerramento": "2026-12-16T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76238435000130/2026/150",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "ARMÁRIO ALTO FECHADO 02 PORTAS COLORIDAS PARA SALAS DE AULAS, DESCRIÇÃO MÍNIMAS: MEDIDAS 1.60X0,80X0,45 TAMPO DE 25 MM COM FITA 03 PRATELEIR…",
-     "qtd": 4.0,
-     "valor": 6825.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "MESA EM L TAMPO ÚNICO DESCRIÇÃO MÍNIMA: MEDIDAS 1.50X1.50X0,70X0,74 TAMPO CONFECCIONADO EM MDP COM ESPESSURA DE 25MM, REVESTIDA NAS DUAS FAC…",
-     "qtd": 4.0,
-     "valor": 6098.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 7",
-     "desc": "MESA RETA DECRIÇÃO MÍNIMA: MEDIDAS 1.20X0,60X0,75 COM DUAS GAVETAS COM CHAVETAMPO CONFECCIONADO EM MDP COM ESPESSURA DE 25MM, REVESTIDA NAS …",
-     "qtd": 4.0,
-     "valor": 3871.56,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "NICHO ORGANIZADOR LUDICO DECRIÇÃO MÍNIMA: MEDIDAS 1.50X0,70X0,50 FABRICADO EM CHAPA DE MADEIRA MDP 15MM ACABAMENTO NAS BORDAS EM FITA PVC CO…",
-     "qtd": 20.0,
-     "valor": 71265.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "ESTANTE PARA LIVROS LUDICO DECRIÇÃO MÍNIMA: MEDIDAS 1.55X1.50X050-FABRICADO EM CHAPA DE MADEIRA MDF 15MM ACABAMENTO NAS BORDAS EM FITA PVC C…",
-     "qtd": 30.0,
-     "valor": 73092.6,
-     "mdf": true
-    }
-   ],
-   "lat": -22.8535,
-   "lon": -52.3411
-  },
-  {
-   "id": "75424507000171-1-000050/2026",
-   "orgao": "MUNICIPIO DE URAI",
-   "municipio": "Uraí",
-   "ibge": "4128401",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "0000039/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE MATERIAL PERMANENTE PARA A ESTRUTURAÇÃO DO CENTRO DE SAÚDE.",
-   "valor": 1792.33,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 266874.31,
-   "encerramento": "2026-12-16T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75424507000171/2026/50",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]kxBMTSGr48a8ztdCICncEJYJviw6Nqw_ZT_0j38fyaoAkjHs4O7cTXYUE0HJgQ_tjUImS4Y3NQqsEEGtjTY9Zy0kidrC6ey_zhkIW1K/FGU=",
-   "itens": [
-    {
-     "unidade": "Item 29",
-     "desc": "MESA PARA REFEITÓRIO MESA PARA REFEITÓRIO. Composto por mesa retangular e 04 assentos fixos. Tampo em MDF e estrutura em aço. Cor: branco ou…",
-     "qtd": 1.0,
-     "valor": 1792.33,
-     "mdf": true
-    }
-   ],
-   "lat": -23.2,
-   "lon": -50.7939
-  },
-  {
-   "id": "95640124000148-1-000090/2026",
-   "orgao": "MUNICIPIO DE FAROL",
-   "municipio": "Farol",
-   "ibge": "4107553",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "71/2026",
-   "objeto": "FORNECIMENTO DE MÓVEIS DESTINADO AO NOVO CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL - CRAS NO MUNICÍPIO DE FAROL/PR",
-   "valor": 76575.27,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 198110.89,
-   "encerramento": "2026-12-16T08:55:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/95640124000148/2026/90",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]yzF1UCBqqNr5MT7qIHknjZ9Wa1ZxvEtanHvo9xskgnFgfuynq4YQkf7fvUlmUD2b/cCga4D46sxgK/7rl8Sdk90TE6GisTtBnQqik5jdJ/4=",
-   "itens": [
-    {
-     "unidade": "Item 3",
-     "desc": "ARMÁRIO AÉREO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
-     "qtd": 1.0,
-     "valor": 2559.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "ARMÁRIO ARQUIVO 4 PASTAS 465X450X1270MM | conforme tr",
-     "qtd": 2.0,
-     "valor": 3111.32,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "ARMÁRIO ARQUIVO 4 PASTAS COM NICHO | conforme tr",
-     "qtd": 4.0,
-     "valor": 9408.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "ARMÁRIO BAIXO | Confeccionados em chapa de MDP (Médium Density Particleboard), conforme tr",
-     "qtd": 1.0,
-     "valor": 7158.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 7",
-     "desc": "ARMÁRIO BAIXO 2 PORTAS 800X455X740MM | conforme tr",
-     "qtd": 4.0,
-     "valor": 5117.32,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 8",
-     "desc": "ARMÁRIO BAIXO CREDENZA 1200X455X740MM | conforme tr",
-     "qtd": 2.0,
-     "valor": 3648.66,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "ARMÁRIO BAIXO EM ''L'' 4450X500X740 - ESPECIAL | conforme tr",
-     "qtd": 1.0,
-     "valor": 10621.33,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "ARMÁRIO CREDENZA 1200X450X735MM | conforme tr",
-     "qtd": 1.0,
-     "valor": 1396.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "ARMÁRIO EXTRA ALTO 3 PORTAS ESPECIAL | conforme tr",
-     "qtd": 1.0,
-     "valor": 8280.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "ARMÁRIO MICRO C/ GAVETEIRO | conforme tr",
-     "qtd": 1.0,
-     "valor": 4062.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "BALCÃO ATENDIMENTO INDIVIDUAL | conforme tr",
-     "qtd": 1.0,
-     "valor": 9152.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "BANCADA PARA BANHEIRO ESPECIAL | conforme tr",
-     "qtd": 2.0,
-     "valor": 6567.32,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 37",
-     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1637X1015X15 | conforme tr",
-     "qtd": 2.0,
-     "valor": 1176.66,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 38",
-     "desc": "PAINEL MDP 15 MM PARA REVESTIMENTO DE PAREDE 1650X1015X15 | conforme tr",
-     "qtd": 1.0,
-     "valor": 593.33,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 39",
-     "desc": "PAINEL MDP 25 MM PARA BANCADA 1700X500X1000MM | conforme tr",
-     "qtd": 1.0,
-     "valor": 475.33,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 40",
-     "desc": "PRATELEIRA C/ SUPORTE INVISÍVEL 2700X300X25MM | conforme tr",
-     "qtd": 1.0,
-     "valor": 1000.33,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 41",
-     "desc": "PRATELEIRAS SUPERIORES 2550X350X25 - ESPECIAL | conforme tr",
-     "qtd": 1.0,
-     "valor": 2248.67,
-     "mdf": false
-    }
-   ],
-   "lat": -24.0958,
-   "lon": -52.6217
-  },
-  {
-   "id": "75771311000153-1-000107/2026",
-   "orgao": "MUNICIPIO DE SAO PEDRO DO IVAI",
-   "municipio": "São Pedro do Ivaí",
-   "ibge": "4125803",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "50/2026",
-   "objeto": "Aquisição de mobiliário e equipamentos lúdicos visando atender o Centro Municipal de Educação Infantil – CMEI Criança Esperança, vinculado ao Termo de Compromisso PAR nº 202600199 – Nº Processo 23400001315202523 firmado com o Fundo Nacional de Desenvolvimento da Educação – FNDE, visando equipar a un…",
-   "valor": 40981.46000000001,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 260780.21,
-   "encerramento": "2026-12-16T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75771311000153/2026/107",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 9",
-     "desc": "MESA PARA REFEIÇÃO - M8-NOVO (PROINFÂNCIA) — · Mesa de reunião com tampo redondo em MDF revestido de laminado melamínico, montada sobre colu…",
-     "qtd": 1.0,
-     "valor": 334.33,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "BERÇO COM COLCHÃO - BÇ1 + CO1-NOVO(PROINFÂNCIA) — · Berço infantil em MDF com grades na cor branca, não dobrável, com rodízios. DIMENSÕES E …",
-     "qtd": 20.0,
-     "valor": 12633.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 17",
-     "desc": "QUADRO BRANCO TIPO LOUSA MAGNÉTICO - QB2-NOVO (PROINFÂNCIA) — · Quadro com superfície em laminado branco brilhante especial para escrita e f…",
-     "qtd": 4.0,
-     "valor": 3866.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "QUADRO BRANCO TIPO LOUSA MAGNÉTICO - QB1-NOVO (PROINFÂNCIA) — · Quadro com superfície em laminado branco brilhante especial para escrita e f…",
-     "qtd": 4.0,
-     "valor": 3597.32,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 19",
-     "desc": "QUADRO MURAL EM FELTRO - QM-NOVO(PROINFÂNCIA) — · Quadro em metal com feltro para fixação de recados, trabalhos e outros. DIMENSÕES E TOLERÂ…",
-     "qtd": 2.0,
-     "valor": 452.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 21",
-     "desc": "ESTANTE BAIXA COM 2 PRATELEIRAS - ESB-NOVO(PROINFÂNCIA) — · Estante baixa com duas prateleiras em MDP ou MDF, revestido com laminado melamín…",
-     "qtd": 16.0,
-     "valor": 9813.28,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 22",
-     "desc": "ARMÁRIO BAIXO - 2 PORTAS - AMB-NOVO(PROINFÂNCIA) — · Armário baixo com duas portas, dotado de duas prateleiras em MDP ou MDF, revestido com …",
-     "qtd": 16.0,
-     "valor": 6346.72,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 31",
-     "desc": "QUADRO DE AVISOS EM METAL - QC-NOVO(PROINFÂNCIA) — · Quadro em metal para fixação de avisos. DIMENSÕES E TOLERÂNCIAS · Largura: 1500 mm +/- …",
-     "qtd": 2.0,
-     "valor": 1202.74,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 36",
-     "desc": "MESA DE REUNIÃO - M7-NOVO (PROINFÂNCIA) — · Mesa de reunião com tampo retangular ou oval em MDF revestido de laminado melamínico, montada so…",
-     "qtd": 1.0,
-     "valor": 623.33,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 38",
-     "desc": "MESA TRABALHO - M6-NOVO (PROINFÂNCIA) — · Mesa de trabalho com tampo retangular em MDF revestido de laminado melamínico, montada sobre supor…",
-     "qtd": 6.0,
-     "valor": 2110.98,
-     "mdf": true
-    }
-   ],
-   "lat": -23.8634,
-   "lon": -51.8568
-  },
-  {
-   "id": "03165607000110-1-000173/2026",
-   "orgao": "PRPREV - Serviço Social Autônomo PARANAPREVIDENCIA",
-   "municipio": "Curitiba",
-   "ibge": "4106902",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "1853/2026",
-   "objeto": "Contratação de empresa especializada para fornecimento, fabricação, transporte, montagem e instalação de mobiliário planejado sob medida para os ambientes internos da PARANAPREVIDÊNCIA.",
-   "valor": 210095.96999999997,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 210095.97,
-   "encerramento": "2026-12-16T10:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/03165607000110/2026/173",
-   "link_sistema": "www.transparencia.pr.gov.br/pte/compras/licitacoes/pesquisar-param?numprocesso=1853&ano=2026&codmodalidade=68",
-   "itens": [
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7102.120168-Móvel planejado, TIPO: Móvel para café, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCI…",
-     "qtd": 5.0,
-     "valor": 16782.35,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7102.120169-Móvel planejado, TIPO: Cantina, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA, ESPEC…",
-     "qtd": 1.0,
-     "valor": 40926.25,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7102.120172-Móvel planejado, TIPO: Copa principal, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA…",
-     "qtd": 1.0,
-     "valor": 52133.86,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7102.120176-Móvel planejado, TIPO: Copa da Presidência, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVID…",
-     "qtd": 1.0,
-     "valor": 6475.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7102.120177-Móvel planejado, TIPO: Nicho para frigobar, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVID…",
-     "qtd": 5.0,
-     "valor": 8105.05,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7104.120174-Móvel planejado, TIPO: Móvel lixeira, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA,…",
-     "qtd": 4.0,
-     "valor": 21656.56,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7104.120175-Móvel planejado, TIPO: Móvel lixeira, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA,…",
-     "qtd": 2.0,
-     "valor": 15353.86,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 1",
-     "desc": "(L1) 7101.120173-Móvel planejado, TIPO: Painel para televisão, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREV…",
-     "qtd": 1.0,
-     "valor": 7301.19,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 2",
-     "desc": "(L2) 7105.120167-Móvel planejado, TIPO: Biblioteca, de acordo com layout, projeto e designer fornecido, USO: Exclusivo PARANAPREVIDÊNCIA, ES…",
-     "qtd": 1.0,
-     "valor": 26731.67,
-     "mdf": true
-    },
-    {
-     "unidade": "Lote 3",
-     "desc": "(L3) 7104.120171-Móvel planejado, TIPO: Conjunto de prateleiras para depósito, de acordo com layout, projeto e designer fornecido, USO: Excl…",
-     "qtd": 1.0,
-     "valor": 14629.5,
-     "mdf": true
-    }
-   ],
-   "lat": -25.4195,
-   "lon": -49.2646
-  },
-  {
-   "id": "03165607000110-1-000178/2026",
-   "orgao": "PRPREV - Serviço Social Autônomo PARANAPREVIDENCIA",
-   "municipio": "Curitiba",
-   "ibge": "4106902",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "21/2026/2026",
-   "objeto": "Contratação de empresa especializada para fornecimento, fabricação, transporte, montagem e instalação de mobiliário planejado sob medida para os ambientes internos da PARANAPREVIDÊNCIA.",
-   "valor": 210095.96999999997,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 210095.97,
-   "encerramento": "2026-12-16T10:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/03165607000110/2026/178",
-   "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105121",
-   "itens": [
-    {
-     "unidade": "Item 10001",
-     "desc": "Móvel para café em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 800 mm (largura), 740 mm (al…",
-     "qtd": 5.0,
-     "valor": 16782.35,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10002",
-     "desc": "Cantina em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP",
-     "qtd": 1.0,
-     "valor": 40926.25,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10003",
-     "desc": "Copa principal em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, com profundidade aproximada de 600 mm e extensão linear ap…",
-     "qtd": 1.0,
-     "valor": 52133.86,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10004",
-     "desc": "Painel para televisão em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 2.600 mm de largura e …",
-     "qtd": 1.0,
-     "valor": 7301.19,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10005",
-     "desc": "Móvel lixeira em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 1.200 mm de largura, 740 mm de…",
-     "qtd": 4.0,
-     "valor": 21656.56,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10006",
-     "desc": "Móvel lixeira em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 2.000 mm de largura, 740 mm de…",
-     "qtd": 2.0,
-     "valor": 15353.86,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10007",
-     "desc": "Copa da Presidência em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, composta por bancada destinada à instalação de pia, e…",
-     "qtd": 1.0,
-     "valor": 6475.68,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10009",
-     "desc": "Nicho para frigobar em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP, com dimensões aproximadas de 665 mm de largura, 915 m…",
-     "qtd": 5.0,
-     "valor": 8105.05,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 20001",
-     "desc": "Biblioteca em mobiliário planejado sob medida, confeccionada em MDF e/ou MDP, com dimensões aproximadas de 2.500 mm (largura), 1.800 mm (alt…",
-     "qtd": 1.0,
-     "valor": 26731.67,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 30001",
-     "desc": "Conjunto de prateleiras para depósito em mobiliário planejado sob medida, confeccionado em MDF e/ou MDP",
-     "qtd": 1.0,
-     "valor": 14629.5,
-     "mdf": true
-    }
-   ],
-   "lat": -25.4195,
-   "lon": -49.2646
-  },
-  {
-   "id": "76178011000128-1-000129/2026",
-   "orgao": "MUNICIPIO DE PINHAO",
-   "municipio": "Pinhão",
-   "ibge": "4119301",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "60/2026",
-   "objeto": "AQUISIÇÃO DE JOGOS, BRINQUEDOS, MATERIAIS PEDAGÓGICOS INCLUSIVOS E MOBILIÁRIOS, EM ATENDIMENTO À DELIBERAÇÃO N.º 014/2025 – CEDCA/PR, ART. 2º, EIXO 4 – DIREITO À EDUCAÇÃO, À CULTURA, AO ESPORTE E AO LAZER, EM OBSERVÂNCIA ÀS POLÍTICAS DE DIREITOS DAS CRIANÇAS E ADOLESCENTES NO BRASIL, FUNDAMENTADAS N…",
-   "valor": 129290.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 164870.94,
-   "encerramento": "2026-12-16T13:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76178011000128/2026/129",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 32",
-     "desc": "Armário multiuso em MDF de 15 mm, revestimento melamínico, nove portas e dois baús com rodízios. Dimensões aproximadas: 185 × 120 × 45 cm (A…",
-     "qtd": 14.0,
-     "valor": 61992.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 33",
-     "desc": "Estante em MDF de 15 mm, revestimento melamínico, três prateleiras e nove baús plásticos coloridos de aproximadamente 17 litros cada. Dimens…",
-     "qtd": 14.0,
-     "valor": 33786.62,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 34",
-     "desc": "Estante organizadora em MDF de 15 mm, revestimento melamínico, oito nichos e oito caixas plásticas de aproximadamente 19,8 litros cada, com …",
-     "qtd": 14.0,
-     "valor": 33511.38,
-     "mdf": true
-    }
-   ],
-   "lat": -25.6944,
-   "lon": -51.6536
-  },
   {
    "id": "75101873000190-1-000673/2026",
    "orgao": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
@@ -3808,6 +3243,67 @@
    ],
    "lat": -24.3245,
    "lon": -50.6176
+  },
+  {
+   "id": "95719472000105-1-000234/2026",
+   "orgao": "MUNICIPIO DE PATO BRAGADO",
+   "municipio": "Pato Bragado",
+   "ibge": "4118451",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "PCE 93/2026",
+   "objeto": "Aquisição de mobiliário planejado sob medida, incluindo elaboração de projeto e design, fabricação, fornecimento e instalação, bem como aquisição e instalação de cortinas e equipamentos fixos complementares, destinados à estruturação dos ambientes internos da Capela Mortuária Municipal de Pato Braga…",
+   "valor": 10573.6,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 67202.39,
+   "encerramento": "2027-01-28T00:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/95719472000105/2026/234",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 2",
+     "desc": "BALCÃO DE RECEPÇÃO, MODELO EM \"L\" COM DUPLA ALTURA PARA ATENDIMENTO GERAL E ACESSIBILIDADE (CONFORME NBR 9050), INTEGRANDO-SE ÀS DIVISÓRIAS.…",
+     "qtd": 1.0,
+     "valor": 2346.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "COZINHA PLANEJADA (GABINETE, TAMPO, CUBA E AÉREAS), GABINETE INFERIOR EM MDF NAVAL (~2,00 M L X 0,60 M P X 0,85 M A), PUXADORES EM PERFIL DE…",
+     "qtd": 1.0,
+     "valor": 5262.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "CAMA DE SOLTEIRO EM MDF ULTRA (~0,90 M L X 1,90 M C X 0,40 M A). COLCHÕES (~0,88 M L X 1,88 M C X 0,14 M A) REVESTIDOS COM CAPA IMPERMEÁVEL …",
+     "qtd": 2.0,
+     "valor": 1232.66,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "MÓVEL DE SOLO EM MDF NAVAL (~1,40 M C X 0,65 M P X 0,90 M A) COM 2 PORTAS DE ABRIR, PUXADORES EM ALUMÍNIO ANODIZADO E RODAPÉ ELEVADO EM AÇO …",
+     "qtd": 1.0,
+     "valor": 732.94,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "MÓVEL SUSPENSO EM MDF NAVAL (~1,40 M C X 0,35 M P X 0,80 M A) COM 3 PORTAS EQUIPADAS COM FECHADURA COM CHAVE, PRATELEIRAS INTERNAS REFORÇADA…",
+     "qtd": 1.0,
+     "valor": 753.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "PAINEL EM MDF NAVAL (~0,80 M L X 1,20 M A) COM PELÍCULA MELAMÍNICA LAVÁVEL E PRESILHAS DE PRESSÃO EM AÇO INOX PARA ATÉ 6 CABOS DE RODOS E VA…",
+     "qtd": 1.0,
+     "valor": 246.0,
+     "mdf": true
+    }
+   ],
+   "lat": -24.6271,
+   "lon": -54.2265
   },
   {
    "id": "77721363000140-1-000276/2026",
