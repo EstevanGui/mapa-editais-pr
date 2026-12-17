@@ -1,230 +1,7 @@
 {
- "gerado_em": "2026-12-16T22:28:43",
- "total": 42,
+ "gerado_em": "2026-12-17T13:38:55",
+ "total": 40,
  "editais": [
-  {
-   "id": "75101873000190-1-000673/2026",
-   "orgao": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
-   "municipio": "Pato Branco",
-   "ibge": "4118501",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "17/2026",
-   "objeto": "Aquisição de moveis e equipamentos de lazer para o centro de convivência discente da UTFPR dos campi Dois Vizinhos, Campo Mourão e Cornélio Procóopio da UTFPR",
-   "valor": 16124.4,
-   "valor_tipo": "conferir",
-   "valor_total_licitacao": 133472.88,
-   "encerramento": "2026-12-17T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75101873000190/2026/673",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317705000172026",
-   "itens": [
-    {
-     "unidade": "Item 7",
-     "desc": "Mobiliário Piscina / Jardim material: alumínio, formato: retangular, características adicionais: assento e encosto em fita slim de corda, al…",
-     "qtd": 10.0,
-     "valor": 16124.4,
-     "mdf": false
-    }
-   ],
-   "lat": -26.2292,
-   "lon": -52.6706
-  },
-  {
-   "id": "76244961000103-1-000131/2026",
-   "orgao": "MUNICIPIO DE IBIPORA",
-   "municipio": "Ibiporã",
-   "ibge": "4109807",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "80/2026",
-   "objeto": "Aquisição de mobiliários para o Observatório e Planetário.",
-   "valor": 622508.4558000001,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 1697255.64,
-   "encerramento": "2026-12-17T08:40:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76244961000103/2026/131",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "DIVISÓRIA SIMPLES EM MDF - Divisória simples em MDF Preto TX, com 30mm de espessura e sapatas metálicas com regulagem de altura. Conforme pr…",
-     "qtd": 1.0,
-     "valor": 1180.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "MESA RECEPÇÃO -Mesa em MDF Preto TX internamente e externamente, com 45mm de espessura, divisões internas com 20mm de espessura, gavetas com…",
-     "qtd": 1.0,
-     "valor": 7016.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "BANCO 02 LUGARES -Banco 02 lugares em MDF Preto TX 25mm internamente reforçado com fundo recuado 0,20cm, almofadas de Courvin preto para ass…",
-     "qtd": 32.0,
-     "valor": 168672.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "BANCO 03 LUGARES - Banco 03 lugares em MDF Preto TX 25mm internamente reforçado com fundo recuado 0,20cm, almofadas de Courvin preto para as…",
-     "qtd": 11.0,
-     "valor": 87466.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "ARMÁRIO COMPLETO – ESQUERDA - Bancada e espelho de 10cm em Granito São Gabriel com armários e armários aéreos em MDF Preto TX externamente e…",
-     "qtd": 1.0,
-     "valor": 53959.6667,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "ARMÁRIO COMPLETO – DIREITA - Bancada e espelho de 10cm em Granito São Gabriel com armários e armários aéreos em MDF Preto TX externamente e …",
-     "qtd": 1.0,
-     "valor": 68464.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "MESA DE APOIO TIPO 01 - Mesa com tampo de MDF Preto TX 30mm com passa fio linear e estrutura em metalon 30x30mm com pintura eletrostática ep…",
-     "qtd": 1.0,
-     "valor": 1239.116,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "MESA COMPARTILHADA - Mesa em MDF Preto TX internamente e externamente, com 30mm de espessura, divisões internas com 20mm de espessura, tampo…",
-     "qtd": 8.0,
-     "valor": 73275.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "MESA DE APOIO 02 -Mesa com tampo de MDF Preto TX 30mm com passa fio linear e estrutura em metalon 30x30mm com pintura eletrostática epóxi na…",
-     "qtd": 3.0,
-     "valor": 2688.906,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "PAINÉIS COM LED (ESPELHADOS) - Painel em MDF Grafite com perfil de led de sobreposição instalados com afastamento de 0,05cm entre eles, com …",
-     "qtd": 2.0,
-     "valor": 120504.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 17",
-     "desc": "BANCADA SUSPENSA - Bancada suspensa em granito preto São Gabriel instalado em uma altura de 0,84cm do piso, com espelho de 10cm de altura e …",
-     "qtd": 1.0,
-     "valor": 32108.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 26",
-     "desc": "MESA COMPARTILHADA - Mesa de escritório plataforma para 6 pessoas com tampo de MDP em Nogal de 25mm, pés de metal com regulagem de altura, c…",
-     "qtd": 1.0,
-     "valor": 5934.7671,
-     "mdf": true
-    }
-   ],
-   "lat": -23.2659,
-   "lon": -51.0522
-  },
-  {
-   "id": "95590832000111-1-000157/2026",
-   "orgao": "MUNICIPIO DE PINHAL DO SAO BENTO",
-   "municipio": "Pinhal de São Bento",
-   "ibge": "4119251",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "35/2026",
-   "objeto": "Aquisição de móveis planejados",
-   "valor": 39500.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 39500.0,
-   "encerramento": "2026-12-17T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/95590832000111/2026/157",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98549505000352026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armário Escritório material: mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras: 3, materi…",
-     "qtd": 1.0,
-     "valor": 11900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Armário material: mdf, tipo: suspenso, quantidade portas: 2, acabamento superficial: laminado melamínico, altura: 65, largura: 90, profundid…",
-     "qtd": 1.0,
-     "valor": 5100.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Armário material: mdf, tipo: suspenso, quantidade portas: 2, acabamento superficial: laminado melamínico, altura: 65, largura: 90, profundid…",
-     "qtd": 1.0,
-     "valor": 4100.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "Armário material: mdp aglomerado, tipo: alto, quantidade portas: 2, tipo portas: com fechadura, altura: 1,60, largura: 800, profundidade: 50…",
-     "qtd": 1.0,
-     "valor": 9400.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "Armário Escritório material: aglomerado mdf, quantidade portas: 2, material porta: madeira mdf, tipo portas: de giro, quantidade prateleiras…",
-     "qtd": 1.0,
-     "valor": 9000.0,
-     "mdf": true
-    }
-   ],
-   "lat": -26.0324,
-   "lon": -53.482
-  },
-  {
-   "id": "76208842000103-1-000149/2026",
-   "orgao": "MUNICIPIO DE CATANDUVAS",
-   "municipio": "Catanduvas",
-   "ibge": "4105003",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "56 | Processo 114/2026",
-   "objeto": "AQUISICAO DE EQUIPAMENTOS PARA ATENDER AS DEMANDAS DOS SETORES DE CONFECCAO PRODUCAO DE EMBUTIDOS E FABRICACAO DE MOVEIS BEM COMO DA SECRETARIA MUNICIPAL DE ASSISTENCIA SOCIAL SECRETARIA MUNICIPAL DE SAUDE E DA SECRETARIA MUNICIPAL DE CULTURA E TURISMO CONFORME ESPECIFICACOES QUANTIDADES E COND",
-   "valor": 7184.32,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 696745.0,
-   "encerramento": "2026-12-17T09:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76208842000103/2026/149",
-   "link_sistema": " ",
-   "itens": [
-    {
-     "unidade": "Item 14",
-     "desc": "ARMARIO MULTIUSO 2 PORTAS COM CHAVE E 100 MDF contendo as seguintes especificacoes minimas Altura 188 cm Largura 93 cm Profundidade 47 cm Ca…",
-     "qtd": 1.0,
-     "valor": 778.34,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "ARMARIO AUXILIAR ODONTOLOGICO Armario auxiliar odontologico contendo as seguintes especificacoes minimas 02 nichos e 02 gavetas com corredic…",
-     "qtd": 5.0,
-     "valor": 5795.25,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 40",
-     "desc": "Mesa reta para escritorio contendo as seguintes especificacoes minimas especificacoes minimas Dimensoes 1 50m X 60cm. Em aco e MDF. Com 2 ga…",
-     "qtd": 1.0,
-     "valor": 610.73,
-     "mdf": true
-    }
-   ],
-   "lat": -25.2044,
-   "lon": -53.1548
-  },
   {
    "id": "01645691000143-1-000017/2026",
    "orgao": "CAMPO MAGRO CAMARA MUNICIPAL",
@@ -2747,6 +2524,72 @@
    ],
    "lat": -24.9573,
    "lon": -53.459
+  },
+  {
+   "id": "76022490000199-1-000201/2026",
+   "orgao": "MUNICIPIO DE MORRETES",
+   "municipio": "Morretes",
+   "ibge": "4116208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "57/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, FABRICAÇÃO SOB MEDIDA, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS EM MDF, BANCADAS EM GRANITO, CUBAS, TORNEIRAS E ESPELHOS.",
+   "valor": 204715.06,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 293096.33,
+   "encerramento": "2027-01-18T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76022490000199/2026/201",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "PRESTAÇÃO DE SERVIÇO DE EXECUÇÃO COMPLETA ABRANGENDO, MEDIÇÃO NO LOCAL, PROJETO, CONFECÇÃO, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS A FABR…",
+     "qtd": 220.0,
+     "valor": 105355.8,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "PRESTAÇÃO DE SERVIÇO DE EXECUÇÃO COMPLETA ABRANGENDO, MEDIÇÃO NO LOCAL, PROJETO, CONFECÇÃO, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS A FABR…",
+     "qtd": 182.0,
+     "valor": 99359.26,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4744,
+   "lon": -48.8345
+  },
+  {
+   "id": "76022490000199-1-000203/2026",
+   "orgao": "MUNICIPIO DE MORRETES",
+   "municipio": "Morretes",
+   "ibge": "4116208",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "57/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, FABRICAÇÃO SOB MEDIDA, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS EM MDF, BANCADAS EM GRANITO, CUBAS, TORNEIRAS E ESPELHOS.",
+   "valor": 204715.06,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 293096.33,
+   "encerramento": "2027-01-18T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76022490000199/2026/203",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]k4eHsXOAVAT08yDSMH3r_TOtd2eY39bUSQyltUYI1x7VDMa4mmLOIA6Kd8MIV1SSTg7aLBIKt/SZbDP2by1S6RHRvTqrMQDHAXc8MBAHHLc=",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "PRESTAÇÃO DE SERVIÇO DE EXECUÇÃO COMPLETA ABRANGENDO, MEDIÇÃO NO LOCAL, PROJETO, CONFECÇÃO, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS A FABR…",
+     "qtd": 220.0,
+     "valor": 105355.8,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "PRESTAÇÃO DE SERVIÇO DE EXECUÇÃO COMPLETA ABRANGENDO, MEDIÇÃO NO LOCAL, PROJETO, CONFECÇÃO, ENTREGA E INSTALAÇÃO DE MÓVEIS PLANEJADOS A FABR…",
+     "qtd": 182.0,
+     "valor": 99359.26,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4744,
+   "lon": -48.8345
   },
   {
    "id": "76958966000106-1-000489/2026",
