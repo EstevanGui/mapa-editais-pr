@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-18T17:37:38",
- "total": 34,
+ "gerado_em": "2026-12-18T22:22:05",
+ "total": 35,
  "editais": [
   {
    "id": "77003424000134-1-000408/2026",
@@ -1722,6 +1722,53 @@
    ],
    "lat": -25.3492,
    "lon": -54.2405
+  },
+  {
+   "id": "78200482000110-1-000335/2026",
+   "orgao": "MUNICIPIO DE SARANDI",
+   "municipio": "Sarandi",
+   "ibge": "4126256",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "66/2026",
+   "objeto": "Registro de Preços para futura e eventual aquisição de mobiliário urbano, com instalação inclusa, destinado às praças e demais espaços públicos do Município de Sarandi/PR",
+   "valor": 716178.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 2172384.88,
+   "encerramento": "2027-01-12T09:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/78200482000110/2026/335",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98846105000662026",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Banco material: madeira, comprimento: 1,40, largura: 58, altura: 75, acabamento: pintura eletroestática epóxi-pó, características adicionais…",
+     "qtd": 150.0,
+     "valor": 374080.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Banco material: madeira, comprimento: 1,40, largura: 58, altura: 75, acabamento: pintura eletroestática epóxi-pó, características adicionais…",
+     "qtd": 23.0,
+     "valor": 166676.4,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Banco material: madeira, comprimento: 1,40, largura: 58, altura: 75, acabamento: pintura eletroestática epóxi-pó, características adicionais…",
+     "qtd": 50.0,
+     "valor": 124693.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Banco material: madeira, comprimento: 1,40, largura: 58, altura: 75, acabamento: pintura eletroestática epóxi-pó, características adicionais…",
+     "qtd": 7.0,
+     "valor": 50727.6,
+     "mdf": true
+    }
+   ],
+   "lat": -23.4441,
+   "lon": -51.876
   },
   {
    "id": "76020452000105-1-000307/2026",
