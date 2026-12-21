@@ -1,503 +1,7 @@
 {
- "gerado_em": "2026-12-20T14:46:18",
- "total": 35,
+ "gerado_em": "2026-12-21T16:53:27",
+ "total": 33,
  "editais": [
-  {
-   "id": "77003424000134-1-000408/2026",
-   "orgao": "MUNICIPIO DE PRUDENTOPOLIS",
-   "municipio": "Prudentópolis",
-   "ibge": "4120606",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "0000178/2026",
-   "objeto": "Aquisição de equipamentos e materiais permanentes para qualificação dos espaços culturais, Programa Apoio aos Municípios Criativos do Paraná.",
-   "valor": 3006.42,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 245118.96,
-   "encerramento": "2026-12-21T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/77003424000134/2026/408",
-   "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eb3FodP3mO3U0OagaLuiWQH6pE50osmpL9hkRW6SErAhkYmfTCnDDls6JiHTrXf9PYLm/cJ4PDDXL8ky92PqVtoKBO5bTvAj5bD_qRSa1Ag=",
-   "itens": [
-    {
-     "unidade": "Item 22",
-     "desc": "MESA Mesa Baixa de Centro - Mesa em formato redondo, tampo confeccionado em MDP, com espessura mínima de 15mm e revestimento melamínico BP. …",
-     "qtd": 1.0,
-     "valor": 335.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 23",
-     "desc": "MESA Mesa lateral de Apoio - Mesa de apoio lateral de formato circular. Tampo redondo confeccionado em MDP, com espessura mínima de 15mm e r…",
-     "qtd": 2.0,
-     "valor": 199.32,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "MESA PARA ESCRITÓRIO Mesa para Escritório - Mesa tipo escrivaninha para escritório, confeccionada em MDF, com espessura mínima de 15 mm, aca…",
-     "qtd": 5.0,
-     "valor": 2472.1,
-     "mdf": true
-    }
-   ],
-   "lat": -25.2111,
-   "lon": -50.9754
-  },
-  {
-   "id": "75731018000162-1-000119/2026",
-   "orgao": "MUNICIPIO DE ATALAIA",
-   "municipio": "Atalaia",
-   "ibge": "4102208",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PE 70/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA FABRICAÇÃO E FORNECIMENTO DE MOBILIÁRIO PLANEJADO SOB MEDIDA E AQUISIÇÃO DE MOBILIÁRIO DE USO GERAL, ABRANGENDO MEDIÇÃO TÉCNICA PRÉVIA, MATERIAIS, FERRAGENS E ACESSÓRIOS, TRANSPORTE, MONTAGEM, INSTALAÇÃO, AJUSTES E GARANTIA, DESTINADOS ÀS UNIDADES PÚBL…",
-   "valor": 189005.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 242515.0,
-   "encerramento": "2026-12-21T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75731018000162/2026/119",
-   "link_sistema": "",
-   "itens": [
-    {
-     "unidade": "Item 2",
-     "desc": "MESA DE REUNIÃO MEDIDAS 2.20X1.20X0.80 (CXPXA) FABRICAR EM MDF 15MM CINZA CRISTAL TX ENGROSSADO TAMPO PARA 30MM, PÉ DE FERRO 30X0.50X0.90, P…",
-     "qtd": 1.0,
-     "valor": 2300.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "MESA L PARA RECEPÇÃO, EM MDF CINZA CRISTAL 15MM TODOS TAMPOS E PÉS PAINEL ENGROSSADOS 30MM, PAINÉIS FRONTAL ATÉ O CHÃO, MEDIDAS 1.50X1.60X0.…",
-     "qtd": 1.0,
-     "valor": 2550.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "MESA L EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, GAVETEIRO COM CHAVE, PAINEL FRONTAL ATÉ O CHÃO, PUXADOR COLEGATO EM ALUMÍNIO MEDIDAS 1.80X…",
-     "qtd": 1.0,
-     "valor": 2400.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "ARMÁRIO COM 3 PORTA DE GIRO EM MDF 15MM CINZA CRISTAL TX, INTERIOR BRANCO TX, MEDIDAS 1.70X2.65X0.50 TAMPONAMENTO 30MM, PUXADOR COLEGATO ALU…",
-     "qtd": 1.0,
-     "valor": 4790.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "MESA INFANTIL COM 4 CADEIRAS, COR CINZA CRISTAL TX, MEDIDAS 0.65X0.65X0.55 CONFORME PROJETO M31",
-     "qtd": 1.0,
-     "valor": 600.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 8",
-     "desc": "NICHO PARA MICRO-ONDAS TAMANHO GRANDE, EM MDF CINZA CRISTAL TX, ENGROSSADO 30MM, MEDIDAS 0.90X0.59X0.45 CONFORME PROJETO EN ANEXO, M33",
-     "qtd": 1.0,
-     "valor": 350.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 9",
-     "desc": "PAINEL PAREDE COPA 1 EM MDF CINZA CRISTAL TX, MEDIDAS 2.65X0.68X 0.30 (AXCXE), CONFORME PROJETO EM ANEXO M34",
-     "qtd": 1.0,
-     "valor": 1100.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "BALCÃO DE PIA MEDIDAS 1.57X0.90X0.55, EM MDF CINZA CRISTAL TX, PUXADOR COLEGATO EM ALUMÍNIO, CORREDIÇAS TELESCÓPICAS DE BOA QUALIDADE, GRANI…",
-     "qtd": 1.0,
-     "valor": 2900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "ARMÁRIO AÉREO, MEDIDAS 1.57X0.70X0.35, MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM COM PRATELEIRAS INTERNA NA COR BRANCO TX PUXADOR COLEGATO …",
-     "qtd": 1.0,
-     "valor": 1400.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "ARMÁRIO 2 PORTAS DE CORRER, EM MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM, PARTE INTERIOR EM MDF BRANCO TX, MEDIDAS 2.00X2.65X0.60 (CXAXP) P…",
-     "qtd": 1.0,
-     "valor": 5900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "ARMÁRIO 3 PORTAS DE GIRO, EM MDF CINZA CRISTAL TX, ENGROSSADO 30MM INTERIOR BRANCO TX, QUANTIDADES DE PRATELEIRAS CONFORME SOLICITAÇÃO DO CL…",
-     "qtd": 1.0,
-     "valor": 4880.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "PAINEL DE TV EM MDF CINZA CRISTAL TX, MEDIDAS 1.50X2.63X0.03, CONFORME PROJETO EM ANEXO M55",
-     "qtd": 1.0,
-     "valor": 2000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "ARMÁRIO AÉREO, EM MDF CINZA CRISTAL15MM ENGROSSADO 30MM, INTERNO MDF BRANCO TX 15MM MEDIDAS 1.35X0.90X0.35, PRATELEIRAS INTERNAS, PUXADOR CO…",
-     "qtd": 1.0,
-     "valor": 1200.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "BANCADA DE TRABALHO COM PAINEL DE PAREDE, EM MDF CINZA CRISTAL TX, 4 GAVETAS, MEDIDAS 2.60X0.60X075 A BANCADA, PAINEL ALTURA DE 0.70, PUXADO…",
-     "qtd": 1.0,
-     "valor": 4300.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "MESA COM BALCÃO EM L, MEDIDAS 1.70X1.50X0.60X0.80, EM MDF CINZA CRISTAL TX 15MM ENGROSSADO 30MM, GAVETAS E PORTAS COM FECHADURA, PUXADOR COL…",
-     "qtd": 1.0,
-     "valor": 2700.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 19",
-     "desc": "ARMÁRIO AÉREO 1.50X0.70X0.35, MDF CINZA CRISTA LTX 15MM, ENGROSSADO 30MM, PUXADOR COLEGATO ALUMÍNIO, CONFORME PROJETO EM ANEXO M44",
-     "qtd": 1.0,
-     "valor": 1100.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 20",
-     "desc": "MESA RETANGULAR EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 1.60X0.60X0.75 CONFORME PROJETO ANEXO M42",
-     "qtd": 1.0,
-     "valor": 850.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 21",
-     "desc": "BANCADA PARA AUTOCLAVE, EM MDF CINZA CRISTAL TX 25MM, MEDIDAS 1.60X00.60X0.80 COM PÉ DE FERRO 50X50X120MM PINTURA PRETO EPÓXI, MESA ROBUSTA …",
-     "qtd": 1.0,
-     "valor": 1600.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 22",
-     "desc": "ARMÁRIO AÉREO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 0.75X0.70X0.30, PRATELEIRA INTERNA BRANCO TX, PUXADOR COLEGATO ALUMÍNIO, CO…",
-     "qtd": 1.0,
-     "valor": 600.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 23",
-     "desc": "ARMÁRIO AÉREO EM MDF 15MM ENGROSSADO30MM MEDIDAS 1.20X0.70X0.35 PRATELEIRA INTERNA BRANCO TX, PUXADOR COLEGATO DE ALUMÍNIO, CONFORME PROJETO…",
-     "qtd": 1.0,
-     "valor": 980.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 24",
-     "desc": "ARMÁRIO 4 PORTAS DE CORRER EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM MEDIDAS 3.37X2.50X0.55 PUXADORES COLEGATO EM ALUMÍNIO INTERIOR BRANCO T…",
-     "qtd": 1.0,
-     "valor": 7900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "PAINEL RIPADO EM MDF CINZA CRISTAL, MEDIDAS 0.86X2.60X0.03 CONFORME PROJETO EM ANEXO M51",
-     "qtd": 1.0,
-     "valor": 1100.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 26",
-     "desc": "NICHO PARA GELADEIRA EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 0.90X0.75X1.90, CONFORME PROJETO ANEXO M52",
-     "qtd": 1.0,
-     "valor": 950.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 27",
-     "desc": "BANCADA PARA REFEIÇÃO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, PÉS INDUSTRIAL NO TUBO FERRO 30X0.50X0.90, MEDIDAS TAMPO 1.80X0.75X0.80, CO…",
-     "qtd": 1.0,
-     "valor": 1295.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 28",
-     "desc": "MESA DE REUNIÃO PÉ INDUSTRIAL EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, MEDIDAS 2.20X1.10X0.80 N BASE NO TUBO DE FERRO3 0X50X0.90, PINTURA …",
-     "qtd": 1.0,
-     "valor": 1800.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 30",
-     "desc": "PAINEL DECORATIVO EM MDF 15MM ENGROSSADO 30MM, COM NICHOS ALEATÓRIOS A DEFINIR PELO RESPONSÁVEL, MEDIDAS 2.30X1.20X0.03 CONFORME PROJETO ANE…",
-     "qtd": 1.0,
-     "valor": 1390.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 31",
-     "desc": "BALCÃO DE PIA GRANITO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, INTERNO BRANCO TX 15MM, PRATELEIRAS INTERNAS, PUXADORES COLEGATO ALUMÍNIO, …",
-     "qtd": 1.0,
-     "valor": 1300.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 32",
-     "desc": "BALCÃO COM GAVETAS, PORTAS DE GIRO PRATELEIRAS INTERNAS, EM MDF 15MM NA COR CINZA CRISTAL TX, PUXADORES COLEGATO EM ALUMÍNIO, MEDIDAS 4.00X0…",
-     "qtd": 1.0,
-     "valor": 5390.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 33",
-     "desc": "BANCADA EM MDF CINZA CRISTAL TX 15MM, ENGROSSADO 30MM, MEDIDAS 2.20X0.75X0.50, SE NECESSÁRIO DIVIDIR A BANCA POR POSIÇÕES INDIVIDUAL, FURO P…",
-     "qtd": 1.0,
-     "valor": 3190.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 34",
-     "desc": "ARMÁRIO AÉREO EM MDF CINZA CRISTAL 15MM ENGROSSADO 30MM, INTERIOR EM MDF BRANCO TX, MEDIDAS 2.80X1.00X0.40, PUXADORES COLEGATO EM ALUMÍNIO, …",
-     "qtd": 1.0,
-     "valor": 3900.0,
-     "mdf": true
-    }
-   ],
-   "lat": -23.1517,
-   "lon": -52.0551
-  },
-  {
-   "id": "75368928000122-1-000341/2026",
-   "orgao": "MUNICIPIO DE MAMBORE",
-   "municipio": "Mamborê",
-   "ibge": "4114005",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "PCE 136/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FABRICAÇÃO, FORNECIMENTO, TRANSPORTE, MONTAGEM E INSTALAÇÃO DE MÓVEIS PLANEJADOS DESTINADOS À IMPLANTAÇÃO E ESTRUTURAÇÃO DO ESPAÇO MUNICIPAL DE INOVAÇÃO DO MUNICÍPIO DE MAMBORÊ/PR.",
-   "valor": 138350.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 163850.0,
-   "encerramento": "2026-12-21T08:25:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75368928000122/2026/341",
-   "link_sistema": null,
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "MESA CONTENDO 2 FUROS SERRA-COPO PARA PASSAGEM DE FIOS DE COMPUTADOR, 2 PÉS EM METALON COM PINTURA EM TINTA EPÓXI PRETO COM 4 SAPATAS NIVELA…",
-     "qtd": 4.0,
-     "valor": 6000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "MESAS CONTENDO UM ARMÁRIO NA LATERALCONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDÓSIA OU EM TONALIDADE SIMILAR, DE PADRÃO VISU…",
-     "qtd": 4.0,
-     "valor": 13000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "MESA RETA COM TAMPO CONTENDO 2 (DOIS) FUROS REALIZADOS COM SERRA-COPO, DESTINADOS à PASSAGEM DE FIOS E CABOS DE EQUIPAMENTOS DE INFORMáTICA.…",
-     "qtd": 1.0,
-     "valor": 2500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "MESA REDONDA COM Pé CENTRALIZADO EM FORMATO CILíNDRICO, CONFECCIONADA EM MDF REVESTIDO COM LAMINADO DECORATIVO, NA TONALIDADE PRATA ACINZENT…",
-     "qtd": 1.0,
-     "valor": 6000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 5",
-     "desc": "MESA COM ARMáRIO LATERAL CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALE…",
-     "qtd": 1.0,
-     "valor": 3500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 6",
-     "desc": "MESA ALTA COM ESTRUTURA COMPOSTA POR PéS EM METALON, COM PINTURA EM TINTA EPóXI NA COR PRETA. DEVERá POSSUIR RODíZIOS GIRATóRIOS COM FREIO E…",
-     "qtd": 1.0,
-     "valor": 1700.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 7",
-     "desc": "GAVETEIRO MóVEL CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALENTE, CONT…",
-     "qtd": 4.0,
-     "valor": 4500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 8",
-     "desc": "MESA DE APOIO MóVEL, COM ESTRUTURA DOTADA DE RODíZIOS GIRATóRIOS COM FREIO EMBUTIDO, DIâMETRO DE 50 MM, RODAS EM POLIURETANO (PU) MACIO, EST…",
-     "qtd": 3.0,
-     "valor": 4500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "ARMÁRIO EM FORMATO DE L, CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDÓSIA OU EM TONALIDADE SIMILAR, DE PADRÃO VISUAL EQUIVALE…",
-     "qtd": 1.0,
-     "valor": 5000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 11",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 16000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 12",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 4500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 13",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 7500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 7000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 15000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "PAINEL DE PAREDE CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVA…",
-     "qtd": 1.0,
-     "valor": 12000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 17",
-     "desc": "ARMáRIO CONFECCIONADO EM MDF NA COR BRANCA, CONTENDO 6 (SEIS) PORTAS DE GIRO, COM PUXADORES DO TIPO CAVA. O MóVEL DEVERá APRESENTAR ACABAMEN…",
-     "qtd": 1.0,
-     "valor": 2900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "GAVETEIRO MóVEL ALTO CONFECCIONADO EM MDF, COM ACABAMENTO NA TONALIDADE AZUL-ARDóSIA OU EM TONALIDADE SIMILAR, DE PADRãO VISUAL EQUIVALENTE,…",
-     "qtd": 1.0,
-     "valor": 1200.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 19",
-     "desc": "MESA PARA PODCAST, CONFECCIONADA EM MDF NA COR GRAFITE OU TONALIDADE SIMILAR, COM FORMATO BISOTADO EM UMA DAS CABECEIRAS E DOTADA DE 4 (QUAT…",
-     "qtd": 1.0,
-     "valor": 3000.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 21",
-     "desc": "PRATELEIRAS CONFECCIONADAS EM MDF, REVESTIDAS COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVALEN…",
-     "qtd": 2.0,
-     "valor": 1500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 22",
-     "desc": "ARMáRIO CONFECCIONADO EM MDF, REVESTIDO COM LAMINADO DECORATIVO NA TONALIDADE PRATA ACINZENTADA OU SIMILAR, DE PADRãO VISUAL EQUIVALENTE, CO…",
-     "qtd": 1.0,
-     "valor": 3900.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 23",
-     "desc": "MESA ALTA EM FORMATO DE L, COM ESTRUTURA COMPOSTA POR PéS EM METALON, COM PINTURA EM TINTA EPóXI NA COR PRETA, E TAMPO CONFECCIONADO EM MDF …",
-     "qtd": 1.0,
-     "valor": 4500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 24",
-     "desc": "ARMÁRIO AÉREO E ARMÁRIO BAIXO COM 4 E 2 PORTAS DE GIRO, RESPECTIVAMENTE, E ARMÁRIO ALTO PARA GUARDAR OBJETOS DE LIMPEZA, COMO RODO, VASSOURA…",
-     "qtd": 1.0,
-     "valor": 4350.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 25",
-     "desc": "MESA ALTA (ESTILO BISTRô) COM TAMPO RETO COM 4 INTERRUPTORES PRETOS PARA CARREGADOR DE NOTEBOOK E CELULAR, FEITO EM MDF DE TONALIDADE SóBRIA…",
-     "qtd": 1.0,
-     "valor": 1200.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 26",
-     "desc": "PAINÉIS EM MDF DE TEXTURA SYNCRO, ENFEITO DE LÂMINA NATURAL DE MADEIRA E TONS DE MEL E MARROM DOURADO COM TEXTURA SINCRONIZADAS COM OS VEIOS…",
-     "qtd": 8.0,
-     "valor": 4600.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 28",
-     "desc": "PAINEL EM FORMATO DE U, CONFECCIONADO EM MDF, COM ACABAMENTO DECORATIVO EM PADRÃO AMADEIRADO, EM TONALIDADES DE MEL E MARROM-DOURADO, COM TE…",
-     "qtd": 1.0,
-     "valor": 2500.0,
-     "mdf": true
-    }
-   ],
-   "lat": -24.317,
-   "lon": -52.5271
-  },
-  {
-   "id": "76974823000180-1-000109/2026",
-   "orgao": "MUNICIPIO DE SANTA ISABEL DO IVAI",
-   "municipio": "Santa Isabel do Ivaí",
-   "ibge": "4123709",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "69/2026",
-   "objeto": "Aquisição de equipamentos hospitalares, mobiliários e equipamentos de informática destinados à estruturação do Pronto Atendimento Municipal (PAM), referentes aos itens fracassados no Pregão Eletrônico nº 53/2025, bem como àqueles cuja contratação não foi concretizada em razão da rescisão contratual,…",
-   "valor": 6981.0,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 361385.94,
-   "encerramento": "2026-12-21T08:25:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/76974823000180/2026/109",
-   "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50319",
-   "itens": [
-    {
-     "unidade": "Item 2358717",
-     "desc": "CAMA COMUM (NÃO HOSPITALAR), BASE CAMA BOX, TAMANHO: SOLTEIRO, DIMENSÕES: 1,88M x 88CM x 38CM, ESTRUTURA EM MADEIRA 20MM, PÉS FIXOS MADEIRA …",
-     "qtd": 4.0,
-     "valor": 996.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2358729",
-     "desc": "MESA CABECEIRA COM REFEIÇÃO ACOPLADA, CONFECCIONADA EM MDF, CONTÉM: 1 GAVETA, 1 PORTA (COM PRATELEIRA INTERNA) E MESA DE REFEIÇÃO COM REGULA…",
-     "qtd": 10.0,
-     "valor": 5985.0,
-     "mdf": true
-    }
-   ],
-   "lat": -23.0025,
-   "lon": -53.1989
-  },
   {
    "id": "75963256000101-1-000253/2026",
    "orgao": "MUNICIPIO DE RIO AZUL",
@@ -1260,6 +764,46 @@
    "lon": -50.1932
   },
   {
+   "id": "75924290000169-1-000044/2026",
+   "orgao": "MUNICIPIO DE PEROLA D'OESTE",
+   "municipio": "Pérola d'Oeste",
+   "ibge": "4119004",
+   "modalidade": "Dispensa",
+   "numero": "6/2026",
+   "objeto": "Aquisição de eletrodomésticos e equipamentos de cozinha, mobiliário, caixas térmicas, conjuntos de mesa com cadeiras plásticas e equipamento de informática, destinados às atividades esportivas do Município de Pérola D’Oeste, Estado do Paraná, em atendimento às emendas individuais impositivas de auto…",
+   "valor": 3195.12,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 49943.76,
+   "encerramento": "2026-12-29T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/75924290000169/2026/44",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98775906000062026",
+   "itens": [
+    {
+     "unidade": "Item 14",
+     "desc": "Mesa Escritório material estrutura: mdf, material tampo: mdf, revestimento tampo: laminado melamínico, largura: 1500, altura: 750, comprimen…",
+     "qtd": 1.0,
+     "valor": 2306.12,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Guarda-Roupa material: madeira mdf, tipo madeira: aglomerado, acabamento superficial: laminado, quantidade gavetas: 8, quantidade portas: 6,…",
+     "qtd": 1.0,
+     "valor": 499.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "Armário material: madeira mdf, tipo: alto, quantidade portas: 2, acabamento superficial: laminado melamínico, cor: bege, altura: 160, largur…",
+     "qtd": 1.0,
+     "valor": 390.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.8278,
+   "lon": -53.7433
+  },
+  {
    "id": "01528063000188-1-000029/2026",
    "orgao": "RONDON CAMARA MUNICIPAL",
    "municipio": "Rondon",
@@ -1898,6 +1442,32 @@
    ],
    "lat": -25.7671,
    "lon": -49.7168
+  },
+  {
+   "id": "75771477000170-1-000527/2026",
+   "orgao": "MUNICIPIO DE LONDRINA",
+   "municipio": "Londrina",
+   "ibge": "4113700",
+   "modalidade": "Pregão - Presencial",
+   "numero": "96/2026",
+   "objeto": "Registro de Preços para eventual aquisição de mobiliário (mesas, cadeiras, relógios de parede e apoios ergonômicos). Processo SEI nº 19.008.171139/2026-32.",
+   "valor": 854.34,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 72201.88,
+   "encerramento": "2027-01-14T13:00:26",
+   "link_pncp": "https://pncp.gov.br/app/editais/75771477000170/2026/527",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "MESA PARA ESCRITÓRIO COM 03 GAVETAS, Configurações aproximadas: Confeccionado em MDP de espessura 25 mm, revestido na parte superior e infer…",
+     "qtd": 2.0,
+     "valor": 854.34,
+     "mdf": true
+    }
+   ],
+   "lat": -23.304,
+   "lon": -51.1691
   },
   {
    "id": "76022490000199-1-000196/2026",
