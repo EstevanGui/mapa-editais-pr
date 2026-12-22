@@ -1,360 +1,7 @@
 {
- "gerado_em": "2026-12-21T23:12:47",
+ "gerado_em": "2026-12-22T14:36:52",
  "total": 34,
  "editais": [
-  {
-   "id": "75963256000101-1-000253/2026",
-   "orgao": "MUNICIPIO DE RIO AZUL",
-   "municipio": "Rio Azul",
-   "ibge": "4122008",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "127/2026",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO EVENTUAL MÓVEIS E EQUIPAMENTOS PARA A SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL",
-   "valor": 147018.53999999998,
-   "valor_tipo": "misto",
-   "valor_total_licitacao": 1522231.3,
-   "encerramento": "2026-12-22T08:29:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75963256000101/2026/253",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]LYzdroq86pgJtmToOMb17LBSlljbpbA944PkNfQkMo8U4H_6BtBZuds1_jmX0fz1LOR5x2qS4IHSLrNqO4T1p0W_jhuo8PAoEWiVDxyEBKo=",
-   "itens": [
-    {
-     "unidade": "Item 32",
-     "desc": "Berço com colchão incluso, fabricado em MDF, branco, com grade fixa, sem tapas parafusos seguindo resolução do INMETRO, com dimensões aproxi…",
-     "qtd": 20.0,
-     "valor": 15950.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 43",
-     "desc": "Mesa para reuniões mesa de reunião oval c/ tampo em madeira aglomerada c/ 25 mm de espessura, revestida em laminado melamínico na cor branca…",
-     "qtd": 3.0,
-     "valor": 3571.35,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 46",
-     "desc": "Gaveteiro volante possui 4 gavetas, sendo a primeira com chave , confeccionado com mdf resistente de 18mm, cor a ser definida com a secretár…",
-     "qtd": 8.0,
-     "valor": 3671.28,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 54",
-     "desc": "Armário em madeira multi uso: Estrutura em MDP, Acabamento em Toque Nature, 2 portas de abrir, 5 prateleiras internas, sendo 2 removíveis e …",
-     "qtd": 10.0,
-     "valor": 3010.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 56",
-     "desc": "Mesa professor em MDF, com 3 gavetas sendo 1 com chave, com medidas de 75 cm x 150 cm x 60 cm",
-     "qtd": 50.0,
-     "valor": 37766.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 57",
-     "desc": "Armário guarda volume com chave em mdf: Produzido em Mdf com laminado BP, Possui 8 divisores com fechaduras individuais,Altura: 180 cm, Larg…",
-     "qtd": 5.0,
-     "valor": 3118.35,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 64",
-     "desc": "Cama Beliche Torneada Feito em madeira maciça. Com design clássico, apresenta acabamento torneado e pintura em verniz. Os pés são integrados…",
-     "qtd": 8.0,
-     "valor": 6294.4,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 66",
-     "desc": "Balcão horizontal 04 portas 03 gavetas, medidas: altura 86 cm x largura 201 cm x profundidade 53 cm, peso 61,8 kg. Características: acabamen…",
-     "qtd": 3.0,
-     "valor": 5187.24,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 67",
-     "desc": "CAMA BOX MATERIAL MADEIRA, TIPO SOLTEIRO, MODELO COM CABECEIRA, COMPRIMENTO 1,90, LARGURA 0,90, CARACTERÍSTICAS ADICIONAIS ALTURAS 0,30 M E …",
-     "qtd": 6.0,
-     "valor": 4993.14,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 68",
-     "desc": "MESA - Modelo de canto, tipo L, med. largura: 120x comprimento 140, material estrutura: metal, material tampo: madeira aglomerada MDP, reves…",
-     "qtd": 10.0,
-     "valor": 7833.3,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 70",
-     "desc": "Mesa de tênis de mesa PING PONG em MDF 18 mm. Características: medidas oficiais que atendem aos padrões da ITTF. - Tampo em MDF de 18mm de e…",
-     "qtd": 3.0,
-     "valor": 5214.54,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 71",
-     "desc": "Guarda roupas individual 82 cm de comprimento, 182 cm de altura e 47 cm de profundidade, 03 portas de abrir, 02 gavetas, 04 prateleiras, 01 …",
-     "qtd": 10.0,
-     "valor": 7171.0,
-     "mdf": false
-    },
-    {
-     "unidade": "Item 90",
-     "desc": "Mesa de pebolim Tamanho: 115cm de comprimento x 60cmde largura x 80cm de altura. Material dos jogadores: polipropileno; varões de alumínio. …",
-     "qtd": 20.0,
-     "valor": 22170.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 92",
-     "desc": "Balcão em mdf bege de espessura 2 cm tampo em mdf de espessura 2,5cm. Medidas: 75cm(L)x2,50m(C)x 85cm de altura. Com 02 portas de correr com…",
-     "qtd": 2.0,
-     "valor": 3730.8,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 110",
-     "desc": "Balcão Multiuso 67,9 cm 2 Portas 1 Gaveta Para Forno E Micro-ondas Branco. Produzido em MDP de 15mm com pintura UV, garante durabilidade, re…",
-     "qtd": 5.0,
-     "valor": 2157.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 111",
-     "desc": "Mesa em Madeira Maciça retangular 6 Lugares - 160 x 80cm Amêndoa. Produzida em madeira maciça, proveniente de reflorestamento, tem maior res…",
-     "qtd": 5.0,
-     "valor": 10871.25,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 131",
-     "desc": "Mesa para reunião/escritório tampo oval. Tampo: MDP 25 mm e revestimento melamínico. Material da estrutura: metal. Saia revestimento melamín…",
-     "qtd": 3.0,
-     "valor": 4307.49,
-     "mdf": true
-    }
-   ],
-   "lat": -25.7306,
-   "lon": -50.7985
-  },
-  {
-   "id": "75095679000149-1-000698/2026",
-   "orgao": "UNIVERSIDADE FEDERAL DO PARANA",
-   "municipio": "Curitiba",
-   "ibge": "4106902",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "659/2026",
-   "objeto": "Aquisição de itens de mobiliário em geral, para atender às necessidades de diversas unidades da Universidade Federal do Paraná.",
-   "valor": 742330.6799999999,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 2423136.54,
-   "encerramento": "2026-12-22T08:30:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/75095679000149/2026/698",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15307905006592026",
-   "itens": [
-    {
-     "unidade": "Item 1",
-     "desc": "Armário Escritório Armário Escritório, Material:Madeira Mdf, Quantidade Portas:2 UN, Material Porta:Madeira Mdf, Quantidade Prateleiras:4 UN…",
-     "qtd": 78.0,
-     "valor": 54599.22,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 2",
-     "desc": "Armário Estante Armário Estante, Material:Madeira Aglomerada, Revestimento:Laminado Fenólico Melamínico, Largura:0,95 M, Profundidade:0,45 M…",
-     "qtd": 29.0,
-     "valor": 21454.78,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 3",
-     "desc": "Armário Escritório Armário Escritório, Material:Mdf, Quantidade Portas:2 UN, Material Porta:Madeira Mdf, Tipo Portas:De Giro, Quantidade Pra…",
-     "qtd": 71.0,
-     "valor": 37097.5,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 4",
-     "desc": "Armário Escritório Armário Escritório, Material:Mdf, Quantidade Portas:4 UN, Material Porta:Madeira Mdf, Tipo Portas:De Giro, Quantidade Pra…",
-     "qtd": 26.0,
-     "valor": 29224.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 10",
-     "desc": "Armário Copa/Cozinha Armário Copa/Cozinha, Material:Mdf, Tipo:De Parede, Revestimento:Laminado Melamínico, Cor:Branca, Quantidade Portas:3 U…",
-     "qtd": 24.0,
-     "valor": 18600.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 14",
-     "desc": "Balcão Balcão, Material:Madeira, Tipo Madeira:Compensado, Espessura Material:18 MM, Altura:1,00 M, Largura:1,25 M, Profundidade:0,45 M, Quan…",
-     "qtd": 9.0,
-     "valor": 7589.88,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 15",
-     "desc": "Armário Copa/Cozinha Armário Copa/Cozinha, Material:Compensado, Tipo:Bancada Pia, Revestimento:Laminado Fenólico Melamínico, Acabamento Supe…",
-     "qtd": 7.0,
-     "valor": 6299.3,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 16",
-     "desc": "Banco Banco, Material:Madeira De Lei, Comprimento:1,50 M, Altura:0,70 M, Acabamento:Envernizado, Características Adicionais:Assento Madeira …",
-     "qtd": 46.0,
-     "valor": 33166.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 27",
-     "desc": "Quadro Flip Chart Quadro Flip Chart, Material Perfil:Madeira, Material Fundo:Madeira, Cor Fundo:Natural, Largura:90 CM, Altura:60 CM, Caract…",
-     "qtd": 6.0,
-     "valor": 1097.94,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 33",
-     "desc": "Gaveteiro Fixo Gaveteiro Fixo, Material:Madeira, Tipo Madeira:Mdf Mínimo 25 Mm, Tipo Revestimento:Laminado Melamínico, Quantidade Gavetas:4 …",
-     "qtd": 32.0,
-     "valor": 19200.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 34",
-     "desc": "Gaveteiro Móvel Gaveteiro Móvel, Material:Madeira Mdf, Tipo Revestimento:Laminado Melamínico, Quantidade Gavetas:3 UN, Altura:62 CM, Largura…",
-     "qtd": 21.0,
-     "valor": 12027.75,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 35",
-     "desc": "Gaveteiro Móvel Gaveteiro Móvel, Material:Madeira Mdf, Quantidade Gavetas:4 UN, Altura:655 MM, Largura:395 MM, Profundidade:495 MM, Cor:Cinz…",
-     "qtd": 100.0,
-     "valor": 52500.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 39",
-     "desc": "Mesa Reunião Oval - Semi Oval Mesa Reunião Oval - Semi Oval, Comprimento:200 CM, Largura:100 CM, Altura:75 CM, Quantidade Pés:2 UN, Material…",
-     "qtd": 25.0,
-     "valor": 32704.25,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 40",
-     "desc": "Mesa Reunião Redonda Mesa Reunião Redonda, Material:Madeira Mdf, Tipo Madeira:Mdf, Acabamento Superficial:Laminado Melamínico, Diâmetro:120 …",
-     "qtd": 50.0,
-     "valor": 32150.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 41",
-     "desc": "Mesa Reunião Retangular Mesa Reunião Retangular, Material:Aglomerado Madeira, Comprimento:300 CM, Largura:120 CM, Altura:74 CM, Material Fac…",
-     "qtd": 31.0,
-     "valor": 63925.72,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 44",
-     "desc": "Mesa Escolar Mesa Escolar, Material Estrutura:Tubo Aço Carbono, Material Tampo:Mdp, Revestimento Tampo:Laminado Melamínico Baixa Pressão, Di…",
-     "qtd": 23.0,
-     "valor": 21325.37,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 45",
-     "desc": "Mesa Escolar Mesa Escolar, Material Estrutura:Tubo Aço Com Costura Em Chapa 16, Revestimento Tampo:Laminado Melamínico Alta Pressão, Dimensõ…",
-     "qtd": 64.0,
-     "valor": 25663.36,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 46",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira Aglomerada/Mdf, Cor Tampo:Carvalho Avelã, Quantidade Gavetas:3 UN, Largura:1200 …",
-     "qtd": 43.0,
-     "valor": 30745.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 47",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Tubo Metálico, Material Tampo:Madeira Aglomerada, Revestimento Tampo:Laminado Melamínico…",
-     "qtd": 24.0,
-     "valor": 24487.2,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 48",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Aço, Material Tampo:Madeira, Cor Tampo:Ovo, Quantidade Gavetas:3 UN, Largura:0,79 M, Alt…",
-     "qtd": 24.0,
-     "valor": 28153.44,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 49",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:1300 MM, Profundidade:600 MM, …",
-     "qtd": 111.0,
-     "valor": 66203.73,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 50",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:900 MM, Profundidade:600 MM, A…",
-     "qtd": 86.0,
-     "valor": 44308.92,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 53",
-     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Quadro Aviso / Apoi…",
-     "qtd": 39.0,
-     "valor": 12636.0,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 54",
-     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico Brilhante, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Lançament…",
-     "qtd": 23.0,
-     "valor": 17011.95,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 56",
-     "desc": "Quadro Branco Quadro Branco, Material:Laminado Melamínico Brilhante, Acabamento Superficial Moldura:Alumínio Anodizado, Finalidade:Sala De A…",
-     "qtd": 18.0,
-     "valor": 3660.84,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 58",
-     "desc": "Quadro Avisos Quadro Avisos, Material:Madeira, Comprimento:2 M, Largura:1,20 M, Material Moldura:Alumínio, Características Adicionais:Portas…",
-     "qtd": 5.0,
-     "valor": 10337.45,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 59",
-     "desc": "Quadro Giz Quadro Giz, Material:Laminado Fenólico Melamínico, Comprimento:1,25 M, Largura:0,90 M, Cor:Preta conforme TR",
-     "qtd": 13.0,
-     "valor": 14093.17,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 65",
-     "desc": "Mesa Escritório Mesa Escritório, Material Estrutura:Madeira, Material Tampo:Tampo Em Madeira Mdp/Mdf, Largura:1300 MM, Profundidade:600 MM, …",
-     "qtd": 37.0,
-     "valor": 22067.91,
-     "mdf": true
-    }
-   ],
-   "lat": -25.4195,
-   "lon": -49.2646
-  },
   {
    "id": "75924290000169-1-000043/2026",
    "orgao": "MUNICIPIO DE PEROLA D'OESTE",
@@ -762,6 +409,53 @@
    ],
    "lat": -23.8478,
    "lon": -50.1932
+  },
+  {
+   "id": "75924290000169-1-000045/2026",
+   "orgao": "MUNICIPIO DE PEROLA D'OESTE",
+   "municipio": "Pérola d'Oeste",
+   "ibge": "4119004",
+   "modalidade": "Dispensa",
+   "numero": "DL25/2026",
+   "objeto": "Aquisição de eletrodomésticos e equipamentos de cozinha, mobiliário, caixas térmicas, conjuntos de mesa com cadeiras plásticas e equipamento de informática, destinados às atividades esportivas do Município de Pérola D’Oeste, Estado do Paraná, em atendimento às emendas individuais impositivas de auto…",
+   "valor": 3997.1,
+   "valor_tipo": "misto",
+   "valor_total_licitacao": 49943.76,
+   "encerramento": "2026-12-29T08:00:01",
+   "link_pncp": "https://pncp.gov.br/app/editais/75924290000169/2026/45",
+   "link_sistema": null,
+   "itens": [
+    {
+     "unidade": "Item 11",
+     "desc": "BALCAO",
+     "qtd": 1.0,
+     "valor": 750.0,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "PRATELEIRAS",
+     "qtd": 1.0,
+     "valor": 550.98,
+     "mdf": false
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Mesa de Mesário: MDF",
+     "qtd": 1.0,
+     "valor": 2306.12,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "Prateleira MDF para estufa",
+     "qtd": 1.0,
+     "valor": 390.0,
+     "mdf": true
+    }
+   ],
+   "lat": -25.8278,
+   "lon": -53.7433
   },
   {
    "id": "75924290000169-1-000044/2026",
@@ -1442,6 +1136,214 @@
    ],
    "lat": -25.7671,
    "lon": -49.7168
+  },
+  {
+   "id": "76995380000103-1-000003/2027",
+   "orgao": "MUNICIPIO DE SAO JORGE D'OESTE",
+   "municipio": "São Jorge d'Oeste",
+   "ibge": "4125209",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "3/2027",
+   "objeto": "REGISTRO DE PREÇOS, objetivando a futura e/ou eventual aquisição de equipamentos e materiais permanentes (médico-hospitalares, odontológicos, mobiliários, eletrônicos e de informática) destinados a equipar a Unidade Mista de Saúde em execução no Município de São Jorge D’Oeste/PR, em atendimento ao T…",
+   "valor": 106449.18,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 967805.56,
+   "encerramento": "2027-01-13T08:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76995380000103/2027/3",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92647805000032027",
+   "itens": [
+    {
+     "unidade": "Item 5",
+     "desc": "Armário altura: 740, aplicação: guardar roupas e objetos pessoais, cor: cinza, espessura: 18, largura: 810, material: madeira mdp e mdf, mat…",
+     "qtd": 2.0,
+     "valor": 6689.84,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Armário altura: 800, aplicação: guardar documentos, características adicionais: fechadura: 01 cilindrica com travamento por lingu, cor: cere…",
+     "qtd": 6.0,
+     "valor": 22554.78,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Armário altura: 800, aplicação: guardar documentos, características adicionais: fechadura: 01 cilindrica com travamento por lingu, cor: cere…",
+     "qtd": 1.0,
+     "valor": 3173.76,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "Armário altura: 800, aplicação: guardar documentos, características adicionais: fechadura: 01 cilindrica com travamento por lingu, cor: cere…",
+     "qtd": 1.0,
+     "valor": 1932.83,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Armário altura: 800, aplicação: guardar documentos, características adicionais: fechadura: 01 cilindrica com travamento por lingu, cor: cere…",
+     "qtd": 1.0,
+     "valor": 3497.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Armário altura: 2,10, largura: 0,74, material: madeira mdp e mdf, profundidade: 45 a 50, tipo: alto com duas portas",
+     "qtd": 1.0,
+     "valor": 3943.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "Armário acabamento superficial: laminado, altura: 2,20, características adicionais: conforme modelo, cor: maple, espessura: 15, largura: 0,6…",
+     "qtd": 1.0,
+     "valor": 3497.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 58, largura: 60, material: mdf, profundidade: 52, quantidade portas: 2, quantid…",
+     "qtd": 1.0,
+     "valor": 3766.93,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 58, largura: 60, material: mdf, profundidade: 52, quantidade portas: 2, quantid…",
+     "qtd": 1.0,
+     "valor": 3370.12,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 58, largura: 60, material: mdf, profundidade: 52, quantidade portas: 2, quantid…",
+     "qtd": 1.0,
+     "valor": 2890.42,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 58, largura: 60, material: mdf, profundidade: 52, quantidade portas: 2, quantid…",
+     "qtd": 1.0,
+     "valor": 3466.04,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 16",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 120, material: mdf, profundidade: 52, quantidade gavetas: 2, quant…",
+     "qtd": 1.0,
+     "valor": 4292.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 17",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 120, material: mdf, profundidade: 52, quantidade gavetas: 2, quant…",
+     "qtd": 1.0,
+     "valor": 3707.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 18",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 120, material: mdf, profundidade: 52, quantidade gavetas: 2, quant…",
+     "qtd": 1.0,
+     "valor": 2247.37,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 19",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 120, material: mdf, profundidade: 52, quantidade gavetas: 2, quant…",
+     "qtd": 1.0,
+     "valor": 1828.39,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 20",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 73, largura: 120, material: mdf, profundidade: 52, quantidade gavetas: 2, quant…",
+     "qtd": 1.0,
+     "valor": 2301.17,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 21",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 400, aplicação: cozinha, características adicionais: porta tipo báscula, cor: b…",
+     "qtd": 1.0,
+     "valor": 1682.5,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 24",
+     "desc": "Armário altura: 740, aplicação: guardar roupas e objetos pessoais, cor: cinza, espessura: 18, largura: 810, material: madeira mdp e mdf, mat…",
+     "qtd": 2.0,
+     "valor": 7705.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 25",
+     "desc": "Armário acabamento superficial: laminado melamínico, altura: 400, aplicação: cozinha, características adicionais: porta tipo báscula, cor: b…",
+     "qtd": 2.0,
+     "valor": 4309.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 50",
+     "desc": "Cama comprimento: 1,90, largura: 0,90, material: madeira, tipo: box/solteiro",
+     "qtd": 1.0,
+     "valor": 1236.25,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 104",
+     "desc": "Mesa Auxiliar acabamento estrutura: pintura eletrostática, altura: 755, comprimento tampo: 1400, cor: argila, cor estrutura: argila, diâmetr…",
+     "qtd": 5.0,
+     "valor": 2686.9,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 107",
+     "desc": "Mesa aplicação: mesa para computador, material: mdp",
+     "qtd": 8.0,
+     "valor": 4358.88,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 110",
+     "desc": "Mesa aplicação: mesa para computador, material: mdp",
+     "qtd": 8.0,
+     "valor": 3820.64,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 111",
+     "desc": "Mesa aplicação: escritòrio, componentes: elétrica com altura regulável, ergonômica,, material: mdp, tratamento superficial: pintura eletrost…",
+     "qtd": 2.0,
+     "valor": 2461.6,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 112",
+     "desc": "Mesa aplicação: escritòrio, componentes: elétrica com altura regulável, ergonômica,, material: mdp, tratamento superficial: pintura eletrost…",
+     "qtd": 1.0,
+     "valor": 2203.69,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 113",
+     "desc": "Mesa Refeição altura: cerca de 0,90 m mínima e 1,30 m máxima, aplicação: hospitalar, características adicionais: 2 pés fixos, 2 c/rodízios d…",
+     "qtd": 3.0,
+     "valor": 1454.76,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 114",
+     "desc": "Mesa Refeitório altura: 75, características adicionais: acompanha 8 cadeiras em policarbonato, estrutura e, comprimento: 240, largura: 80, m…",
+     "qtd": 1.0,
+     "valor": 1370.72,
+     "mdf": true
+    }
+   ],
+   "lat": -25.7085,
+   "lon": -52.9204
   },
   {
    "id": "76693910000169-1-000001/2027",
