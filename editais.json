@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-21T16:53:27",
- "total": 33,
+ "gerado_em": "2026-12-21T23:12:47",
+ "total": 34,
  "editais": [
   {
    "id": "75963256000101-1-000253/2026",
@@ -1442,6 +1442,130 @@
    ],
    "lat": -25.7671,
    "lon": -49.7168
+  },
+  {
+   "id": "76693910000169-1-000001/2027",
+   "orgao": "CONSELHO REGIONAL DE CORRETORES DE IMOVEIS - 6. REGIAO",
+   "municipio": "Curitiba",
+   "ibge": "4106902",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "1/2027",
+   "objeto": "Contratação de empresa para confecção, fornecimento e instalação de mobiliário sob medida, acessórios e acabamentos, e aquisição, com entrega e instalação quando prevista, de eletrodomésticos, equipamentos elétricos e eletrônicos, utensílios, elementos decorativos, poltronas, cadeiras, aparelhos de …",
+   "valor": 252025.05000000005,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 856652.47,
+   "encerramento": "2027-01-14T09:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76693910000169/2027/1",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92649905000012027",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 21216.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 4466.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 4466.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 4",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 5761.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 5",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 2.0,
+     "valor": 15740.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 8018.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 7",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 18217.11,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 8",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 43429.98,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 9",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 5189.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 10",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 42875.63,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 11",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 13354.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 12",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 14673.33,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 31356.67,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 2385.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 15",
+     "desc": "Móvel Multiuso Móvel Multiuso, Material:Mdf (15mm), Aplicação:Armazenamento Itens Diversos, Largura:1.260 MM, Profundidade:1.200 MM, Altura:…",
+     "qtd": 1.0,
+     "valor": 20874.33,
+     "mdf": true
+    }
+   ],
+   "lat": -25.4195,
+   "lon": -49.2646
   },
   {
    "id": "75771477000170-1-000527/2026",
