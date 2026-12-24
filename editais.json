@@ -1,40 +1,7 @@
 {
- "gerado_em": "2026-12-23T19:59:43",
+ "gerado_em": "2026-12-24T14:19:23",
  "total": 32,
  "editais": [
-  {
-   "id": "80542764000148-1-000061/2026",
-   "orgao": "MUNICIPIO DE PORECATU",
-   "municipio": "Porecatu",
-   "ibge": "4120002",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "19/2026",
-   "objeto": "Aquisição de equipamentos e materiais permanentes de saúde, destinados ao aparelhamento e fortalecimento das Unidades Básicas de Saúde (UBS) - Processo SESA nº 21.267.973-9.",
-   "valor": 11762.57,
-   "valor_tipo": "mdf",
-   "valor_total_licitacao": 249939.46,
-   "encerramento": "2026-12-24T08:00:00",
-   "link_pncp": "https://pncp.gov.br/app/editais/80542764000148/2026/61",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98777905000192026",
-   "itens": [
-    {
-     "unidade": "Item 4",
-     "desc": "Banco altura: 78, altura encosto: 34, características adicionais: para 3 lugares, comprimento: 150, cor: castanho, espessura: 3, espessura a…",
-     "qtd": 12.0,
-     "valor": 970.92,
-     "mdf": true
-    },
-    {
-     "unidade": "Item 18",
-     "desc": "Mesa Reunião Oval - Semi Oval material: madeira, tipo madeira: aglomerado, acabamento superficial: revestimento com madeira laminada, tipo r…",
-     "qtd": 5.0,
-     "valor": 10791.65,
-     "mdf": true
-    }
-   ],
-   "lat": -22.7537,
-   "lon": -51.3795
-  },
   {
    "id": "75658377000131-1-000163/2026",
    "orgao": "MUNICIPIO DE ARAPOTI",
@@ -585,6 +552,32 @@
    ],
    "lat": -25.2193,
    "lon": -49.3454
+  },
+  {
+   "id": "76217017000167-1-000050/2026",
+   "orgao": "MUNICIPIO DE BOA ESPERANCA",
+   "municipio": "Boa Esperança",
+   "ibge": "4103008",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "100/2026/2026",
+   "objeto": "Registro de preços para Aquisição de equipamentos diversos (fragmentadora, plastificadora e laminadora, guilhotina) e materiais diversos (quadro escolar, inflador, plástico filme)",
+   "valor": 2000.0,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 32317.96,
+   "encerramento": "2027-01-06T08:30:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76217017000167/2026/50",
+   "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1106052",
+   "itens": [
+    {
+     "unidade": "Item 60001",
+     "desc": "Quadro escolar em fórmica branca brilhante quadriculada, fórmica espessura 1.0mm, fabricado em MDF de 15mm, com moldura em alumínio formato …",
+     "qtd": 4.0,
+     "valor": 2000.0,
+     "mdf": true
+    }
+   ],
+   "lat": -24.2467,
+   "lon": -52.7876
   },
   {
    "id": "95583597000150-1-000156/2026",
