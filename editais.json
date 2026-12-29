@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-29T15:07:02",
- "total": 28,
+ "gerado_em": "2026-12-29T20:49:14",
+ "total": 29,
  "editais": [
   {
    "id": "01528063000188-1-000029/2026",
@@ -1319,6 +1319,67 @@
    ],
    "lat": -25.4744,
    "lon": -48.8345
+  },
+  {
+   "id": "76288760000108-1-000407/2026",
+   "orgao": "MUNICIPIO DE ROLANDIA",
+   "municipio": "Rolândia",
+   "ibge": "4122404",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "148 | Processo 232/2026",
+   "objeto": "A presente licitacao tem por objeto de registro de precos para eventual e futura aquisicao de mobiliario destinado as Secretarias Municipais de Rolandia e demais participantes formalmente habilitados conforme PA n 15.667 2026.",
+   "valor": 289914.69,
+   "valor_tipo": "mdf",
+   "valor_total_licitacao": 1090099.59,
+   "encerramento": "2027-01-19T13:00:00",
+   "link_pncp": "https://pncp.gov.br/app/editais/76288760000108/2026/407",
+   "link_sistema": " ",
+   "itens": [
+    {
+     "unidade": "Item 1",
+     "desc": "MESA DE REUNIAO RETANGULAR Mesa de reuniao retangular destinada a uso administrativo institucional com tampo confeccionado em MDP MediumDens…",
+     "qtd": 61.0,
+     "valor": 55744.85,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 2",
+     "desc": "Mesa para impressora destinada a uso administrativo institucional com estrutura confeccionada em aco carbono com tratamento adequado contra …",
+     "qtd": 96.0,
+     "valor": 16968.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 3",
+     "desc": "Mesa com 02 gavetas. Tampo constituido em MDP de 25 mm de espessura revestida em laminado melaminico de baixa pressao texturizado em ambas a…",
+     "qtd": 189.0,
+     "valor": 128304.54,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 6",
+     "desc": "MESA PRINCIPAL 1 50m x0 70m com pe quadro MESA AUXILIAR 0 90m x0 42m com pe quadro Cor Nogal Malaga ou similar . Conforme especificacoes a s…",
+     "qtd": 24.0,
+     "valor": 22560.0,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 13",
+     "desc": "Gaveteiro volante com 04 gavetas em MDP 377x470x635mm tampo confeccionado em chapa de madeira aglomerada de 25mm de espessura revestida com …",
+     "qtd": 41.0,
+     "valor": 23292.1,
+     "mdf": true
+    },
+    {
+     "unidade": "Item 14",
+     "desc": "ARMARIO EM MDF 2 PORTAS 4 PRATELEIRAS INTERNAS ALTO REVESTIMENTO EM MELAMINA ESTRUTURA EM MDF ARMARIO DE ESCRITORIO ALTO TAMPO EM MADEIRA MD…",
+     "qtd": 60.0,
+     "valor": 43045.2,
+     "mdf": true
+    }
+   ],
+   "lat": -23.3101,
+   "lon": -51.3659
   },
   {
    "id": "76958966000106-1-000489/2026",
